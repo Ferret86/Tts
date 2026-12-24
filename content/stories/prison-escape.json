@@ -1,0 +1,1324 @@
+{
+ "id": "prison-escape",
+ "theme": "prison",
+ "title": "Prison Escape",
+ "tag": "Lockdown",
+ "createdAt": "2026-04-18T08:30:00Z",
+ "summary": "A rain-soaked prison offers several narrow escape routes. Every shortcut has teeth.",
+ "start": [
+  "start-01"
+ ],
+ "scenes": {
+  "start-01": {
+   "title": "Night Cycle",
+   "text": "Rain taps against the narrow prison window above your bunk. The lights dim, and the cell block sinks into metal creaks, coughing inmates, and distant boots on concrete. Months of watching routines have left you with three possible openings: the understaffed infirmary, the late laundry run, and an old workshop conduit behind the wall.",
+   "choices": [
+    {
+     "label": "Fake A Medical Emergency",
+     "text": "Turn the infirmary into your first doorway out.",
+     "result": "You commit to the medical route and turn fear into theater.",
+     "next": "infirmary-01"
+    },
+    {
+     "label": "Wait For Laundry Movement",
+     "text": "Use the late cart run to disappear into the service levels.",
+     "result": "You wait for rattling wheels and the narrow mercy of routine.",
+     "next": "laundry-01"
+    },
+    {
+     "label": "Open The Workshop Conduit",
+     "text": "Use the hidden metal shard to reach old utility tunnels.",
+     "result": "You choose the route no guard walks because no guard fits inside it.",
+     "next": "workshop-01"
+    }
+   ]
+  },
+  "infirmary-01": {
+   "title": "Convulsions On Concrete",
+   "text": "You slam your shoulder into the bedframe, collapse onto the floor, and force your breath into ragged gasps. Your cellmate wakes and yells for help. A guard appears at the bars, flashlight cutting across your face.",
+   "choices": [
+    {
+     "label": "Make It Life-Threatening",
+     "text": "Clutch your chest and sell the emergency.",
+     "result": "Your body lies convincingly enough to make the guard afraid of paperwork.",
+     "next": "infirmary-02"
+    },
+    {
+     "label": "Overpower The Guard",
+     "text": "Spring up the moment the door opens.",
+     "result": "The guard opens with backup already behind him. Your lunge meets a baton, then the floor.",
+     "next": "dead-infirmary-guard",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Accuse Your Cellmate",
+     "text": "Whisper that your cellmate poisoned you.",
+     "result": "The guard hears manipulation instead of illness and calls a supervisor.",
+     "next": "dead-infirmary-interrogation",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "infirmary-02": {
+   "title": "Carried Through Bleach",
+   "text": "Two officers haul you toward the infirmary wing. The corridor smells of bleach and wet concrete. You keep your eyes half-closed while keys, radios, and tired voices move around you.",
+   "choices": [
+    {
+     "label": "Stay Limp",
+     "text": "Save your strength until the room gives you an opening.",
+     "result": "You become dead weight in their hands and save strength for a cleaner moment.",
+     "next": "infirmary-03"
+    },
+    {
+     "label": "Kick Free Near The Stairs",
+     "text": "Break loose and sprint before the escort tightens.",
+     "result": "You tear loose too early. An alarm erupts before you reach the corner.",
+     "next": "dead-infirmary-stairwell",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Steal The Radio",
+     "text": "Palm a belt radio during a fake convulsion.",
+     "result": "Your shaking hand finds the radio clip, and the guard notices only your performance.",
+     "next": "infirmary-03"
+    }
+   ]
+  },
+  "infirmary-03": {
+   "title": "Staff Only",
+   "text": "The infirmary is dim and nearly empty. A medic watches from a desk while a nurse wheels supplies. One guard remains inside; the other waits outside. A STAFF ONLY door sits half-latched near a storage room.",
+   "choices": [
+    {
+     "label": "Observe From The Bed",
+     "text": "Let them place you down and keep reading the room.",
+     "result": "You let the infirmary settle around you and count exits instead of heartbeats.",
+     "next": "infirmary-04"
+    },
+    {
+     "label": "Take A Hostage",
+     "text": "Grab the nurse and demand the outer door.",
+     "result": "The guard fires before you finish the demand.",
+     "next": "dead-infirmary-hostage",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Palm A Scalpel",
+     "text": "Wait for the guard to turn and take a small blade.",
+     "result": "The scalpel disappears into your sleeve, small enough to hide and sharp enough to matter.",
+     "next": "infirmary-04"
+    }
+   ]
+  },
+  "infirmary-04": {
+   "title": "Supply Corridor Split",
+   "text": "You slip through STAFF ONLY into a narrow corridor lined with lockers, oxygen tanks, and cleaning carts. One route leads to sterilization, one to a loading elevator, and one stairwell carries rising radio chatter about a dining-hall riot.",
+   "choices": [
+    {
+     "label": "Use Sterilization",
+     "text": "Look for a uniform, mask, or cover.",
+     "result": "You follow the smell of steam and disinfectant toward a room built for masks.",
+     "next": "infirmary-05"
+    },
+    {
+     "label": "Take The Elevator",
+     "text": "Ride down before anyone notices the missing patient.",
+     "result": "The elevator opens into a monitored receiving area full of startled guards.",
+     "next": "dead-infirmary-elevator",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Follow The Riot Calls",
+     "text": "Use the stairwell while staff attention shifts.",
+     "result": "The radio chatter becomes a map of panic, and the loudest panic is near the kitchens.",
+     "next": "riot-01"
+    }
+   ]
+  },
+  "infirmary-05": {
+   "title": "Steam And Scrubs",
+   "text": "The sterilization room hisses with steam. Hooks hold scrubs, masks, and a stained orderly jacket. Through wired glass, a camera turns lazily above the rear service corridor.",
+   "choices": [
+    {
+     "label": "Dress Like An Orderly",
+     "text": "Put on the jacket, mask, and gloves.",
+     "result": "You bury your face under fabric and turn into one more exhausted worker in a bad night.",
+     "next": "infirmary-06"
+    },
+    {
+     "label": "Start A Chemical Fire",
+     "text": "Use the bottles to create a distraction.",
+     "result": "The fumes ignite faster than expected and the room fills with poison smoke.",
+     "next": "dead-infirmary-fire",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Hide Longer",
+     "text": "Wait behind the cabinet until the corridor clears.",
+     "result": "Staff enter to restock linens and find you crouched behind the bottles.",
+     "next": "dead-infirmary-hidden",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "infirmary-06": {
+   "title": "Checkpoint Desk",
+   "text": "Disguised as a tired orderly, you push a supply cart down the rear corridor. A steel door leads to the loading yard. A guard sits at a checkpoint desk, eyes down on paperwork.",
+   "choices": [
+    {
+     "label": "Walk Like Staff",
+     "text": "Move steadily past the camera and checkpoint.",
+     "result": "Your pace stays boring, and boring is camouflage.",
+     "next": "infirmary-07"
+    },
+    {
+     "label": "Rush The Checkpoint",
+     "text": "Run before the guard looks up.",
+     "result": "The guard looks up anyway, and the corridor becomes gunfire and alarms.",
+     "next": "dead-infirmary-rush",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Hide Under The Cart",
+     "text": "Wait beneath the cart for another worker.",
+     "result": "An unmanned cart attracts attention faster than an inmate in a mask.",
+     "next": "dead-infirmary-cart",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "infirmary-07": {
+   "title": "Clipboard Weather",
+   "text": "Rain drums against the loading gate beyond the checkpoint. A clipboard lies open beside a ring of keys. Outside, maintenance vehicles come and go through a secondary gate.",
+   "choices": [
+    {
+     "label": "Borrow The Clipboard",
+     "text": "Mumble about a delivery delay and keep moving.",
+     "result": "Paperwork becomes a shield, and the guard lets irritation pass through him.",
+     "next": "infirmary-08"
+    },
+    {
+     "label": "Grab The Keys",
+     "text": "Smash the guard into the desk and take the ring.",
+     "result": "The impact is not enough. He grabs your sleeve and shouts into the closing shutters.",
+     "next": "dead-infirmary-keys",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Turn Back",
+     "text": "Retreat before suspicion grows.",
+     "result": "Retreat gives security time to compare camera footage with a missing patient.",
+     "next": "dead-infirmary-retreat",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "infirmary-08": {
+   "title": "Loading Yard Rain",
+   "text": "The loading yard is slick with rain and moving floodlight. Crates, trash bins, and a maintenance van create pockets of shadow. The secondary gate opens intermittently for contractor vehicles.",
+   "choices": [
+    {
+     "label": "Hide Beneath The Van",
+     "text": "Wait under the maintenance van until the gate cycles.",
+     "result": "You flatten yourself into oil, rainwater, and patience while the engine wakes above you.",
+     "next": "infirmary-success"
+    },
+    {
+     "label": "Sprint For The Fence",
+     "text": "Use the rain and climb before anyone reacts.",
+     "result": "The floodlight catches you halfway there, and the fence becomes the end of the idea.",
+     "next": "dead-infirmary-fence",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Steal The Van",
+     "text": "Knock out the driver when he returns.",
+     "result": "The driver returns with armed escorts and no convenient loneliness.",
+     "next": "dead-infirmary-driver",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "infirmary-success": {
+   "title": "Dropped Beyond The Gate",
+   "text": "The van rolls through the secondary gate and onto the service road beyond the perimeter. You drop into a drainage ditch, bruised and soaked, then vanish into the storm before anyone notices a missing orderly.",
+   "end": "survived",
+   "ending": "You survived the infirmary service route. By dawn, the prison is searching roads and checkpoints, but you are already gone."
+  },
+  "laundry-01": {
+   "title": "Laundry Wheels",
+   "text": "The late laundry run begins. Wheels rattle. Cloth bags rustle. A trustee pushes a cart while a bored guard trails behind him. Under your bunk waits the sharpened strip of metal you hid after workshop duty.",
+   "choices": [
+    {
+     "label": "Tamper With The Lock",
+     "text": "Use the metal strip when the cart passes.",
+     "result": "The old lock resists, then gives with a soft internal click.",
+     "next": "laundry-02"
+    },
+    {
+     "label": "Bluff A Leak",
+     "text": "Call the guard over for a fake plumbing problem.",
+     "result": "He checks the floor, sees nothing, and sees too much in your hand.",
+     "next": "dead-laundry-bluff",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Throw The Metal Strip",
+     "text": "Distract the guard by hurling the shard.",
+     "result": "The strip bounces off iron. Pepper spray answers through the bars.",
+     "next": "dead-laundry-spray",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "laundry-02": {
+   "title": "Sheets Over Breath",
+   "text": "The guard is distracted by shouting at the far end of the tier. The laundry cart pauses only a few feet away, piled high with sheets. Past it, a stairwell door bangs as guards rush toward a growing dining-hall disturbance.",
+   "choices": [
+    {
+     "label": "Dive Into The Cart",
+     "text": "Slip out and hide beneath the dirty sheets.",
+     "result": "Damp fabric closes over you, and the cart becomes a moving hiding place.",
+     "next": "laundry-03"
+    },
+    {
+     "label": "Follow The Riot Noise",
+     "text": "Use the guard movement to reach the dining-hall chaos.",
+     "result": "You leave the cart behind and let shouting pull attention away from your footsteps.",
+     "next": "riot-01"
+    },
+    {
+     "label": "Choke Out The Guard",
+     "text": "Creep behind him and try to silence him.",
+     "result": "He hears the first step and shouts before you can get close.",
+     "next": "dead-laundry-guard",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "laundry-03": {
+   "title": "Basement Thunder",
+   "text": "The cart smells of bleach, sweat, and damp fabric. Doors buzz open and shut until the cart stops in the basement laundry room, where machines thunder and steam clouds the air.",
+   "choices": [
+    {
+     "label": "Wait For The Guard To Leave",
+     "text": "Stay hidden until the room has fewer eyes.",
+     "result": "The guard leaves with a complaint, and the machines cover your first breath outside the cart.",
+     "next": "laundry-04"
+    },
+    {
+     "label": "Burst Out Immediately",
+     "text": "Run for the nearest exit before anyone understands.",
+     "result": "You rise into the view of workers and a guard by the sorting table.",
+     "next": "dead-laundry-burst",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force The Trustee To Help",
+     "text": "Grab him from inside the cart and threaten him.",
+     "result": "He screams before you get a firm hold.",
+     "next": "dead-laundry-trustee",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "laundry-04": {
+   "title": "Uniforms And Heat",
+   "text": "One worker leaves with uniforms, another heads to the boiler side. Near you are industrial dryers, sorting bins, folded uniforms, and a door labeled LINEN STORAGE / SERVICE ACCESS.",
+   "choices": [
+    {
+     "label": "Wear A Worker Uniform",
+     "text": "Blend in and head for the service access door.",
+     "result": "The uniform is damp and oversized, but it changes the question people ask when they see you.",
+     "next": "laundry-05"
+    },
+    {
+     "label": "Hide In A Dryer",
+     "text": "Climb inside and wait longer.",
+     "result": "The dryer door shuts with a heavy clunk. Then the machine starts.",
+     "next": "dead-laundry-dryer",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Steal A Badge",
+     "text": "Attack a worker from behind and take his card.",
+     "result": "He stumbles into a metal rack and shouts loud enough for the basement to answer.",
+     "next": "dead-laundry-badge",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "laundry-05": {
+   "title": "Maintenance Map",
+   "text": "In the stolen uniform, carrying a bundle of sheets, you enter a service corridor. A maintenance map shows routes to the boiler room, delivery dock, and waste compactor chamber.",
+   "choices": [
+    {
+     "label": "Head For The Delivery Dock",
+     "text": "Follow the route marked for outbound laundry.",
+     "result": "The corridor grows cooler, and tire-smell replaces steam.",
+     "next": "laundry-06"
+    },
+    {
+     "label": "Use The Boiler Side",
+     "text": "Look for a basement bypass toward the dock.",
+     "result": "Heat trembles over the pipes, but the map shows a maintenance hatch ahead.",
+     "next": "laundry-06"
+    },
+    {
+     "label": "Follow The Compactor",
+     "text": "Try to leave with the trash.",
+     "result": "The compactor route is exactly as forgiving as moving steel sounds.",
+     "next": "dead-laundry-compactor",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "laundry-06": {
+   "title": "Caged Gate",
+   "text": "A hot basement section vibrates with pipes. A caged gate blocks the direct dock route. Beside it is a toolbox and a maintenance hatch large enough to crawl through.",
+   "choices": [
+    {
+     "label": "Use The Hatch",
+     "text": "Bypass the caged gate on hands and knees.",
+     "result": "The hatch scrapes your shoulders but keeps the gate quiet.",
+     "next": "laundry-07"
+    },
+    {
+     "label": "Force The Gate",
+     "text": "Bend the old metal until it gives.",
+     "result": "The gate screams on its hinges like a siren.",
+     "next": "dead-laundry-gate",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait For Maintenance",
+     "text": "Let someone else open the gate.",
+     "result": "Maintenance arrives with guards responding to missing laundry inventory.",
+     "next": "dead-laundry-wait",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "laundry-07": {
+   "title": "Rear Delivery Dock",
+   "text": "The hatch spits you out behind detergent barrels near the rear dock. One truck bay opens to rainy night outside. A forklift sits unattended. A guard smokes under an awning.",
+   "choices": [
+    {
+     "label": "Move Behind Crates",
+     "text": "Stay low and work toward the open truck bay.",
+     "result": "Crates cut the guard's sightline into merciful pieces.",
+     "next": "laundry-08"
+    },
+    {
+     "label": "Claim Sorting Sent You",
+     "text": "Walk toward the guard with exhausted confidence.",
+     "result": "The uniform and storm make your lie sound boring enough to pass.",
+     "next": "laundry-08"
+    },
+    {
+     "label": "Ram The Gate",
+     "text": "Steal the forklift and smash through the barrier.",
+     "result": "The forklift roars like a confession.",
+     "next": "dead-laundry-forklift",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "laundry-08": {
+   "title": "Outbound Truck",
+   "text": "Rain blows through the truck bay. Beyond it lies a fenced service lane and an outbound truck parked for early pickup. The cargo area is partly loaded with linen containers.",
+   "choices": [
+    {
+     "label": "Hide In The Truck",
+     "text": "Climb among the linen containers and become cargo.",
+     "result": "You wedge yourself between containers and let the truck become the plan.",
+     "next": "laundry-success"
+    },
+    {
+     "label": "Attack The Guard",
+     "text": "Knock him out and steal his weapon first.",
+     "result": "The first hit lands, but his radio flies loose and brings the dock alive.",
+     "next": "dead-laundry-weapon",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Run The Service Lane",
+     "text": "Leave on foot before the truck moves.",
+     "result": "The lane ends at a locked checkpoint with no cover.",
+     "next": "dead-laundry-lane",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "laundry-success": {
+   "title": "Warehouse Rain",
+   "text": "The truck travels nearly twenty minutes before slowing near a warehouse district. At a red light, you slip out the rear, drop into an alley, and disappear between shuttered buildings.",
+   "end": "survived",
+   "ending": "You survived hidden in the outbound laundry truck. The prison will search highways and bus stations, but not fast enough."
+  },
+  "workshop-01": {
+   "title": "Ugly Metal",
+   "text": "The shard from workshop duty is thin, ugly, and dangerous. Near midnight, when the generator hum dips, you pry open the vent cover behind your toilet and reach a cable conduit leading toward the old workshop wing.",
+   "choices": [
+    {
+     "label": "Enter The Conduit",
+     "text": "Crawl toward the workshop utility area.",
+     "result": "You fold yourself into dust and heat, following the conduit by touch.",
+     "next": "workshop-02"
+    },
+    {
+     "label": "Cut The Bars",
+     "text": "Use the shard against the cell bars instead.",
+     "result": "The bars barely scratch, and the noise gives you away.",
+     "next": "dead-workshop-bars",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wake Your Cellmate",
+     "text": "Offer to escape together.",
+     "result": "He panics, talks too loudly, and turns a plan into a disturbance.",
+     "next": "dead-workshop-cellmate",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "workshop-02": {
+   "title": "Above The Workshop",
+   "text": "The conduit is hot and cramped. You reach a loose grate above the closed workshop. Benches, tools, welding masks, and half-finished metal frames sit under weak security lights while one guard patrols the far end.",
+   "choices": [
+    {
+     "label": "Drop Silently",
+     "text": "Wait for the guard to turn before entering.",
+     "result": "You wait through one patrol cycle, then lower yourself into oil smell and shadow.",
+     "next": "workshop-03"
+    },
+    {
+     "label": "Rush The Tool Rack",
+     "text": "Drop now and grab tools before he returns.",
+     "result": "Your landing clangs louder than expected.",
+     "next": "dead-workshop-clang",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Sleep In The Vent",
+     "text": "Wait for morning work detail to create cover.",
+     "result": "Morning workers hear you shifting above them.",
+     "next": "dead-workshop-vent",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "workshop-03": {
+   "title": "Tools Under Weak Lights",
+   "text": "You land among oil stains and metal shavings. On one bench lie a screwdriver, wire cutters, and a headlamp. Near the rear wall is a maintenance panel connected to the aging utility tunnel system.",
+   "choices": [
+    {
+     "label": "Open The Panel",
+     "text": "Use the screwdriver and keep the lights alone.",
+     "result": "The screwdriver bites into old screws, and the panel loosens without drama.",
+     "next": "workshop-04"
+    },
+    {
+     "label": "Disable The Lights",
+     "text": "Cut a line and make the room darker.",
+     "result": "The wrong line flashes, showers sparks, and wakes every emergency light.",
+     "next": "dead-workshop-wire",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Search The Office",
+     "text": "Use the headlamp to look for keys.",
+     "result": "No keys appear, but the headlamp shows a maintenance seam you would have missed.",
+     "next": "workshop-04"
+    }
+   ]
+  },
+  "workshop-04": {
+   "title": "Utility Tunnel Choice",
+   "text": "Behind the panel is a crawlspace leading into an old utility tunnel. Rust flakes from pipes. A faded marker points one way toward STEAM LINE and the other toward DRAINAGE / OUTER SERVICE.",
+   "choices": [
+    {
+     "label": "Follow Drainage",
+     "text": "Trust the marker that mentions the outside.",
+     "result": "You choose foul air over hot pipes, which feels like wisdom down here.",
+     "next": "workshop-05"
+    },
+    {
+     "label": "Follow Steam",
+     "text": "Hope the steam line reaches a plant exit.",
+     "result": "The steam line ruptures without warning in the cramped dark.",
+     "next": "dead-workshop-steam",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Search The Workshop Again",
+     "text": "Go back for something more useful first.",
+     "result": "The patrol pattern has changed, and the guard is staring at the open panel.",
+     "next": "dead-workshop-return",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "workshop-05": {
+   "title": "Ankle-Deep Dark",
+   "text": "The drainage tunnel slopes downward. Water runs ankle-deep through the channel. A grated runoff passage heads upward while the main tunnel continues toward a low pumping chamber. The air smells foul but freshens ahead.",
+   "choices": [
+    {
+     "label": "Use The Pumping Chamber",
+     "text": "Stay with the main tunnel.",
+     "result": "You follow the current and the thin promise of fresher air.",
+     "next": "workshop-06"
+    },
+    {
+     "label": "Climb The Runoff Passage",
+     "text": "Take the upward route immediately.",
+     "result": "The passage ends beneath a bolted street grate directly under a watchtower beam.",
+     "next": "dead-workshop-grate",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Try Another Branch",
+     "text": "Turn around and look for something cleaner.",
+     "result": "The tunnel turns you around until locked grates replace choices.",
+     "next": "dead-workshop-lost",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "workshop-06": {
+   "title": "Pumping Chamber",
+   "text": "Two old pumps shake the chamber. A wall ladder rises to a rusted catwalk, and one pump sucks water through iron grates with frightening force. Above, a storm overflow channel bends away from the foundations.",
+   "choices": [
+    {
+     "label": "Take The Ladder",
+     "text": "Reach the catwalk and storm overflow channel.",
+     "result": "You keep your hands on wet rungs and your feet away from the hungry intake.",
+     "next": "workshop-07"
+    },
+    {
+     "label": "Swim Across",
+     "text": "Cross the intake basin to save time.",
+     "result": "The current seizes you instantly and drags you into the grate.",
+     "next": "dead-workshop-intake",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Shut Off The Pumps",
+     "text": "Use the cracked control cabinet.",
+     "result": "The cabinet shorts violently and throws you backward into the water.",
+     "next": "dead-workshop-shock",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "workshop-07": {
+   "title": "Broken Rebar",
+   "text": "The catwalk groans under your weight. The storm overflow tunnel bends away from the prison. Through gaps in the concrete, rainwater roars outside. Halfway along, broken rebar blocks the path.",
+   "choices": [
+    {
+     "label": "Squeeze Through",
+     "text": "Move carefully between the broken bars.",
+     "result": "The rebar claws at your clothes but gives you just enough room.",
+     "next": "workshop-08"
+    },
+    {
+     "label": "Bend The Bars",
+     "text": "Force the rebar apart.",
+     "result": "The metal snaps loud enough to echo like a gunshot.",
+     "next": "dead-workshop-rebar",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Climb Back Down",
+     "text": "Give up on the tunnel and return.",
+     "result": "The workshop alarm has begun, and the ladder now leads toward armed guards.",
+     "next": "dead-workshop-backtrack",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "workshop-08": {
+   "title": "Wet Grass Smell",
+   "text": "The tunnel narrows and slopes upward. At the top is a circular maintenance cover, heavy but not locked. Through its seams, you smell wet grass and cold night air for the first time in months.",
+   "choices": [
+    {
+     "label": "Check Outside First",
+     "text": "Lift the cover slowly before emerging.",
+     "result": "You raise the cover one careful inch and let the outside world reveal itself quietly.",
+     "next": "workshop-success"
+    },
+    {
+     "label": "Throw It Open",
+     "text": "Climb out fast before courage runs out.",
+     "result": "The cover slams onto pavement with a ringing crash.",
+     "next": "dead-workshop-cover",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait For Daylight",
+     "text": "Stay below until morning feels safer.",
+     "result": "Daylight brings maintenance crews, not mercy.",
+     "next": "dead-workshop-daylight",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "workshop-success": {
+   "title": "Maintenance Road Dawn",
+   "text": "You crawl from the tunnel into a thicket beyond the outer wall, then drag yourself through mud, reeds, and freezing runoff until the prison glow fades behind trees. At dawn, farmland opens beyond the search perimeter.",
+   "end": "survived",
+   "ending": "You survived the workshop drainage tunnel. Dirty, freezing, and nearly broken, you still made it out alive."
+  },
+  "riot-01": {
+   "title": "Dining Hall Break",
+   "text": "Tension in the dining hall finally snaps. Shouting becomes thrown trays and bodies slamming tables. Chaos can open doors discipline keeps locked. It can also get you stabbed, trampled, or shot.",
+   "choices": [
+    {
+     "label": "Use The Riot As Cover",
+     "text": "Move toward the kitchen service corridor.",
+     "result": "You let the crowd pull every eye forward while you slide sideways through the noise.",
+     "next": "riot-02"
+    },
+    {
+     "label": "Charge The Main Exit",
+     "text": "Join the crowd and try to break through.",
+     "result": "The main exit becomes shields, gas, and live force almost instantly.",
+     "next": "dead-riot-main-exit",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Hide Under A Table",
+     "text": "Wait for the violence to pass over you.",
+     "result": "The violence does not pass over you. It passes through you.",
+     "next": "dead-riot-table",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "riot-02": {
+   "title": "Kitchen Steam",
+   "text": "You slip through swinging kitchen doors. Cooks and trustees scatter. Steam hangs in the air, knives gleam on a prep table, and a supply corridor leads toward food deliveries.",
+   "choices": [
+    {
+     "label": "Avoid The Knives",
+     "text": "Move deeper without becoming an armed threat.",
+     "result": "Your empty hands keep you beneath the worst category of response.",
+     "next": "riot-03"
+    },
+    {
+     "label": "Grab A Knife",
+     "text": "Take protection before entering the corridor.",
+     "result": "A camera catches the blade in your hand.",
+     "next": "dead-riot-knife",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Take A Hostage",
+     "text": "Use kitchen staff as leverage.",
+     "result": "The hostage screams, bites your arm, and turns you into the center of the room.",
+     "next": "dead-riot-hostage",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "riot-03": {
+   "title": "Service Corridor",
+   "text": "The kitchen service corridor is narrow and tiled. A supply elevator sits locked on another floor. One passage leads to freezer rooms, another to the food loading dock.",
+   "choices": [
+    {
+     "label": "Take The Loading Dock Passage",
+     "text": "Follow the route used by deliveries.",
+     "result": "You choose movement over hiding and follow the smell of wet cardboard.",
+     "next": "riot-04"
+    },
+    {
+     "label": "Hide In The Freezer",
+     "text": "Wait in the cold until the riot burns out.",
+     "result": "The freezer locks behind you from the outside.",
+     "next": "dead-riot-freezer",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Pry The Elevator",
+     "text": "Force the supply elevator doors open.",
+     "result": "Power fluctuates and traps the elevator halfway.",
+     "next": "dead-riot-elevator",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "riot-04": {
+   "title": "Receiving Area",
+   "text": "The passage opens into a receiving area stacked with canned goods, pallets, and plastic crates. A side security office overlooks the room, its monitors flicking between the riot and other prison sectors.",
+   "choices": [
+    {
+     "label": "Enter The Security Office",
+     "text": "Use the officer's distraction to reach the access cards.",
+     "result": "The riot feed owns the officer's attention, and the office door gives under your hand.",
+     "next": "riot-05"
+    },
+    {
+     "label": "Force The Bay Door",
+     "text": "Lift the outer door manually.",
+     "result": "The bay door is too heavy and too loud.",
+     "next": "dead-riot-bay",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Hide Behind Pallets",
+     "text": "Wait for morning deliveries.",
+     "result": "Lockdown arrives long before any delivery truck is allowed near the dock.",
+     "next": "dead-riot-pallets",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "riot-05": {
+   "title": "Keys On Pegboard",
+   "text": "Inside the security office, one officer barks into a radio while hunched over monitors. A pegboard holds keys and electronic access cards. Another screen shows the perimeter maintenance road behind the kitchens.",
+   "choices": [
+    {
+     "label": "Take An Access Card",
+     "text": "Slip it from the pegboard and leave.",
+     "result": "Plastic leaves the pegboard with barely a click.",
+     "next": "riot-06"
+    },
+    {
+     "label": "Attack The Officer",
+     "text": "Take everything by force.",
+     "result": "He hits the alarm button before you finish the first blow.",
+     "next": "dead-riot-officer",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Study The Screens",
+     "text": "Watch longer and learn patrol patterns.",
+     "result": "Another officer enters and sees you where no inmate belongs.",
+     "next": "dead-riot-screens",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "riot-06": {
+   "title": "Rear Maintenance Hall",
+   "text": "The stolen card opens a staff door into a maintenance hall behind the kitchens. Pipes run overhead. Ahead, the hall splits toward a generator shed, a waste collection yard, and the perimeter maintenance road gate.",
+   "choices": [
+    {
+     "label": "Use The Road Gate",
+     "text": "Head toward the perimeter maintenance road.",
+     "result": "You follow the route that leads away instead of deeper into machinery.",
+     "next": "riot-07"
+    },
+    {
+     "label": "Hide In Waste Collection",
+     "text": "Ride out in a dumpster truck.",
+     "result": "The waste crusher activates on schedule.",
+     "next": "dead-riot-waste",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Cut Generator Power",
+     "text": "Disable the block and deepen the chaos.",
+     "result": "Emergency lockdown seals every gate you needed open.",
+     "next": "dead-riot-generator",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "riot-07": {
+   "title": "Camera Above The Gate",
+   "text": "The maintenance road gate has a keypad and a camera above a floodlight. Rain blurs visibility. Beyond the gate lies a narrow service road connecting to a public utility route outside the grounds.",
+   "choices": [
+    {
+     "label": "Use The Card First",
+     "text": "Approach the keypad normally.",
+     "result": "The card reader flashes green before anyone thinks to question it.",
+     "next": "riot-08"
+    },
+    {
+     "label": "Break The Camera",
+     "text": "Throw something and rush the gate.",
+     "result": "The shattered camera triggers its own response.",
+     "next": "dead-riot-camera",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Climb Beside The Gate",
+     "text": "Use the fence instead of the keypad.",
+     "result": "The fence is topped with wire and visible from the tower.",
+     "next": "dead-riot-fence",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "riot-08": {
+   "title": "Utility Cart",
+   "text": "The gate unlatches. Outside, a maintenance road runs between concrete wall and drainage embankment. A small electric utility cart sits under an awning with keys still in it.",
+   "choices": [
+    {
+     "label": "Take The Cart",
+     "text": "Drive without lights along the road.",
+     "result": "The cart hums softly, small enough to vanish under thunder.",
+     "next": "riot-09"
+    },
+    {
+     "label": "Run On Foot",
+     "text": "Stay quieter and keep off the center of the road.",
+     "result": "Your shoes slap wet concrete, but the sirens behind you cover the rhythm.",
+     "next": "riot-09"
+    },
+    {
+     "label": "Watch Patrols First",
+     "text": "Wait at the gate and learn the pattern.",
+     "result": "Waiting gives the security system time to notice unauthorized gate use.",
+     "next": "dead-riot-waiting",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "riot-09": {
+   "title": "Final Chain Barrier",
+   "text": "The road bends behind storage sheds toward a stormwater culvert. Near it, a final chain barrier controls maintenance traffic. It is closed, but not heavily guarded.",
+   "choices": [
+    {
+     "label": "Use The Card Again",
+     "text": "Open the barrier post and keep moving.",
+     "result": "The same stolen card earns one last small miracle.",
+     "next": "riot-success"
+    },
+    {
+     "label": "Cross The Embankment",
+     "text": "Abandon the road and scramble over the slope.",
+     "result": "The embankment is slick, open, and visible to the tower line.",
+     "next": "dead-riot-embankment",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Hide In The Culvert",
+     "text": "Wait in the stormwater tunnel until dawn.",
+     "result": "Rainwater rises rapidly, and dawn becomes irrelevant.",
+     "next": "dead-riot-culvert",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "riot-success": {
+   "title": "Maintenance Road Beyond",
+   "text": "The final barrier clicks open, and the maintenance road becomes a cracked public utility track beyond the perimeter. Behind you, the prison still howls with riot sirens. Ahead lies darkness and open country.",
+   "end": "survived",
+   "ending": "You survived the riot route through the kitchen and maintenance road. The prison's chaos became your opening."
+  },
+  "dead-infirmary-guard": {
+   "title": "Backup At The Door",
+   "text": "The guard was never alone once the cell opened.",
+   "end": "died",
+   "ending": "A baton cracks across your jaw, then another drops you cold. You wake in restraints, and the attempt is over.",
+   "publicDeath": "lunging at a guard who brought backup"
+  },
+  "dead-infirmary-interrogation": {
+   "title": "Wrong Kind Of Story",
+   "text": "The poisoning accusation sounds too convenient.",
+   "end": "died",
+   "ending": "A supervisor orders both of you dragged into separate interrogation cells. Escape dies before it begins.",
+   "publicDeath": "turning a fake emergency into a bad accusation"
+  },
+  "dead-infirmary-stairwell": {
+   "title": "Too Early",
+   "text": "The stairwell is open, bright, and watched.",
+   "end": "died",
+   "ending": "A rifleman on the upper landing fires before you reach the corner.",
+   "publicDeath": "breaking cover before the route was ready"
+  },
+  "dead-infirmary-hostage": {
+   "title": "Infirmary Shot",
+   "text": "The guard reacts before the hostage becomes leverage.",
+   "end": "died",
+   "ending": "The nurse screams, equipment crashes, and your escape ends under harsh infirmary lights.",
+   "publicDeath": "taking a hostage in a room with an armed guard"
+  },
+  "dead-infirmary-elevator": {
+   "title": "Receiving Area",
+   "text": "The elevator doors open into exactly the wrong audience.",
+   "end": "died",
+   "ending": "Two guards stare for half a second before one raises the alarm and the other raises his weapon.",
+   "publicDeath": "trusting an elevator during lockdown"
+  },
+  "dead-infirmary-fire": {
+   "title": "Chemical Bloom",
+   "text": "The sterilization cabinet burns hotter than planned.",
+   "end": "died",
+   "ending": "Toxic smoke fills the room, and the fire reaches you before freedom does.",
+   "publicDeath": "making a distraction they could not breathe through"
+  },
+  "dead-infirmary-hidden": {
+   "title": "Restock Surprise",
+   "text": "The cabinet is not a hiding place when people need supplies.",
+   "end": "died",
+   "ending": "Staff find you behind bottles and shout security into the corridor.",
+   "publicDeath": "waiting in the one room staff had to use"
+  },
+  "dead-infirmary-rush": {
+   "title": "Corridor Ricochet",
+   "text": "The checkpoint guard looks up before you arrive.",
+   "end": "died",
+   "ending": "The corridor becomes a trap of ricochets and alarms.",
+   "publicDeath": "sprinting at a checkpoint"
+  },
+  "dead-infirmary-cart": {
+   "title": "Unmanned Cart",
+   "text": "The checkpoint guard notices what is missing from the scene.",
+   "end": "died",
+   "ending": "He approaches with his weapon ready and finds you curled beneath the cart.",
+   "publicDeath": "hiding under something that should have been moving"
+  },
+  "dead-infirmary-keys": {
+   "title": "Closing Shutters",
+   "text": "The guard is tougher than the desk.",
+   "end": "died",
+   "ending": "The checkpoint becomes a cage of closing shutters and incoming guards.",
+   "publicDeath": "starting a fight at the last checkpoint"
+  },
+  "dead-infirmary-retreat": {
+   "title": "Camera Review",
+   "text": "The way back is slower than the alarm network.",
+   "end": "died",
+   "ending": "The infirmary reports a missing inmate, and every route closes at once.",
+   "publicDeath": "retreating after the cameras had already seen enough"
+  },
+  "dead-infirmary-fence": {
+   "title": "Floodlight Fence",
+   "text": "The yard gives you no shadow at the wrong moment.",
+   "end": "died",
+   "ending": "A siren wails, boots thunder behind you, and the fence becomes the place freedom dies.",
+   "publicDeath": "running for a fence under floodlights"
+  },
+  "dead-infirmary-driver": {
+   "title": "Escorted Driver",
+   "text": "The driver is not as alone as the van made him look.",
+   "end": "died",
+   "ending": "Two armed escorts return with him, and you are pinned in seconds.",
+   "publicDeath": "choosing a van with too many witnesses"
+  },
+  "dead-infirmary-badge": {
+   "title": "Foot Of The Bed",
+   "text": "The medic is close, but the guard is closer.",
+   "end": "died",
+   "ending": "You never make it farther than the foot of the infirmary bed.",
+   "publicDeath": "moving too suddenly under medical lights"
+  },
+  "dead-laundry-bluff": {
+   "title": "Bad Plumbing Lie",
+   "text": "There is no leak, only your nervous hand.",
+   "end": "died",
+   "ending": "The trustee spots the hidden metal, and the chance is gone.",
+   "publicDeath": "inventing a plumbing problem too close to a weapon"
+  },
+  "dead-laundry-spray": {
+   "title": "Pepper Through Bars",
+   "text": "The shard is not a throwing weapon.",
+   "end": "died",
+   "ending": "Pepper spray fills your cell, and your escape ends coughing on the floor.",
+   "publicDeath": "throwing their only tool at iron bars"
+  },
+  "dead-laundry-guard": {
+   "title": "Heard Footstep",
+   "text": "The guard is bored, not deaf.",
+   "end": "died",
+   "ending": "One shout wakes the tier, and your route dies in a storm of noise.",
+   "publicDeath": "trying to sneak up on a nervous guard"
+  },
+  "dead-laundry-burst": {
+   "title": "Wrong Reveal",
+   "text": "The laundry room has more witnesses than the cart did.",
+   "end": "died",
+   "ending": "Workers shout, the guard turns, and the room becomes boots and hands.",
+   "publicDeath": "bursting out before the room emptied"
+  },
+  "dead-laundry-trustee": {
+   "title": "Trustee Scream",
+   "text": "The trustee knows exactly what blame feels like.",
+   "end": "died",
+   "ending": "His scream is louder than any alarm.",
+   "publicDeath": "grabbing the loudest possible helper"
+  },
+  "dead-laundry-dryer": {
+   "title": "Industrial Heat",
+   "text": "The dryer door closes too easily.",
+   "end": "died",
+   "ending": "Heat and panic become the last things you feel.",
+   "publicDeath": "hiding inside machinery with an on switch"
+  },
+  "dead-laundry-badge": {
+   "title": "Metal Rack",
+   "text": "The worker falls badly and loudly.",
+   "end": "died",
+   "ending": "The entire basement hears him, and the uniform stops helping.",
+   "publicDeath": "mistiming a badge theft in the laundry room"
+  },
+  "dead-laundry-compactor": {
+   "title": "Waste Route",
+   "text": "The trash system was built to crush things.",
+   "end": "died",
+   "ending": "Moving steel and hydraulics leave no room for regret.",
+   "publicDeath": "following trash into the crushing part"
+  },
+  "dead-laundry-gate": {
+   "title": "Screaming Hinges",
+   "text": "Old metal can be louder than an alarm.",
+   "end": "died",
+   "ending": "Flashlights sweep the corridor before the gate gives way.",
+   "publicDeath": "forcing a gate that wanted to be heard"
+  },
+  "dead-laundry-wait": {
+   "title": "Maintenance Escort",
+   "text": "The worker arrives with exactly the wrong company.",
+   "end": "died",
+   "ending": "Two guards step around him, and the basement route collapses.",
+   "publicDeath": "waiting for someone who brought guards"
+  },
+  "dead-laundry-forklift": {
+   "title": "Forklift Confession",
+   "text": "A roaring engine is not stealth.",
+   "end": "died",
+   "ending": "The smoking guard draws and fires before reinforcements flood the dock.",
+   "publicDeath": "announcing themselves with a forklift"
+  },
+  "dead-laundry-weapon": {
+   "title": "Loose Radio",
+   "text": "The guard's radio is more dangerous than his weapon.",
+   "end": "died",
+   "ending": "The dock erupts before the stolen weapon is useful.",
+   "publicDeath": "turning a dock into a fight they could not finish"
+  },
+  "dead-laundry-lane": {
+   "title": "Locked Lane",
+   "text": "The service lane is not the outside.",
+   "end": "died",
+   "ending": "You die trapped under floodlights with nowhere left to go.",
+   "publicDeath": "running down a lane with no exit"
+  },
+  "dead-workshop-bars": {
+   "title": "Bars Win",
+   "text": "The cell bars are stronger than the shard.",
+   "end": "died",
+   "ending": "You barely scratch the metal before the noise gives you away.",
+   "publicDeath": "trying to cut prison bars with scrap metal"
+  },
+  "dead-workshop-cellmate": {
+   "title": "Too Many Questions",
+   "text": "Your cellmate cannot panic quietly.",
+   "end": "died",
+   "ending": "By the time you silence him, guards are already outside the cell.",
+   "publicDeath": "inviting panic into a quiet plan"
+  },
+  "dead-workshop-clang": {
+   "title": "Workshop Echo",
+   "text": "The landing rings through the room.",
+   "end": "died",
+   "ending": "The guard spins and opens fire down the aisle.",
+   "publicDeath": "dropping into a workshop too loudly"
+  },
+  "dead-workshop-vent": {
+   "title": "Morning Cage",
+   "text": "Morning detail looks up.",
+   "end": "died",
+   "ending": "The vent becomes your cage when workers hear you shifting.",
+   "publicDeath": "sleeping in the route instead of escaping"
+  },
+  "dead-workshop-wire": {
+   "title": "Wrong Wire",
+   "text": "Old electrical systems punish guesses.",
+   "end": "died",
+   "ending": "Security is notified the moment emergency lights snap on.",
+   "publicDeath": "cutting a wire that wanted attention"
+  },
+  "dead-workshop-steam": {
+   "title": "White Heat",
+   "text": "The steam line does not wait for you to understand.",
+   "end": "died",
+   "ending": "You never see what kills you, only hear the scream it tears out of you.",
+   "publicDeath": "following a rupturing steam line"
+  },
+  "dead-workshop-return": {
+   "title": "Changed Patrol",
+   "text": "The workshop is no longer empty.",
+   "end": "died",
+   "ending": "The night guard is already there, weapon drawn.",
+   "publicDeath": "going back after opening the tunnel"
+  },
+  "dead-workshop-grate": {
+   "title": "Watchtower Grate",
+   "text": "The runoff passage ends under the wrong light.",
+   "end": "died",
+   "ending": "The moment you rattle the grate, the tower beam freezes on you.",
+   "publicDeath": "rattling a grate under a watchtower"
+  },
+  "dead-workshop-lost": {
+   "title": "Locked Grates",
+   "text": "The tunnel keeps its own map.",
+   "end": "died",
+   "ending": "You wander into sealed maintenance sectors and cannot find the way back.",
+   "publicDeath": "getting lost in old drainage tunnels"
+  },
+  "dead-workshop-intake": {
+   "title": "Pump Intake",
+   "text": "The water moves faster than muscles.",
+   "end": "died",
+   "ending": "There is no fighting machinery this old and this strong.",
+   "publicDeath": "swimming too close to an active pump"
+  },
+  "dead-workshop-shock": {
+   "title": "Cracked Cabinet",
+   "text": "The control cabinet is still live.",
+   "end": "died",
+   "ending": "The shock throws you backward into the water, where you do not rise again.",
+   "publicDeath": "touching a flooded electrical cabinet"
+  },
+  "dead-workshop-rebar": {
+   "title": "Echoing Snap",
+   "text": "The broken bar answers louder than expected.",
+   "end": "died",
+   "ending": "Distant voices answer. Then flashlights.",
+   "publicDeath": "breaking metal in an echoing tunnel"
+  },
+  "dead-workshop-backtrack": {
+   "title": "No Way Back",
+   "text": "The path behind you has filled with response teams.",
+   "end": "died",
+   "ending": "The ladder now leads to armed guards.",
+   "publicDeath": "backtracking into the alarm response"
+  },
+  "dead-workshop-cover": {
+   "title": "Ringing Cover",
+   "text": "The maintenance cover hits pavement like a bell.",
+   "end": "died",
+   "ending": "Searchlights pivot almost immediately.",
+   "publicDeath": "throwing open the last quiet exit"
+  },
+  "dead-workshop-daylight": {
+   "title": "Maintenance Morning",
+   "text": "Daylight belongs to workers.",
+   "end": "died",
+   "ending": "They remove the cover from above and find you blinking in the tunnel.",
+   "publicDeath": "waiting for daylight in a maintenance shaft"
+  },
+  "dead-riot-main-exit": {
+   "title": "Main Exit Crush",
+   "text": "The crowd and guards collide in the worst doorway.",
+   "end": "died",
+   "ending": "Shields, gas, and panic swallow you before you reach the exit.",
+   "publicDeath": "joining the most obvious riot charge"
+  },
+  "dead-riot-table": {
+   "title": "Under The Riot",
+   "text": "Tables are not shelter when everyone is falling.",
+   "end": "died",
+   "ending": "Boots, broken trays, and panic end the escape before it starts.",
+   "publicDeath": "hiding under furniture during a riot"
+  },
+  "dead-riot-knife": {
+   "title": "Armed Threat",
+   "text": "The camera sees the knife before anyone sees context.",
+   "end": "died",
+   "ending": "Security treats you as an armed threat and puts you down.",
+   "publicDeath": "picking up a weapon on camera"
+  },
+  "dead-riot-hostage": {
+   "title": "Hostage Panic",
+   "text": "The kitchen staff member refuses to become leverage.",
+   "end": "died",
+   "ending": "Guards converge while the hostage screams and bites.",
+   "publicDeath": "taking a hostage in a room full of witnesses"
+  },
+  "dead-riot-freezer": {
+   "title": "Locked Cold",
+   "text": "The freezer door is not friendly from the inside.",
+   "end": "died",
+   "ending": "In the dark cold, waiting becomes dying.",
+   "publicDeath": "hiding in a freezer during lockdown"
+  },
+  "dead-riot-elevator": {
+   "title": "Steel Coffin",
+   "text": "The elevator stops between floors.",
+   "end": "died",
+   "ending": "Guards pry it open later and find your route already over.",
+   "publicDeath": "forcing an elevator during a power fluctuation"
+  },
+  "dead-riot-bay": {
+   "title": "Heavy Bay Door",
+   "text": "The bay door moves slowly and complains loudly.",
+   "end": "died",
+   "ending": "Armed response teams enter the dock before it rises far enough.",
+   "publicDeath": "trying to lift a loading bay door by hand"
+  },
+  "dead-riot-pallets": {
+   "title": "No Morning Delivery",
+   "text": "The prison locks down faster than the schedule resumes.",
+   "end": "died",
+   "ending": "No truck comes near the dock while the search teams sweep it.",
+   "publicDeath": "waiting for a delivery that lockdown cancelled"
+  },
+  "dead-riot-officer": {
+   "title": "Alarm Button",
+   "text": "The officer's hand knows the desk too well.",
+   "end": "died",
+   "ending": "Every door in the sector locks before the first fight ends.",
+   "publicDeath": "attacking the person sitting beside the alarm"
+  },
+  "dead-riot-screens": {
+   "title": "Second Officer",
+   "text": "The screens give information, but time keeps moving.",
+   "end": "died",
+   "ending": "Another officer enters and sees you in the chair no inmate should reach.",
+   "publicDeath": "studying cameras for one second too long"
+  },
+  "dead-riot-waste": {
+   "title": "Crusher Schedule",
+   "text": "The waste yard follows machinery, not luck.",
+   "end": "died",
+   "ending": "The route ends in a mechanical death you cannot stop from inside.",
+   "publicDeath": "hiding in scheduled waste machinery"
+  },
+  "dead-riot-generator": {
+   "title": "Emergency Lockdown",
+   "text": "The generator shed is wired to punish sabotage.",
+   "end": "died",
+   "ending": "Every gate seals and patrols converge on the alarm.",
+   "publicDeath": "cutting power in a prison built for outages"
+  },
+  "dead-riot-camera": {
+   "title": "Broken Camera Alert",
+   "text": "The camera's failure is more suspicious than your face.",
+   "end": "died",
+   "ending": "You do not reach the gate before gunfire reaches you.",
+   "publicDeath": "breaking the camera that was reporting normally"
+  },
+  "dead-riot-fence": {
+   "title": "Tower Line",
+   "text": "The fence beside the gate is the tower's favorite view.",
+   "end": "died",
+   "ending": "Wire slows you just long enough for the spotlight to settle.",
+   "publicDeath": "climbing beside a watched gate"
+  },
+  "dead-riot-waiting": {
+   "title": "Unauthorized Gate",
+   "text": "The system notices what patience hoped to hide.",
+   "end": "died",
+   "ending": "The next sound is not thunder. It is boots.",
+   "publicDeath": "waiting after triggering an access log"
+  },
+  "dead-riot-embankment": {
+   "title": "Slick Slope",
+   "text": "The embankment gives you height and no cover.",
+   "end": "died",
+   "ending": "A single spotlight catches you halfway up the slope.",
+   "publicDeath": "scrambling into a tower's sightline"
+  },
+  "dead-riot-culvert": {
+   "title": "Rising Water",
+   "text": "The stormwater tunnel fills faster than the night passes.",
+   "end": "died",
+   "ending": "Dawn never matters once the culvert fills.",
+   "publicDeath": "waiting inside a stormwater tunnel during heavy rain"
+  }
+ }
+}

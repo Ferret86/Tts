@@ -1,0 +1,467 @@
+{
+ "id": "mars-colony",
+ "theme": "mars",
+ "title": "Mars Colony Failure",
+ "tag": "Red Horizon",
+ "createdAt": "2026-04-18T08:45:00Z",
+ "summary": "A remote colony begins to fail after a dust storm. Every shortcut is lethal when the planet itself wants you gone.",
+ "start": [
+  "hab"
+ ],
+ "scenes": {
+  "hab": {
+   "title": "Pressure Warning In Habitat Three",
+   "text": "A dust storm is sandblasting the colony exterior when Habitat Three registers a pressure leak. Emergency lights switch the corridor to red and life support starts shedding noncritical systems.",
+   "choices": [
+    {
+     "label": "Seal Compartments First",
+     "text": "Contain the leak before chasing it. Pressure is time.",
+     "result": "Slow, disciplined procedure beats heroic improvisation on Mars.",
+     "next": "containment-ops"
+    },
+    {
+     "label": "Grab A Suit And Run Diagnostics Outside",
+     "text": "You can patch the breach directly if you move fast enough.",
+     "result": "Possible, but the storm turns every exterior task into a knife fight.",
+     "next": "exterior-panel"
+    },
+    {
+     "label": "Override Safety Locks",
+     "text": "Keep all doors open so people can move freely while you troubleshoot.",
+     "result": "The leak spreads pressure loss across the block. One bad idea becomes everyone's last one.",
+     "next": "dead-depress",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "containment-ops": {
+   "title": "Containment Console",
+   "text": "Sealing the habitat buys time, but the console shows three competing priorities: oxygen routing, greenhouse pressure, and a crew log that says one tech is still outside.",
+   "choices": [
+    {
+     "label": "Route Oxygen First",
+     "text": "Stabilize breathing systems before helping any single module.",
+     "result": "The colony complains less when the air keeps arriving.",
+     "next": "corridor"
+    },
+    {
+     "label": "Ping The Outside Tech",
+     "text": "Confirm whether the exterior crew can reach shelter without draining reserves.",
+     "result": "The reply is faint, but it changes the rescue math.",
+     "next": "dustlock"
+    },
+    {
+     "label": "Reopen Greenhouse Pressure",
+     "text": "You reopen greenhouse pressure because the crops will die if it stays isolated too long.",
+     "result": "The crops get air. Unfortunately, so does the leak path.",
+     "next": "dead-greenhouse-vent",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "exterior-panel": {
+   "title": "Exterior Panel In The Storm",
+   "text": "Outside, dust erases distance. The damaged panel is close, the tether reel is jammed, and the emergency beacon pole flashes somewhere off to your left.",
+   "choices": [
+    {
+     "label": "Fix The Tether Reel",
+     "text": "Spend precious seconds making sure you can return.",
+     "result": "The reel catches, complains, and becomes the best friend you have.",
+     "next": "airlock"
+    },
+    {
+     "label": "Use The Beacon As A Handrail",
+     "text": "Move beacon to panel instead of trusting visibility.",
+     "result": "The beacon line keeps you oriented when the storm turns the world red.",
+     "next": "comms-array"
+    },
+    {
+     "label": "Walk Directly To The Panel",
+     "text": "You walk directly to the panel because telemetry made it look close.",
+     "result": "Telemetry does not show what panic does to direction.",
+     "next": "dead-dust-lost",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "corridor": {
+   "title": "Red Lights, Thin Air",
+   "text": "With the compartments sealed, you narrow the leak to a hydroponics junction and a cracked service tunnel window. One route protects food. The other protects oxygen infrastructure.",
+   "choices": [
+    {
+     "label": "Protect Oxygen Infrastructure",
+     "text": "Head for the service tunnel and keep the colony breathing first.",
+     "result": "Harsh priority, but the right one.",
+     "next": "airlock"
+    },
+    {
+     "label": "Stabilize Hydroponics",
+     "text": "Save the crops and preserve long-term survival.",
+     "result": "Reasonable, but only if the short term does not kill you first.",
+     "next": "reactor"
+    },
+    {
+     "label": "Open The Tunnel For Venting",
+     "text": "You open the tunnel for venting, hoping faster equalization reduces structural stress.",
+     "result": "Mars accepts the invitation immediately.",
+     "next": "dead-vacuum",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "airlock": {
+   "title": "Dust Against The Outer Hull",
+   "text": "You reach the airlock. Outside visibility is terrible, but telemetry points to a torn panel near the comms mast. Inside, another tech suggests waiting until the storm weakens.",
+   "choices": [
+    {
+     "label": "Go Outside On Tether",
+     "text": "Suit up, clip in, and patch the panel before the tear grows.",
+     "result": "The storm is brutal, but decisive action matters when the colony is already bleeding air.",
+     "next": "reactor"
+    },
+    {
+     "label": "Route Power To Interior Backup Systems",
+     "text": "Buy time from inside and avoid the storm until visibility improves.",
+     "result": "A cautious call that keeps more variables under control.",
+     "next": "reactor"
+    },
+    {
+     "label": "Open Outer Door For A Quick Look",
+     "text": "You only need a second to assess the damage.",
+     "result": "Mars punishes curiosity with explosive decompression.",
+     "next": "dead-airlock",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "reactor": {
+   "title": "Power Draw Spikes",
+   "text": "As the pressure emergency stabilizes, the reactor control room flags a dust-clogged coolant intake. Battery reserves can keep the colony alive for a while, but not through the night.",
+   "choices": [
+    {
+     "label": "Reduce Load And Clean Intake",
+     "text": "Shut down comfort systems and fix the real bottleneck before dawn.",
+     "result": "Nobody likes the temperature drop, but everyone likes still being alive.",
+     "next": "coolant-intake"
+    },
+    {
+     "label": "Ration Battery Use Carefully",
+     "text": "Stretch reserves and wait for the storm to ease before touching the intake.",
+     "result": "Riskier, yet survivable if the storm breaks soon.",
+     "next": "coolant-intake"
+    },
+    {
+     "label": "Boost Reactor Output",
+     "text": "Push harder through the clog and hope the alarms are conservative.",
+     "result": "They are not conservative. They are descriptive.",
+     "next": "dead-reactor",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "coolant-intake": {
+   "title": "Coolant Intake In Red Dust",
+   "text": "The intake is packed with charged dust. Every fan restart risks dragging grit deeper into the reactor loop.",
+   "choices": [
+    {
+     "label": "Purge In Short Pulses",
+     "text": "Cycle the fans in bursts while monitoring heat rise.",
+     "result": "The dust loosens without turning the coolant loop into sandpaper.",
+     "next": "greenhouse-lock"
+    },
+    {
+     "label": "Brush The Filter By Hand",
+     "text": "Suit up and clear the outer grate with insulated tools.",
+     "result": "Slow work, but the sensors finally stop screaming.",
+     "next": "greenhouse-lock"
+    },
+    {
+     "label": "Restart Fans At Full Power",
+     "text": "Let the system clear itself like it was designed to do.",
+     "result": "It was designed for dust. Not this much dust.",
+     "next": "dead-fan",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "greenhouse-lock": {
+   "title": "Greenhouse Airlock",
+   "text": "Hydroponics is sealed behind a manual airlock. The crops are wilting, and the pressure gauge twitches like it is lying.",
+   "choices": [
+    {
+     "label": "Pressure Test The Door",
+     "text": "Use a portable gauge before opening anything.",
+     "result": "The built-in gauge is wrong by enough to kill someone.",
+     "next": "water-recycler"
+    },
+    {
+     "label": "Vent Through The Backup Line",
+     "text": "Equalize slowly using the backup valve.",
+     "result": "The seal groans, then holds.",
+     "next": "water-recycler"
+    },
+    {
+     "label": "Force The Inner Hatch",
+     "text": "You force the hatch because the plants need help now, not after another checklist.",
+     "result": "The hatch opens into a pressure slap that throws you into the frame.",
+     "next": "dead-hatch",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "water-recycler": {
+   "title": "The Water Recycler Clicks Dry",
+   "text": "The recycler is running, but the output tank is almost empty. A frozen external line may be blocking return flow.",
+   "choices": [
+    {
+     "label": "Warm The Line Gradually",
+     "text": "Route waste heat along the pipe instead of shocking it.",
+     "result": "The ice plug breaks in pieces instead of breaking the pipe.",
+     "next": "med-bay"
+    },
+    {
+     "label": "Ration Water Immediately",
+     "text": "Cut showers, cooking water, and nonessential plant misting.",
+     "result": "The colony complains, which is how you know they are still alive.",
+     "next": "med-bay"
+    },
+    {
+     "label": "Hammer The Pipe Free",
+     "text": "You hammer the pipe free, treating the blockage like a simple mechanical problem.",
+     "result": "The pipe splits. Mars receives a generous donation of water vapor.",
+     "next": "dead-waterline",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "med-bay": {
+   "title": "Med Bay Triage",
+   "text": "Two colonists have suit abrasions, one has a panic tremor, and everyone wants oxygen numbers they will not like.",
+   "choices": [
+    {
+     "label": "Treat The Suit Abrasions First",
+     "text": "Patch the wounds and the suit seals before infection or leaks worsen.",
+     "result": "Small failures stay small because you catch them early.",
+     "next": "comms-array"
+    },
+    {
+     "label": "Give Everyone Jobs",
+     "text": "Turn panic into checklists: batteries, seals, filters, water.",
+     "result": "Hands stop shaking when they have something useful to hold.",
+     "next": "comms-array"
+    },
+    {
+     "label": "Promise Rescue By Morning",
+     "text": "Say whatever calms the room fastest.",
+     "result": "False certainty collapses when comms crackle with static.",
+     "next": "dead-panic",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "comms-array": {
+   "title": "Comms Array Alignment",
+   "text": "The storm knocked the array off-axis. Earth is a whisper. The relay orbiter passes overhead in nine minutes.",
+   "choices": [
+    {
+     "label": "Align To The Orbiter",
+     "text": "Use the short window to send a compressed status packet.",
+     "result": "The packet leaves Mars in a burst of static and stubbornness.",
+     "next": "dustlock"
+    },
+    {
+     "label": "Send A Low-Band Beacon",
+     "text": "Broadcast simple survival telemetry until someone hears it.",
+     "result": "The message is ugly, small, and enough.",
+     "next": "dustlock"
+    },
+    {
+     "label": "Climb The Mast Untethered",
+     "text": "Manual alignment will be faster without the tether snagging.",
+     "result": "The wind is faster than you.",
+     "next": "dead-mast",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dustlock": {
+   "title": "Dustlock Jam",
+   "text": "The main dustlock refuses to cycle. Outside teams cannot return until the inner brushes clear enough grit from the tracks.",
+   "choices": [
+    {
+     "label": "Hand-Crank The Brushes",
+     "text": "Use the manual wheel and count rotations out loud.",
+     "result": "The brushes grind, catch, and finally move.",
+     "next": "battery-vault"
+    },
+    {
+     "label": "Route Them To Airlock Two",
+     "text": "Send the outside team around the lee side of the habitat.",
+     "result": "Longer walk, lower risk, better ending.",
+     "next": "battery-vault"
+    },
+    {
+     "label": "Disable The Safety Interlock",
+     "text": "Force the cycle before the outside team runs low.",
+     "result": "The door tries to open against grit and bends its own seal.",
+     "next": "dead-dustlock",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "battery-vault": {
+   "title": "Battery Vault Heat",
+   "text": "The battery vault is warming unevenly. One rack is swollen. Another is the only thing keeping the habitat above freezing.",
+   "choices": [
+    {
+     "label": "Isolate The Swollen Rack",
+     "text": "Cut the bad rack before it poisons the rest.",
+     "result": "The lights dim, but the vault temperature steadies.",
+     "next": "command-dome"
+    },
+    {
+     "label": "Move Heat To Habitation",
+     "text": "Use the excess heat to warm the sleeping bay.",
+     "result": "Waste heat becomes comfort, which feels like cheating physics.",
+     "next": "command-dome"
+    },
+    {
+     "label": "Keep Every Rack Online",
+     "text": "You need power more than perfect battery health.",
+     "result": "One bad rack becomes a very bright engineering lesson.",
+     "next": "dead-battery",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "command-dome": {
+   "title": "Command Dome At Dawn",
+   "text": "The storm thins. Through the command dome, sunlight turns the dust gold. The colony is damaged, but every critical system has a path forward.",
+   "choices": [
+    {
+     "label": "Run A Full Systems Audit",
+     "text": "Confirm the colony is stable before declaring victory.",
+     "result": "The audit finds ugly numbers, but no fatal ones.",
+     "next": "dawn"
+    },
+    {
+     "label": "Send The All-Clear Packet",
+     "text": "Tell Earth the colony survived and list what you need next.",
+     "result": "The message is short: alive, damaged, requesting parts.",
+     "next": "dawn"
+    },
+    {
+     "label": "Celebrate In The Dome",
+     "text": "Take off your gloves and let everyone breathe for a second.",
+     "result": "The cracked glove seal you missed makes the celebration brief.",
+     "next": "dead-glove",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dawn": {
+   "title": "Blue Dawn On The Red Plain",
+   "text": "Morning breaks thin and pale across the colony dome. Systems are shaky but stable, and the first clear telemetry in hours shows the storm drifting east.",
+   "end": "survived",
+   "ending": "You survive the colony failure by respecting procedure without freezing in place. On Mars, that balance is everything."
+  },
+  "dead-depress": {
+   "title": "One Leak, Whole Colony",
+   "text": "The safety locks existed because panic spreads faster than air loss.",
+   "end": "died",
+   "ending": "Mars enters the habitat and ends the discussion.",
+   "publicDeath": "treating pressure like a suggestion"
+  },
+  "dead-greenhouse-vent": {
+   "title": "Greenhouse Priority",
+   "text": "The greenhouse pressure line shares more plumbing than the console admitted.",
+   "end": "died",
+   "ending": "The colony saves lettuce and loses people.",
+   "publicDeath": "prioritizing plants before pressure"
+  },
+  "dead-dust-lost": {
+   "title": "Red Directionless",
+   "text": "In the storm, close is not the same thing as reachable.",
+   "end": "died",
+   "ending": "Your suit beacon fades into the dust.",
+   "publicDeath": "walking into a storm without a way back"
+  },
+  "dead-vacuum": {
+   "title": "Opened To The Planet",
+   "text": "Pressure equalization is only helpful when both sides are alive-friendly.",
+   "end": "died",
+   "ending": "The red world takes the room in one breath.",
+   "publicDeath": "inviting Mars indoors"
+  },
+  "dead-airlock": {
+   "title": "No Such Thing As A Quick Look",
+   "text": "Outside without a full cycle is not outside. It is dead.",
+   "end": "died",
+   "ending": "The storm keeps moving. You do not.",
+   "publicDeath": "taking a shortcut through an airlock"
+  },
+  "dead-reactor": {
+   "title": "Alarm Means Alarm",
+   "text": "Ignoring engineering to save time is still ignoring engineering.",
+   "end": "died",
+   "ending": "The colony lights out before the dawn arrives.",
+   "publicDeath": "arguing with engineering alarms"
+  },
+  "dead-fan": {
+   "title": "Dust Through The Loop",
+   "text": "The fans clear the grate by feeding the reactor exactly what it cannot digest.",
+   "end": "died",
+   "ending": "The temperature spike leaves no time for apologies.",
+   "publicDeath": "asking machinery to eat too much dust"
+  },
+  "dead-hatch": {
+   "title": "Bad Pressure Math",
+   "text": "The greenhouse hatch opens with enough force to make the lesson unforgettable.",
+   "end": "died",
+   "ending": "Mars does not forgive skipped gauges.",
+   "publicDeath": "skipping a gauge that was trying to help"
+  },
+  "dead-waterline": {
+   "title": "Water To Vapor",
+   "text": "A cracked recycler line turns survival into a white cloud outside the habitat.",
+   "end": "died",
+   "ending": "Everyone gets thirsty at once.",
+   "publicDeath": "solving plumbing with too much enthusiasm"
+  },
+  "dead-panic": {
+   "title": "Promise Collapse",
+   "text": "False hope breaks louder than bad news.",
+   "end": "died",
+   "ending": "The room panics before the colony can recover.",
+   "publicDeath": "making promises the colony could not cash"
+  },
+  "dead-mast": {
+   "title": "Untethered",
+   "text": "The comms mast is no place to discover wind has hands.",
+   "end": "died",
+   "ending": "Your signal never leaves the storm.",
+   "publicDeath": "forgetting the wind has hands"
+  },
+  "dead-dustlock": {
+   "title": "Bent Seal",
+   "text": "The dustlock obeys the override and destroys itself doing it.",
+   "end": "died",
+   "ending": "The outside team watches home fail from the wrong side.",
+   "publicDeath": "overriding a safety system that meant it"
+  },
+  "dead-battery": {
+   "title": "Thermal Runaway",
+   "text": "The swollen rack becomes a problem no extinguisher can negotiate with.",
+   "end": "died",
+   "ending": "The colony gets one last sunrise.",
+   "publicDeath": "keeping one bad battery too many"
+  },
+  "dead-glove": {
+   "title": "Celebration Leak",
+   "text": "The smallest seal failure waits for the worst possible moment.",
+   "end": "died",
+   "ending": "Victory was one checklist too early.",
+   "publicDeath": "celebrating one checklist too soon"
+  }
+ }
+}

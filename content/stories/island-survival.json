@@ -1,0 +1,531 @@
+{
+ "id": "island-survival",
+ "theme": "island",
+ "title": "Lone Island Survival",
+ "tag": "Castaway",
+ "createdAt": "2026-04-18T08:40:00Z",
+ "summary": "After a shipwreck, survival depends on water, weather, and resisting the urge to spend energy badly.",
+ "start": [
+  "shore"
+ ],
+ "scenes": {
+  "shore": {
+   "title": "Wreckage On White Sand",
+   "text": "You wake face-down on a beach with salt in your lungs and wreckage still washing in. The sun is rising fast. Inland there is jungle. Along the coast, jagged black rock.",
+   "choices": [
+    {
+     "label": "Search The Tide Line",
+     "text": "Collect anything useful from the wreck while the sea is still giving things back.",
+     "result": "Not glamorous, but practical. Rope, a tarp, and half a dry crate can change a week.",
+     "next": "midday"
+    },
+    {
+     "label": "Climb For A Better View",
+     "text": "Get to high ground immediately and map the island before spending energy elsewhere.",
+     "result": "Good information, but the climb costs water you do not yet have.",
+     "next": "ridge"
+    },
+    {
+     "label": "Drink From A Bright Lagoon",
+     "text": "You find standing water inland and feel thirsty enough to risk it.",
+     "result": "The water is warm, stagnant, and full of the kind of life your stomach cannot survive.",
+     "next": "dead-water",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "midday": {
+   "title": "Heat Presses Down",
+   "text": "By noon you have scrap supplies, blistered hands, and a choice: build shade now, search for fresh water, or try to light a signal fire while the sky is clear.",
+   "choices": [
+    {
+     "label": "Build Shade First",
+     "text": "Use the tarp and driftwood to keep the sun from cooking you.",
+     "result": "Shelter before exhaustion is the smarter kind of action.",
+     "next": "shade-camp"
+    },
+    {
+     "label": "Search For Fresh Water",
+     "text": "Follow the greener strip of vegetation inland before dehydration worsens.",
+     "result": "The terrain is rough, but the plant line is promising.",
+     "next": "ridge-descent"
+    },
+    {
+     "label": "Light A Huge Signal Fire",
+     "text": "Burn a pile of palm fronds immediately so any ship offshore can spot you.",
+     "result": "The smoke is dramatic. So is the wildfire when the wind shifts.",
+     "next": "dead-fire",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "ridge": {
+   "title": "The Island From Above",
+   "text": "From the ridge you spot a stream cutting through the jungle, a reef on the far side, and storm clouds building in the late distance.",
+   "choices": [
+    {
+     "label": "Head For The Stream",
+     "text": "You head for the stream because everything else depends on water.",
+     "result": "The descent is rough, but the stream means time.",
+     "next": "stream"
+    },
+    {
+     "label": "Mark A Rescue Sign",
+     "text": "Arrange driftwood into a large SOS visible from the air before the weather changes.",
+     "result": "A good move as long as you keep it efficient and do not overextend.",
+     "next": "signal-hill"
+    },
+    {
+     "label": "Swim For The Reef",
+     "text": "You swim for the reef, hoping it has fish, shellfish, or a way around the island.",
+     "result": "The current between shore and reef is stronger than it looked from land.",
+     "next": "dead-current",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "shade-camp": {
+   "title": "First Shelter Above The Tide",
+   "text": "Your tarp shelter throws a thin patch of shade above the high-water line. The beach is safer now, but the jungle has water and the wreck still coughs supplies into the surf.",
+   "choices": [
+    {
+     "label": "Improve The Shelter Frame",
+     "text": "Anchor the tarp before the afternoon wind starts bullying it.",
+     "result": "The shelter becomes ugly, low, and stubborn.",
+     "next": "storm"
+    },
+    {
+     "label": "Make A Water Run",
+     "text": "Leave the shelter in place and follow insects toward fresh water.",
+     "result": "The shade buys enough recovery to make the walk smart instead of desperate.",
+     "next": "stream"
+    },
+    {
+     "label": "Sleep Through The Afternoon",
+     "text": "You are exhausted enough to risk losing the day.",
+     "result": "The tide reaches the lower supplies while you dream of being organized.",
+     "next": "dead-tide-sleep",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "ridge-descent": {
+   "title": "Steep Descent To Green",
+   "text": "The stream is visible below, but the descent is slick with leaf mold. A longer switchback winds through palms, and a bird path drops almost straight down.",
+   "choices": [
+    {
+     "label": "Take The Switchback",
+     "text": "Lose time but keep control of your footing.",
+     "result": "Slow feet are still attached feet.",
+     "next": "stream"
+    },
+    {
+     "label": "Follow The Bird Path",
+     "text": "Use roots and vines to climb down the shorter route.",
+     "result": "The vines hold, though they make no promises about tomorrow.",
+     "next": "jungle-smoke"
+    },
+    {
+     "label": "Slide Down The Slope",
+     "text": "Sit low and let gravity save time.",
+     "result": "Gravity loves being invited.",
+     "next": "dead-slope",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "signal-hill": {
+   "title": "Signal Hill In Bad Wind",
+   "text": "The SOS sign is visible from the ridge, but wind keeps moving your driftwood letters. A stand of pale stones nearby would hold shape better, and dark clouds are starting to climb the horizon.",
+   "choices": [
+    {
+     "label": "Weight The Letters With Stones",
+     "text": "Make the signal survive weather instead of just looking good now.",
+     "result": "The sign becomes less pretty and much harder to erase.",
+     "next": "storm"
+    },
+    {
+     "label": "Build A Smaller Backup Sign",
+     "text": "Make a second marker closer to camp before the storm.",
+     "result": "Redundancy is boring until it saves you.",
+     "next": "north-beach"
+    },
+    {
+     "label": "Wave Your Shirt From The Ridge",
+     "text": "You wave your shirt from the ridge, hoping someone is close enough to see movement.",
+     "result": "The wind takes your balance before rescue takes the hint.",
+     "next": "dead-ridge-wind",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "stream": {
+   "title": "Fresh Water, Thin Margin",
+   "text": "You find a narrow stream under broad-leaf plants. Nearby is a rocky overhang that could become shelter before nightfall.",
+   "choices": [
+    {
+     "label": "Boil And Store Water",
+     "text": "Use scrap metal and a small controlled fire to make the stream safer for the next day.",
+     "result": "Boring survival work is still survival work.",
+     "next": "storm"
+    },
+    {
+     "label": "Prepare The Overhang",
+     "text": "Turn the rocky ledge into a windbreak before the storm reaches shore.",
+     "result": "You trade perfect comfort for not dying in the rain. Good trade.",
+     "next": "storm"
+    },
+    {
+     "label": "Eat Bright Unknown Berries",
+     "text": "You eat the bright berries, choosing quick calories and postponing the consequences.",
+     "result": "Consequences arrive first.",
+     "next": "dead-berries",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "storm": {
+   "title": "Night Of Hard Rain",
+   "text": "The storm reaches the island after sunset. Wind tears at the palms, the surf goes violent, and every weak decision from the day wants payment.",
+   "choices": [
+    {
+     "label": "Stay Sheltered And Low",
+     "text": "Protect your heat, your stored water, and your energy until morning.",
+     "result": "It feels passive, but surviving the night is progress.",
+     "next": "morning-inventory"
+    },
+    {
+     "label": "Secure Your Supplies In The Rain",
+     "text": "Dash outside to anchor the tarp, rope, and salvage before the wind takes them.",
+     "result": "You keep more gear, but nearly spend yourself doing it.",
+     "next": "morning-inventory"
+    },
+    {
+     "label": "Run Back To The Beach",
+     "text": "You run back to the beach, hoping the storm drove more wreckage ashore before the surf gets worse.",
+     "result": "The surf beats you instead.",
+     "next": "dead-surf",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "morning-inventory": {
+   "title": "Morning Inventory",
+   "text": "The storm leaves the beach reshaped. Your shelter stands, barely. The signal mark is half gone, your water is low, and gulls circle something new on the reef.",
+   "choices": [
+    {
+     "label": "Repair The Signal Mark",
+     "text": "Use driftwood and pale stones to make the SOS visible again.",
+     "result": "The sign is crude, huge, and exactly what rescue pilots need.",
+     "next": "reef-cache"
+    },
+    {
+     "label": "Check Water Before Food",
+     "text": "Count drinkable water and plan the day around it.",
+     "result": "You catch the shortage early enough to fix it.",
+     "next": "reef-cache"
+    },
+    {
+     "label": "Chase The Gulls",
+     "text": "Something edible may have washed onto the reef.",
+     "result": "The reef cuts your feet and the tide starts taking back the path.",
+     "next": "dead-reef-cut",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "reef-cache": {
+   "title": "The Reef Gives Back",
+   "text": "At low tide, you find a sealed emergency drum wedged between coral heads. It is slick, heavy, and the tide is already turning.",
+   "choices": [
+    {
+     "label": "Use Rope To Haul It",
+     "text": "Anchor the rope on shore and pull from dry rock.",
+     "result": "The drum pops free without you joining it in the current.",
+     "next": "jungle-smoke"
+    },
+    {
+     "label": "Open It In Place",
+     "text": "Take only what you need before the tide rises.",
+     "result": "You salvage flares, a mirror, and packets of awful useful food.",
+     "next": "jungle-smoke"
+    },
+    {
+     "label": "Carry It Through The Channel",
+     "text": "Lift the whole drum and wade back quickly.",
+     "result": "The channel current uses the drum as an anchor with you attached.",
+     "next": "dead-drum",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "jungle-smoke": {
+   "title": "Smoke Behind The Palms",
+   "text": "Thin smoke rises from the jungle interior. It could be another survivor, a lightning fire, or steam from wet volcanic rock.",
+   "choices": [
+    {
+     "label": "Approach From Downwind",
+     "text": "Move quietly and smell the smoke before stepping into it.",
+     "result": "It smells like burned resin, not cooking. You slow down in time.",
+     "next": "volcanic-shelf"
+    },
+    {
+     "label": "Mark Your Trail",
+     "text": "Tie strips of cloth so you can return to shelter.",
+     "result": "The jungle becomes a maze with breadcrumbs.",
+     "next": "volcanic-shelf"
+    },
+    {
+     "label": "Shout For Survivors",
+     "text": "You shout for survivors because anyone out there needs to know you are alive.",
+     "result": "The shout startles nesting birds and sends you backward over a root into a ravine.",
+     "next": "dead-ravine",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "volcanic-shelf": {
+   "title": "Black Rock Shelf",
+   "text": "The smoke comes from hot volcanic vents under cracked black rock. Warm air could dry supplies, but one wrong step could open skin and bone.",
+   "choices": [
+    {
+     "label": "Dry Supplies At The Edge",
+     "text": "Use the heat without walking onto the thinnest crust.",
+     "result": "Your tarp dries, your matches survive, and your caution earns interest.",
+     "next": "north-beach"
+    },
+    {
+     "label": "Collect Warm Condensation",
+     "text": "Rig leaves and cloth near the vents to gather clean droplets.",
+     "result": "Slow water is still water.",
+     "next": "north-beach"
+    },
+    {
+     "label": "Cross The Shelf Directly",
+     "text": "You cross the shelf directly because the north side looks close.",
+     "result": "The rock does not deserve your trust.",
+     "next": "dead-vent",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "north-beach": {
+   "title": "The North Beach",
+   "text": "The north beach faces open water. You find turtle tracks, plastic debris, and a broken fishing float printed with letters from a distant coast.",
+   "choices": [
+    {
+     "label": "Build A Second Signal Site",
+     "text": "Make another visible mark where aircraft might approach.",
+     "result": "Two signals double the island's chances of being noticed.",
+     "next": "rain-catch"
+    },
+    {
+     "label": "Set A Passive Fish Trap",
+     "text": "Use stones and tide pools instead of wasting energy with a spear.",
+     "result": "The trap will not feed a feast, but it might feed tomorrow.",
+     "next": "rain-catch"
+    },
+    {
+     "label": "Follow Turtle Tracks Inland",
+     "text": "Eggs would solve hunger for days.",
+     "result": "The tracks lead into dense brush full of biting insects and no easy way back.",
+     "next": "dead-insects",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "rain-catch": {
+   "title": "Clouds Over The Ridge",
+   "text": "Afternoon clouds build over the ridge. You can gather rain if you prepare fast, but your shelter roof is still weak from the storm.",
+   "choices": [
+    {
+     "label": "Rig The Tarp For Water",
+     "text": "Angle the tarp into your clean containers.",
+     "result": "Rain turns from threat to supply.",
+     "next": "mirror-signal"
+    },
+    {
+     "label": "Patch The Shelter Roof",
+     "text": "Stay dry first, collect runoff second.",
+     "result": "You lose some water but keep your body temperature steady.",
+     "next": "mirror-signal"
+    },
+    {
+     "label": "Stand In The Rain And Drink",
+     "text": "Skip the tools and drink directly while it falls.",
+     "result": "You drink a little and lose the chance to store a lot.",
+     "next": "dead-hypothermia",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "mirror-signal": {
+   "title": "Flash On The Horizon",
+   "text": "Near evening, a tiny flash moves along the horizon. Maybe a boat. Maybe sunlight on waves. Your signal mirror is scratched but usable.",
+   "choices": [
+    {
+     "label": "Signal In Three Bursts",
+     "text": "Use a repeated pattern that looks intentional.",
+     "result": "The flash pauses, then changes direction.",
+     "next": "rescue-cove"
+    },
+    {
+     "label": "Add Smoke Behind The Signal",
+     "text": "Use damp leaves for contrast while flashing the mirror.",
+     "result": "Smoke and light make a better argument together.",
+     "next": "rescue-cove"
+    },
+    {
+     "label": "Run Into The Surf Waving",
+     "text": "Get closer so they can see a person.",
+     "result": "The rip current is closer than the boat.",
+     "next": "dead-rip",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "rescue-cove": {
+   "title": "Cove Of Orange Light",
+   "text": "The boat approaches a cove ringed by sharp coral. They cannot beach safely unless you guide them toward the sandy gap.",
+   "choices": [
+    {
+     "label": "Mark The Safe Channel",
+     "text": "Place bright cloth on both sides of the sandy gap.",
+     "result": "The boat threads the coral without tearing its hull.",
+     "next": "rescue"
+    },
+    {
+     "label": "Stay Visible On The Rocks",
+     "text": "Point calmly toward the safest entry and avoid the water.",
+     "result": "The crew reads your gestures and swings wide.",
+     "next": "rescue"
+    },
+    {
+     "label": "Swim Out To Meet Them",
+     "text": "You swim out to meet them because rescue looks close enough to reach.",
+     "result": "Close enough is still far enough for exhaustion to win.",
+     "next": "dead-last-swim",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "rescue": {
+   "title": "Second Sunrise",
+   "text": "Morning arrives clear and gold. A search plane turns once over the bay, then again slower when it catches the contrast of your shelter and signal mark.",
+   "end": "survived",
+   "ending": "You survive the island by choosing patience, water, and energy over panic."
+  },
+  "dead-water": {
+   "title": "Thirst Chose For You",
+   "text": "Clear-looking water and safe water are different species.",
+   "end": "died",
+   "ending": "The island wins by waiting.",
+   "publicDeath": "trusting water that only looked friendly"
+  },
+  "dead-tide-sleep": {
+   "title": "The Tide Keeps Time",
+   "text": "The shade is useful. Sleeping through the tide chart is not.",
+   "end": "died",
+   "ending": "The sea collects your supplies while the sun collects you.",
+   "publicDeath": "napping through the island's schedule"
+  },
+  "dead-slope": {
+   "title": "Fast Way Down",
+   "text": "The slope is happy to trade speed for skin, bone, and direction.",
+   "end": "died",
+   "ending": "You reach the bottom in pieces the map did not mention.",
+   "publicDeath": "letting gravity plan the route"
+  },
+  "dead-ridge-wind": {
+   "title": "Flag In The Wind",
+   "text": "A ridge is a poor place to learn how strong the gusts are.",
+   "end": "died",
+   "ending": "The shirt flies farther than you do.",
+   "publicDeath": "arguing with ridge wind"
+  },
+  "dead-fire": {
+   "title": "Signal Turned Wildfire",
+   "text": "A rescue fire that outruns you is just another disaster.",
+   "end": "died",
+   "ending": "Smoke rises long after you do not.",
+   "publicDeath": "making a signal bigger than their control"
+  },
+  "dead-current": {
+   "title": "Distance Lied",
+   "text": "The reef was close enough to tempt you and far enough to drown you.",
+   "end": "died",
+   "ending": "The sea takes back what it washed ashore.",
+   "publicDeath": "believing the ocean was smaller than it was"
+  },
+  "dead-berries": {
+   "title": "Foraging Without Knowledge",
+   "text": "Color is not consent.",
+   "end": "died",
+   "ending": "Hunger makes guesses. Biology grades them harshly.",
+   "publicDeath": "letting hunger do the botany"
+  },
+  "dead-surf": {
+   "title": "Night Surf",
+   "text": "Dark water is a bad place to negotiate with luck.",
+   "end": "died",
+   "ending": "The storm leaves no footprints to remember you by.",
+   "publicDeath": "arguing with storm surf"
+  },
+  "dead-reef-cut": {
+   "title": "Reef Fever",
+   "text": "Coral cuts are small until infection and heat make them enormous.",
+   "end": "died",
+   "ending": "The island wins through a wound you ignored.",
+   "publicDeath": "ignoring a small wound until it got ambitious"
+  },
+  "dead-drum": {
+   "title": "Too Much Salvage",
+   "text": "The emergency drum is useful because it floats. So do you, briefly.",
+   "end": "died",
+   "ending": "The tide keeps the supplies.",
+   "publicDeath": "trying to carry too much against the tide"
+  },
+  "dead-ravine": {
+   "title": "Bad Footing",
+   "text": "The jungle answers your shout with roots, stones, and gravity.",
+   "end": "died",
+   "ending": "No one hears the second sound.",
+   "publicDeath": "announcing themselves to bad footing"
+  },
+  "dead-vent": {
+   "title": "Thin Crust",
+   "text": "The volcanic shelf breaks exactly where it looked safest.",
+   "end": "died",
+   "ending": "Heat solves the rescue problem permanently.",
+   "publicDeath": "trusting ground that was only pretending"
+  },
+  "dead-insects": {
+   "title": "Swarmed Inland",
+   "text": "The brush is full of bites, fever, and no landmarks.",
+   "end": "died",
+   "ending": "You vanish twenty minutes from your own shelter.",
+   "publicDeath": "wandering into the island's meaner furniture"
+  },
+  "dead-hypothermia": {
+   "title": "Warm Island, Cold Rain",
+   "text": "Wet skin and wind steal heat even in paradise.",
+   "end": "died",
+   "ending": "The rain fills containers you never set out.",
+   "publicDeath": "forgetting warm islands can still steal heat"
+  },
+  "dead-rip": {
+   "title": "Ripped Away",
+   "text": "The surf moves sideways faster than you can swim forward.",
+   "end": "died",
+   "ending": "The boat sees the smoke, not you.",
+   "publicDeath": "chasing hope into moving water"
+  },
+  "dead-last-swim": {
+   "title": "Last Swim",
+   "text": "Rescue is close enough to make you careless.",
+   "end": "died",
+   "ending": "The coral marks the boundary you should not have crossed.",
+   "publicDeath": "getting careless when rescue was close"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+# Never publish these: database login and player data
+api/config.php
+api/data/*
+!api/data/.htaccess
+node_modules/
+.DS_Store

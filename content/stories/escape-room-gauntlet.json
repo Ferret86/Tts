@@ -1,0 +1,2975 @@
+{
+ "id": "escape-room-gauntlet",
+ "theme": "escape-room",
+ "title": "The Midnight Gauntlet",
+ "tag": "Puzzle House",
+ "createdAt": "2026-04-21T12:00:00Z",
+ "summary": "A lethal escape room tests observation, machinery, and performance across several elegant rooms that hate shortcuts.",
+ "start": [
+  "start-01"
+ ],
+ "scenes": {
+  "start-01": {
+   "title": "The Hourglass Door",
+   "text": "You wake in a velvet-lined chair beneath a chandelier of cracked glass. Hidden gears turn somewhere above you with a slow metallic heartbeat. A voice speaks through old speakers: 'Six rooms. One way out. Intelligence is admired. Panic is rewarded with pain.' A bronze pedestal offers three plaques: OBSERVE, REPAIR, and PERFORM. Red digits above the sealed exit begin counting down from 60:00.",
+   "choices": [
+    {
+     "label": "Observe",
+     "text": "Study the house before letting it study you.",
+     "result": "You choose patience, reflection, and the quiet suspicion that decorative objects are rarely decorative here.",
+     "next": "obs-01"
+    },
+    {
+     "label": "Repair",
+     "text": "Treat the gauntlet like a broken machine with a way behind the walls.",
+     "result": "You choose tools, panels, and the ugly service logic beneath the polished nightmare.",
+     "next": "mech-01"
+    },
+    {
+     "label": "Perform",
+     "text": "Play whatever role the room expects and look for the stage marks.",
+     "result": "You choose theater, misdirection, and the dangerous comfort of pretending you belong.",
+     "next": "deceit-01"
+    }
+   ]
+  },
+  "dead-obs-01-a": {
+   "title": "Burn The Card",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The flash-treated card erupts into fire jets from the table base before the first room is truly solved.",
+   "publicDeath": "testing hidden ink with open flame"
+  },
+  "dead-obs-01-b": {
+   "title": "Force The Door",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Steel spikes punch outward from the frame and floor. The trap was waiting for impatience.",
+   "publicDeath": "forcing a door designed to punish impatience"
+  },
+  "obs-01": {
+   "title": "Truth Seen Twice",
+   "text": "The first hidden foyer opens with portraits along the walls and a locked door marked ROOM I. A candle, a silver hand mirror, and a folded card sit on a side table. The card reads, 'Truth is safest when seen twice.' The painted eyes feel less like decoration and more like witnesses.",
+   "choices": [
+    {
+     "label": "Use The Hand Mirror",
+     "text": "Inspect the portraits and card from different angles.",
+     "result": "The observation route carries you through truth seen twice, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-02"
+    },
+    {
+     "label": "Burn The Card",
+     "text": "Light the candle and test for hidden ink.",
+     "result": "The flash-treated card erupts into fire jets from the table base before the first room is truly solved.",
+     "next": "dead-obs-01-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force The Door",
+     "text": "Put your shoulder into ROOM I.",
+     "result": "Steel spikes punch outward from the frame and floor. The trap was waiting for impatience.",
+     "next": "dead-obs-01-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-02-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-obs-02-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "obs-02": {
+   "title": "The Woman In Black",
+   "text": "In the mirror, one portrait changes. A stern woman in black does not look at you; her reflected gaze points toward the fireplace mantel. Reflected words appear under the clue: 'The left eye sees the first key.' Her painted left eye catches a tiny brass glint.",
+   "choices": [
+    {
+     "label": "Press The Brass Eye",
+     "text": "Touch the small brass piece without tearing at the frame.",
+     "result": "The observation route carries you through the woman in black, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-03"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-obs-02-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-obs-02-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-03-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-obs-03-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "obs-03": {
+   "title": "The First Token",
+   "text": "A drawer opens beneath the portrait, holding a triangular brass token engraved with 1. The mantel has three recesses: triangle, square, and circle. Above them is carved, 'Order is memory. Memory is exit.' The room has started teaching rules, which is rude, but useful.",
+   "choices": [
+    {
+     "label": "Use The Triangle",
+     "text": "Place the first token into the triangular recess.",
+     "result": "The observation route carries you through the first token, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-04"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-obs-03-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-obs-03-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-04-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-obs-04-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "obs-04": {
+   "title": "Reflected Flame",
+   "text": "A second portrait pivots open. Inside waits a square token marked 2 and a note: 'Only the reflected candle tells the honest time.' Across the room, the mirror shows the unlit candle as if its flame would lean sharply toward the right wall.",
+   "choices": [
+    {
+     "label": "Follow The Reflection",
+     "text": "Look for a dial or object aligned with the reflected flame.",
+     "result": "The observation route carries you through reflected flame, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-05"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-obs-04-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-obs-04-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-05-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-obs-05-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "obs-05": {
+   "title": "The Lion Mouth",
+   "text": "A grandfather clock stands half hidden by curtains. In the mirror, its frozen hand seems to point directly at a carved lion head on the opposite wall. The lion's open mouth is dark, narrow, and far too smug for furniture.",
+   "choices": [
+    {
+     "label": "Inspect With The Mirror",
+     "text": "Check the lion's mouth from a safe angle first.",
+     "result": "The observation route carries you through the lion mouth, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-06"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-obs-05-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-obs-05-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-06-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-obs-06-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "obs-06": {
+   "title": "Wire Behind Teeth",
+   "text": "The mirror reveals a thin wire stretched inside the lion's mouth. Beneath it, resting on a lower ledge, is a circular brass token engraved 3. A side seam near the lion head suggests the trap has a polite off switch.",
+   "choices": [
+    {
+     "label": "Find The Hidden Catch",
+     "text": "Search the seam before taking the token.",
+     "result": "The observation route carries you through wire behind teeth, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-07"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-obs-06-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-obs-06-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-07-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-obs-07-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "obs-07": {
+   "title": "Shape Memory",
+   "text": "The circular token comes free safely. Back at the mantel, the triangle already waits in place. The square and circle recesses sit beside it, silent and judgmental. The painted woman seems almost approving in the low light.",
+   "choices": [
+    {
+     "label": "Complete The Order",
+     "text": "Insert the square token, then the circular token.",
+     "result": "The observation route carries you through shape memory, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-08"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-obs-07-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-obs-07-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-08-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-obs-08-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "obs-08": {
+   "title": "A Straight Path Lies",
+   "text": "ROOM I unlocks into a mirrored gallery. Tall panels divide the chamber into angular corridors, and white letters glow across the floor: 'A straight path is a lie.' The far door is visible, which already makes it suspicious.",
+   "choices": [
+    {
+     "label": "Study The Reflections",
+     "text": "Pause before entering and compare the real floor to the mirrored one.",
+     "result": "The observation route carries you through a straight path lies, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-09"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-obs-08-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-obs-08-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-09-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-obs-09-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "obs-09": {
+   "title": "False Corridors",
+   "text": "Some reflections refuse to match the real floor. One reflected path shows no ceiling vent above it; the other routes hide tiny circular nozzles. The lie is not the mirror. The lie is the easy corridor.",
+   "choices": [
+    {
+     "label": "Take The Vent-Free Route",
+     "text": "Move slowly through the path shown safe in reflection.",
+     "result": "The observation route carries you through false corridors, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-10"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-obs-09-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-obs-09-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-10-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-obs-10-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "obs-10": {
+   "title": "Color Reveals Danger",
+   "text": "The safe route ends at a pedestal holding red, green, and blue glass lenses. Opposite it, a locked panel reads, 'Color reveals danger, not safety.' Faint lines cross the next section, almost invisible to the naked eye.",
+   "choices": [
+    {
+     "label": "Use The Red Lens",
+     "text": "Reveal the hidden beam layout with the red glass.",
+     "result": "The observation route carries you through color reveals danger, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-11"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-obs-10-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-obs-10-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-11-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-obs-11-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "obs-11": {
+   "title": "The Wire Web",
+   "text": "Through the red lens, pressure wires cross the floor in a cruel web. Only a thin zigzag remains open. A brass lever waits at the far end, distorted by mirrored depth.",
+   "choices": [
+    {
+     "label": "Memorize The Zigzag",
+     "text": "Use the lens often and follow the narrow safe line.",
+     "result": "The observation route carries you through the wire web, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-12"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-obs-11-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-obs-11-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-12-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-obs-12-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "obs-12": {
+   "title": "Clock Room Chorus",
+   "text": "The lever opens ROOM II, a chamber stacked with clocks. Some tick forward, some backward. A long table holds a pocket watch, a metronome, and a brass key suspended over a shallow bowl of mercury.",
+   "choices": [
+    {
+     "label": "Listen First",
+     "text": "Find the true rhythm before touching the table.",
+     "result": "The observation route carries you through clock room chorus, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-13"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-obs-12-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-obs-12-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-13-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-obs-13-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "obs-13": {
+   "title": "Seven Beats",
+   "text": "A pattern repeats every seven beats: short, short, pause, short, pause, short, short. The metronome can be set left, center, or right. The pocket watch is frozen at 7:20, and the table inscription reads, 'Time opens for those who respect its shape.'",
+   "choices": [
+    {
+     "label": "Match The Metronome",
+     "text": "Set the metronome to the seven-beat pattern.",
+     "result": "The observation route carries you through seven beats, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-14"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-obs-13-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-obs-13-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-14-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-obs-14-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "obs-14": {
+   "title": "Seven Two Zero",
+   "text": "Three clocks stop. Their hands point to 7, 2, and 0. The brass key lowers slightly, no longer sparking. A small panel behind the clock faces shows three numbered slots.",
+   "choices": [
+    {
+     "label": "Set 7-2-0",
+     "text": "Rotate the stopped clocks into the order 7, 2, 0.",
+     "result": "The observation route carries you through seven two zero, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-15"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-obs-14-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-obs-14-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-15-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-obs-15-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "obs-15": {
+   "title": "The Honest Pendulum",
+   "text": "A drawer opens with a winding handle and a note: 'The hour escapes when the pendulum is honest.' At the far wall, a giant pendulum swings under the next sealed door, uneven by just enough to feel intentional.",
+   "choices": [
+    {
+     "label": "Observe The Pendulum",
+     "text": "Fit the handle into the base and watch before changing anything.",
+     "result": "The observation route carries you through the honest pendulum, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-16"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-obs-15-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-obs-15-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-16-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-obs-16-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "obs-16": {
+   "title": "Missing Tooth",
+   "text": "Every seventh swing stutters because one gear tooth is missing. The handle can turn left, right, or left-right-left. The word 'honest' in the note suddenly feels less poetic and more like calibration.",
+   "choices": [
+    {
+     "label": "Turn Right Once",
+     "text": "Realign the gear with one careful clockwise turn.",
+     "result": "The observation route carries you through missing tooth, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-17"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-obs-16-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-obs-16-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-17-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-obs-17-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "obs-17": {
+   "title": "The Flooded Library",
+   "text": "ROOM III is a narrow library with ankle-deep water flowing over stone. Tall shelves rise on both sides. Four lanterns throw trembling reflections. A plaque reads, 'Weight chooses what floats and what drowns.'",
+   "choices": [
+    {
+     "label": "Study The Water",
+     "text": "Read the ripples, labels, and lantern reflections before moving.",
+     "result": "The observation route carries you through the flooded library, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-18"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-obs-17-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-obs-17-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-18-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-obs-18-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "obs-18": {
+   "title": "Four Book Weights",
+   "text": "Ripples reveal submerged pressure plates. Shelf labels read AIR, IRON, SALT, and GLASS. Four book-shaped weights hang from hooks, each made from the named material. The lantern light makes all of them look useful, which is usually a threat.",
+   "choices": [
+    {
+     "label": "Test The Ripples",
+     "text": "Dip each material and compare how the water reacts.",
+     "result": "The observation route carries you through four book weights, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-19"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-obs-18-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-obs-18-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-19-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-obs-19-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "obs-19": {
+   "title": "True Lightness",
+   "text": "The AIR weight is hollow. Behind its shelf, reflected in the lantern light, is a bronze scale with three positions: LIGHT, TRUE, and HEAVY. The room is not asking which weight is light. It is asking which lightness is true.",
+   "choices": [
+    {
+     "label": "Air On True",
+     "text": "Place the AIR weight on the TRUE position.",
+     "result": "The observation route carries you through true lightness, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-20"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-obs-19-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-obs-19-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-20-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-obs-20-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "obs-20": {
+   "title": "Raised Stones",
+   "text": "A line of submerged floor stones rises half an inch above the water, forming a visible path. At the far end, a chain hangs beside a grate. Behind the grate, warm orange light pulses from the next chamber.",
+   "choices": [
+    {
+     "label": "Follow The Stones",
+     "text": "Cross the raised path carefully and reach the chain.",
+     "result": "The observation route carries you through raised stones, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-21"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-obs-20-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-obs-20-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-21-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-obs-21-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "obs-21": {
+   "title": "Furnace Hall",
+   "text": "The chain raises the grate and drains water into a furnace hall of copper pipes, glowing coils, and hot metallic air. A sealed door marked ROOM IV waits beyond a console with switches labeled CURRENT, PRESSURE, and VENT.",
+   "choices": [
+    {
+     "label": "Read The Gauges",
+     "text": "Find the unstable system before touching the switches.",
+     "result": "The observation route carries you through furnace hall, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-22"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-obs-21-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-obs-21-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-22-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-obs-22-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "obs-22": {
+   "title": "Relief Before Ignition",
+   "text": "Tiny gauges show CURRENT steady, VENT half-open, and PRESSURE trembling in the red zone. A warning plate reads, 'Relief before ignition. Balance before force.' A removable copper rod rests under the console glass.",
+   "choices": [
+    {
+     "label": "Lower Pressure",
+     "text": "Adjust PRESSURE before touching anything else.",
+     "result": "The observation route carries you through relief before ignition, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-23"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-obs-22-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-obs-22-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-23-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-obs-23-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "obs-23": {
+   "title": "Eye Wave Flame",
+   "text": "A turbine turns slowly. Above it, three rotating rings show a wave, an eye, and a flame. A plaque beneath them reads, 'See, then calm, then burn.' The room has apparently joined the poetry club.",
+   "choices": [
+    {
+     "label": "Eye, Wave, Flame",
+     "text": "Align the rings in the order the plaque implies.",
+     "result": "The observation route carries you through eye wave flame, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-24"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-obs-23-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-obs-23-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-24-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-obs-24-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "obs-24": {
+   "title": "Insulated Handle",
+   "text": "The rings lock into place. A hidden panel reveals an insulated handle. Through a grated floor section, orange light pulses below like a mechanical heart, close enough to tempt curiosity and far enough to survive without it.",
+   "choices": [
+    {
+     "label": "Pull The Handle",
+     "text": "Use the insulated handle now that the sequence is stable.",
+     "result": "The observation route carries you through insulated handle, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-25"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-obs-24-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-obs-24-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-25-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-obs-25-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "obs-25": {
+   "title": "The Black Marble Hall",
+   "text": "ROOM IV opens into a domed final hall of black marble and brass. A crystal hourglass glows on the central pedestal. Three exit doors surround it, and writing on the floor reads, 'Every room has told you who lies.'",
+   "choices": [
+    {
+     "label": "Review The Pattern",
+     "text": "Think through the rules before touching the hourglass.",
+     "result": "The observation route carries you through the black marble hall, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-26"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-obs-25-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-obs-25-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-26-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-obs-26-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "obs-26": {
+   "title": "The Honest Symbol",
+   "text": "Reflection revealed truth, straight paths lied, sequence mattered, true lightness opened water, and ordered symbols calmed fire. Above the exits are a straight line, a flame, and a mirrored eye. One symbol fits the house you survived.",
+   "choices": [
+    {
+     "label": "Mirrored Eye",
+     "text": "Approach the door marked by reflection.",
+     "result": "The observation route carries you through the honest symbol, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-27"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-obs-26-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-obs-26-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-27-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-obs-27-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "obs-27": {
+   "title": "Seen Twice",
+   "text": "The mirrored-eye door has no handle, only a recess shaped like the brass key from the clock room. Beside it, a faint line reads, 'Seen twice, chosen once.' The hand mirror feels heavier in your pocket.",
+   "choices": [
+    {
+     "label": "Key And Mirror",
+     "text": "Use the brass key, then inspect the hourglass through the mirror.",
+     "result": "The observation route carries you through seen twice, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-28"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-obs-27-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-obs-27-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-28-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-obs-28-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "obs-28": {
+   "title": "The Floor Seam",
+   "text": "In reflection, the hourglass light points to a narrow seam in the black marble near the mirrored-eye door. Inside the seam is a hidden latch, almost invisible unless the room is seen twice.",
+   "choices": [
+    {
+     "label": "Open The Latch",
+     "text": "Lift the floor latch before touching the door again.",
+     "result": "The observation route carries you through the floor seam, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-29"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-obs-28-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-obs-28-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-29-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-obs-29-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "obs-29": {
+   "title": "Two Honest Eyes",
+   "text": "The latch reveals a black steel key and a final note: 'The house has one true heart, but two honest eyes.' The mirrored-eye door now shows a second hidden recess lower down.",
+   "choices": [
+    {
+     "label": "Use Both Keys",
+     "text": "Insert the black key below while leaving the brass key above.",
+     "result": "The observation route carries you through two honest eyes, and the next chamber reveals another rule hidden under the show.",
+     "next": "obs-30"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-obs-29-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-obs-29-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-obs-30-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-obs-30-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "obs-30": {
+   "title": "Exit Under Moonlight",
+   "text": "Both keys turn with a deep metallic sigh. The mirrored-eye door opens inward to a moonlit corridor beyond the game house. Cold night air spills in. Behind you, the speaker crackles with what might almost be disappointment.",
+   "choices": [
+    {
+     "label": "Leave Immediately",
+     "text": "Step into the night and do not look back.",
+     "result": "The observation route carries you through exit under moonlight, and the next chamber reveals another rule hidden under the show.",
+     "next": "end-obs"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-obs-30-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-obs-30-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "end-obs": {
+   "title": "Moonlit Corridor",
+   "text": "Cold night air spills across the black marble behind you.",
+   "end": "survived",
+   "ending": "SUCCESS: You escaped the Midnight Gauntlet through observation, memory, and patience. The house taught its rules, and you were disciplined enough to learn them."
+  },
+  "dead-mech-01-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-mech-01-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "mech-01": {
+   "title": "Service Access",
+   "text": "The room reshapes into a harsher foyer with exposed gears behind glass, floor grates, and a workbench holding pliers, a brass screwdriver, and coiled wire. The first door reads ROOM I / SERVICE ACCESS.",
+   "choices": [
+    {
+     "label": "Inspect The Bench",
+     "text": "Read the plate and panel before using the tools.",
+     "result": "The repair route carries you through service access, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-02"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-mech-01-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-mech-01-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-02-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-mech-02-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "mech-02": {
+   "title": "Denied, Not Locked",
+   "text": "A brass plate reads, 'The door is not locked. It is denied.' A small gearbox has sockets for TENSION, ALIGNMENT, and RETURN, while the screwdriver fits a recessed panel by the doorframe.",
+   "choices": [
+    {
+     "label": "Open The Doorframe Panel",
+     "text": "Use the brass screwdriver where it actually belongs.",
+     "result": "The repair route carries you through denied, not locked, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-03"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-mech-02-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-mech-02-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-03-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-mech-03-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "mech-03": {
+   "title": "Outside Inward",
+   "text": "Three brass discs marked 4, 9, and 2 do not mesh correctly. A scratched note says, 'Load from the outside inward.' The smallest disc in the center has been crossed out by someone who learned better.",
+   "choices": [
+    {
+     "label": "Set 9-4-2",
+     "text": "Arrange the discs outer to inner: 9, 4, 2.",
+     "result": "The repair route carries you through outside inward, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-04"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-mech-03-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-mech-03-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-04-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-mech-04-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "mech-04": {
+   "title": "Power After Alignment",
+   "text": "The service door clicks but stays closed. A panel near the workbench reveals three contacts and the warning, 'Power only after alignment.' The wire can bridge exactly one pair.",
+   "choices": [
+    {
+     "label": "Bridge Left And Center",
+     "text": "Use the coiled wire on one careful connection.",
+     "result": "The repair route carries you through power after alignment, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-05"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-mech-04-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-mech-04-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-05-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-mech-05-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "mech-05": {
+   "title": "Behind The Show",
+   "text": "The service door opens into a narrow maintenance corridor behind the beautiful parts of the house. Through wall slits you can see the mirror gallery from its hidden rear side. A toolbox sits on rails at your feet.",
+   "choices": [
+    {
+     "label": "Take The Toolbox",
+     "text": "Bring the service kit with you along the corridor.",
+     "result": "The repair route carries you through behind the show, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-06"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-mech-05-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-mech-05-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-06-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-mech-06-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "mech-06": {
+   "title": "Reset Optics",
+   "text": "The toolbox contains a hand crank, an insulated glove, a prism rod, and a folded schematic: 'Guest route is lethal. Service route resets optics from behind.' A panel controls mirror angles.",
+   "choices": [
+    {
+     "label": "Use The Schematic",
+     "text": "Reset the mirror array from the control panel.",
+     "result": "The repair route carries you through reset optics, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-07"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-mech-06-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-mech-06-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-07-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-mech-07-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "mech-07": {
+   "title": "Maintenance Mode",
+   "text": "A hatch opens into the rear of the mirror room. The visible puzzle looks deactivated, and a locking wheel on the far side controls the clock room door.",
+   "choices": [
+    {
+     "label": "Use The Hand Crank",
+     "text": "Engage the crank with the locking wheel assembly.",
+     "result": "The repair route carries you through maintenance mode, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-08"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-mech-07-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-mech-07-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-08-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-mech-08-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "mech-08": {
+   "title": "Fourth Resistance",
+   "text": "The wheel resists every fourth rotation. A small indicator flips between red, amber, and green. The lock wants a precise stopping point, not strength.",
+   "choices": [
+    {
+     "label": "Stop On Green",
+     "text": "Turn to the fourth resistance point and stop at green.",
+     "result": "The repair route carries you through fourth resistance, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-09"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-mech-08-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-mech-08-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-09-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-mech-09-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "mech-09": {
+   "title": "False Ticking",
+   "text": "The clock room opens from the service side. You can see the pendulum motor, hidden table wiring, and a relay tag: 'Remove load before correcting oscillation.'",
+   "choices": [
+    {
+     "label": "Open The Relay Box",
+     "text": "Inspect which load line feeds the false clocks.",
+     "result": "The repair route carries you through false ticking, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-10"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-mech-09-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-mech-09-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-10-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-mech-10-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "mech-10": {
+   "title": "Kill The Lie",
+   "text": "Three braided cables are labeled DISPLAY, LOAD, and FEEDBACK. DISPLAY creates false ticking, while FEEDBACK protects the suspended key. A note says, 'Kill the lie, keep the loop.'",
+   "choices": [
+    {
+     "label": "Disconnect Display",
+     "text": "Silence only the false ticking.",
+     "result": "The repair route carries you through kill the lie, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-11"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-mech-10-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-mech-10-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-11-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-mech-11-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "mech-11": {
+   "title": "Calibration Port",
+   "text": "With the false ticking gone, the key lowers slightly. A calibration port opens in the pendulum motor housing, just large enough for the brass screwdriver.",
+   "choices": [
+    {
+     "label": "Calibrate The Motor",
+     "text": "Turn the port one notch clockwise before taking the key.",
+     "result": "The repair route carries you through calibration port, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-12"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-mech-11-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-mech-11-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-12-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-mech-12-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "mech-12": {
+   "title": "Library From Behind",
+   "text": "The far maintenance hatch opens behind the flooded library shelves. Counterweights, chains, and hidden plates are visible through gaps in the wood.",
+   "choices": [
+    {
+     "label": "Trace The Trap Weights",
+     "text": "Use the service catwalk behind the shelves.",
+     "result": "The repair route carries you through library from behind, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-13"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-mech-12-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-mech-12-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-13-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-mech-13-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "mech-13": {
+   "title": "Air Counterweight",
+   "text": "Four shelf chains are labeled AIR, IRON, SALT, and GLASS. The AIR chain links to the safe-stone lift. A maintenance winch can shift one counterweight manually.",
+   "choices": [
+    {
+     "label": "Engage Air",
+     "text": "Move the AIR counterweight into position.",
+     "result": "The repair route carries you through air counterweight, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-14"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-mech-13-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-mech-13-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-14-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-mech-14-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "mech-14": {
+   "title": "Unstable Plates",
+   "text": "A service ladder descends to the raised stones. Near the chain that opens the grate, two pressure plates still look active beneath the thin water.",
+   "choices": [
+    {
+     "label": "Wedge One Plate",
+     "text": "Use the prism rod to hold one plate while stepping over the other.",
+     "result": "The repair route carries you through unstable plates, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-15"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-mech-14-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-mech-14-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-15-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-mech-15-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "mech-15": {
+   "title": "Steam Recovery",
+   "text": "The chain drains the library into the furnace hall. From behind a grated service screen, you can see gauges, bypass valves, and three levers for STEAM RECOVERY, PRESSURE BLEED, and OUTPUT.",
+   "choices": [
+    {
+     "label": "Read The Service Strip",
+     "text": "Follow the maintenance order before entering the heat.",
+     "result": "The repair route carries you through steam recovery, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-16"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-mech-15-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-mech-15-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-16-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-mech-16-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "mech-16": {
+   "title": "Recover Steam",
+   "text": "PRESSURE is high, CURRENT stable, and STEAM RECOVERY disabled. The levers are close enough to touch but arranged like a warning in metal.",
+   "choices": [
+    {
+     "label": "Enable Steam Recovery",
+     "text": "Redirect vapor into the side coils first.",
+     "result": "The repair route carries you through recover steam, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-17"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-mech-16-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-mech-16-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-17-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-mech-17-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "mech-17": {
+   "title": "Step Two",
+   "text": "Steam recovery steadies the room. The bleed valve can now be opened in graduated steps marked 1, 2, and 3. The gauge trembles just above safe range.",
+   "choices": [
+    {
+     "label": "Bleed To Step Two",
+     "text": "Open pressure relief to step 2 and watch the gauge.",
+     "result": "The repair route carries you through step two, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-18"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-mech-17-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-mech-17-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-18-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-mech-18-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "mech-18": {
+   "title": "Engage Output",
+   "text": "The OUTPUT lever unlocks. A diagram warns about a glowing conductor coil under the floor grate, helpfully implying that the floor grate is not a place for feet.",
+   "choices": [
+    {
+     "label": "Pull Output Safely",
+     "text": "Engage output while staying clear of the grate.",
+     "result": "The repair route carries you through engage output, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-19"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-mech-18-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-mech-18-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-19-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-mech-19-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "mech-19": {
+   "title": "The Hidden Exit Logic",
+   "text": "The final chamber opens from the service side. False doors run on hydraulic tracks, the pedestal hides clamps, and the real exit uses a double-key deadbolt concealed behind a decorative arch.",
+   "choices": [
+    {
+     "label": "Find Service Controls",
+     "text": "Look for controls that retract false-door hydraulics.",
+     "result": "The repair route carries you through the hidden exit logic, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-20"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-mech-19-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-mech-19-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-20-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-mech-20-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "mech-20": {
+   "title": "One Danger At A Time",
+   "text": "A cabinet holds toggles labeled DOORS, PEDESTAL, and LIGHTING. A note says, 'Do not disable all systems at once.' It allows one danger to be neutralized while preserving final lock logic.",
+   "choices": [
+    {
+     "label": "Disable Doors",
+     "text": "Lock the false exits before approaching the real one.",
+     "result": "The repair route carries you through one danger at a time, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-21"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-mech-20-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-mech-20-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-21-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-mech-21-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "mech-21": {
+   "title": "Missing Black Key",
+   "text": "The service walkway leads to a junction box with two keyholes: brass and black steel. You have the brass key from the clock room, but the lower keyhole remains empty.",
+   "choices": [
+    {
+     "label": "Search The Arch",
+     "text": "Look for the hidden black key instead of forcing the lock.",
+     "result": "The repair route carries you through missing black key, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-22"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-mech-21-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-mech-21-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-22-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-mech-22-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "mech-22": {
+   "title": "Final Reset",
+   "text": "Behind a removable brass trim piece, a black steel service key rests on a tag reading FINAL RESET. Two tiny screws hold the trim in place.",
+   "choices": [
+    {
+     "label": "Remove The Trim",
+     "text": "Unscrew the plate carefully and take the black key.",
+     "result": "The repair route carries you through final reset, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-23"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-mech-22-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-mech-22-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-23-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-mech-23-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "mech-23": {
+   "title": "Primary Before Reset",
+   "text": "At the junction box, an engraving reads, 'Primary before reset.' The brass keyhole sits higher; the black keyhole is lower and slightly recessed.",
+   "choices": [
+    {
+     "label": "Brass Then Black",
+     "text": "Insert the brass key first, then the black reset key.",
+     "result": "The repair route carries you through primary before reset, and the next chamber reveals another rule hidden under the show.",
+     "next": "mech-24"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-mech-23-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-mech-23-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-mech-24-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-mech-24-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "mech-24": {
+   "title": "Not Meant To See This",
+   "text": "A hidden panel slides back to reveal the real exit lock wheel. A green indicator lights. The speaker overhead says, almost dryly, 'You were not meant to see this part.'",
+   "choices": [
+    {
+     "label": "Turn The Wheel",
+     "text": "Open the lock until it stops naturally and leave.",
+     "result": "The repair route carries you through not meant to see this, and the next chamber reveals another rule hidden under the show.",
+     "next": "end-mech"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-mech-24-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-mech-24-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "end-mech": {
+   "title": "Solved From Behind",
+   "text": "The exit wheel stops naturally, and the service door opens into the real night.",
+   "end": "survived",
+   "ending": "SUCCESS: You escaped the Midnight Gauntlet through maintenance logic, sequencing, and technical discipline. You did not solve the show; you solved the machine behind it."
+  },
+  "dead-deceit-01-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-deceit-01-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "deceit-01": {
+   "title": "Stage Set Foyer",
+   "text": "Velvet curtains slide over the walls. Spotlights click on, and the foyer becomes a stage-set version of itself: exaggerated portraits, a host podium, and a sign reading, 'Guests survive by playing their part.' A silver mask rests on the podium.",
+   "choices": [
+    {
+     "label": "Take The Mask",
+     "text": "Inspect the podium and mask before entering the role.",
+     "result": "The performance route carries you through stage set foyer, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-02"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-deceit-01-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-deceit-01-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-02-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-deceit-02-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "deceit-02": {
+   "title": "Floor Marks",
+   "text": "Cue cards under the podium read, 'The audience believes confidence. The house believes choreography.' A sketch marks three safe positions. The mask has clear, dark, and mirrored eye settings.",
+   "choices": [
+    {
+     "label": "Use Mirrored Mask",
+     "text": "Move only between the marked floor positions.",
+     "result": "The performance route carries you through floor marks, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-03"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-deceit-02-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-deceit-02-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-03-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-deceit-03-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "deceit-03": {
+   "title": "Stagehand Clearance",
+   "text": "The arrows lead to a portrait of a smiling ringmaster. Beneath it are a speaking tube and brass button. Above them is written, 'Answer as if you belong here.'",
+   "choices": [
+    {
+     "label": "Claim Stagehand Clearance",
+     "text": "Press the button and say you are resetting props.",
+     "result": "The performance route carries you through stagehand clearance, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-04"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-deceit-03-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-deceit-03-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-04-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-deceit-04-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "deceit-04": {
+   "title": "Crew Route Above",
+   "text": "ROOM I opens into the mirror gallery, now dressed with rigging and prop panels. Through the mirrored mask, a hidden sign reads, 'Crew route above. Guest route below.' A crank ladder waits in a wall box.",
+   "choices": [
+    {
+     "label": "Release The Ladder",
+     "text": "Take the overhead rigging route.",
+     "result": "The performance route carries you through crew route above, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-05"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-deceit-04-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-deceit-04-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-05-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-deceit-05-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "deceit-05": {
+   "title": "Lighting Booth",
+   "text": "From the rigging, pressure zones and gas vents are visible below. A narrow catwalk reaches a booth with controls labeled LIGHT, SOUND, and CURTAIN.",
+   "choices": [
+    {
+     "label": "Drop The Curtain",
+     "text": "Use CURTAIN to cover the lethal floor lanes.",
+     "result": "The performance route carries you through lighting booth, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-06"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-deceit-05-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-deceit-05-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-06-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-deceit-06-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "deceit-06": {
+   "title": "Side Stage Door",
+   "text": "The curtain creates a safe route to the clock room door. In the booth drawer, a stage manager's cue sheet reads, 'Time scene requires rhythm, not force.'",
+   "choices": [
+    {
+     "label": "Take The Cue Sheet",
+     "text": "Enter the clock room through the side stage door.",
+     "result": "The performance route carries you through side stage door, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-07"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-deceit-06-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-deceit-06-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-07-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-deceit-07-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "deceit-07": {
+   "title": "Conductor's Stand",
+   "text": "The clock room looks like a theatrical set. A conductor's stand holds a baton and notation: short-short-long, short, long, short-short. The brass key shines above mercury like a spotlighted prop.",
+   "choices": [
+    {
+     "label": "Tap The Rhythm",
+     "text": "Use the baton on the conductor's stand.",
+     "result": "The performance route carries you through conductor's stand, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-08"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-deceit-07-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-deceit-07-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-08-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-deceit-08-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "deceit-08": {
+   "title": "Seven Two Zero Cue",
+   "text": "Three clocks illuminate in sequence: 7, 2, and 0. The spotlight on the key dims, and a trapdoor opens near the stand to reveal a stagehand crawlspace.",
+   "choices": [
+    {
+     "label": "Take Key And Crawl",
+     "text": "Take the key now and enter the crawlspace.",
+     "result": "The performance route carries you through seven two zero cue, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-09"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-deceit-08-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-deceit-08-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-09-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-deceit-09-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "deceit-09": {
+   "title": "Set The Scene",
+   "text": "Behind the pendulum backdrop, three hanging cords are labeled UPSTAGE, CENTER, and DOWNSTAGE. A note reads, 'Set the scene before the actor exits.'",
+   "choices": [
+    {
+     "label": "Pull Center",
+     "text": "Lift only the center backdrop.",
+     "result": "The performance route carries you through set the scene, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-10"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-deceit-09-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-deceit-09-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-10-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-deceit-10-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "deceit-10": {
+   "title": "Library Walkway",
+   "text": "The concealed passage reaches the library's upper walkway. Below, water crosses the floor between shelves while lantern reflections hide pressure plates. A prop sign reads, 'Only what appears weightless may lead.'",
+   "choices": [
+    {
+     "label": "Stay Above",
+     "text": "Look for machinery controlling the floor path.",
+     "result": "The performance route carries you through library walkway, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-11"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-deceit-10-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-deceit-10-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-11-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-deceit-11-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "deceit-11": {
+   "title": "Balance Pedal",
+   "text": "A prop station holds hollow book weights labeled AIR, IRON, SALT, and GLASS. A painted floor line points to a hidden pedal marked BALANCE.",
+   "choices": [
+    {
+     "label": "Use Air Prop",
+     "text": "Place the AIR prop on the BALANCE pedal.",
+     "result": "The performance route carries you through balance pedal, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-12"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-deceit-11-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-deceit-11-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-12-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-deceit-12-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "deceit-12": {
+   "title": "Curtain Rope",
+   "text": "Safe stones rise under the water, but a narrow section remains uncovered near the chain that drains the room. A curtain rope swings close enough to be useful if you trust it exactly once.",
+   "choices": [
+    {
+     "label": "Swing To The Chain",
+     "text": "Use the rope to cross the gap and pull the chain.",
+     "result": "The performance route carries you through curtain rope, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-13"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-deceit-12-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-deceit-12-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-13-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-deceit-13-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "deceit-13": {
+   "title": "Director's Podium",
+   "text": "Steam rolls up from the furnace hall, where copper pipes are dressed as set columns. A director's podium faces three glowing symbols: eye, wave, and flame.",
+   "choices": [
+    {
+     "label": "Search The Podium",
+     "text": "Find the intended cue order before touching the symbols.",
+     "result": "The performance route carries you through director's podium, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-14"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-deceit-13-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-deceit-13-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-14-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-deceit-14-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "deceit-14": {
+   "title": "Scene Four Point One",
+   "text": "The script reads: 'The machine sees. The pressure falls. The fire obeys.' That corresponds to eye, wave, and flame. Three levers wait beside the script.",
+   "choices": [
+    {
+     "label": "Run The Script",
+     "text": "Trigger eye, then wave, then flame.",
+     "result": "The performance route carries you through scene four point one, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-15"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-deceit-14-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-deceit-14-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-15-a": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "dead-deceit-15-b": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "deceit-15": {
+   "title": "Spotlighted Handle",
+   "text": "Sight-lines open, pressure calms, and flame settles into controlled channels. A spotlight snaps onto an insulated handle by the far wall. Past it hangs the final curtain.",
+   "choices": [
+    {
+     "label": "Pull The Handle",
+     "text": "Use the cue the room has made painfully obvious.",
+     "result": "The performance route carries you through spotlighted handle, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-16"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-deceit-15-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-deceit-15-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-16-a": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "dead-deceit-16-b": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "deceit-16": {
+   "title": "Grand Finale Set",
+   "text": "The final chamber is black marble dressed like a finale. A glowing hourglass stands center stage. Three exits are framed like backstage doors. The speaker whispers, 'A good performer exits at the right moment, by the right door, carrying the right prop.'",
+   "choices": [
+    {
+     "label": "Find Stage Marks",
+     "text": "Use the mirrored mask before touching anything.",
+     "result": "The performance route carries you through grand finale set, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-17"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-deceit-16-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-deceit-16-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-17-a": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "dead-deceit-17-b": {
+   "title": "Break The Mechanism",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The broken mechanism fails in the least merciful direction available.",
+   "publicDeath": "breaking machinery that was still connected to traps"
+  },
+  "deceit-17": {
+   "title": "The False Arch",
+   "text": "Faint stage marks lead to a decorative arch half hidden by darkness. It looks too narrow to matter, but a lower panel beneath it shows a recess for the brass key.",
+   "choices": [
+    {
+     "label": "Use The Brass Key",
+     "text": "Follow the marks and unlock the lower panel.",
+     "result": "The performance route carries you through the false arch, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-18"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-deceit-17-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Break The Mechanism",
+     "text": "Damage the device instead of solving it.",
+     "result": "The broken mechanism fails in the least merciful direction available.",
+     "next": "dead-deceit-17-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-18-a": {
+   "title": "Wait Too Long",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+   "publicDeath": "waiting until the room chose for them"
+  },
+  "dead-deceit-18-b": {
+   "title": "Force It",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+   "publicDeath": "forcing a puzzle built to punish brute force"
+  },
+  "deceit-18": {
+   "title": "Permission To Leave",
+   "text": "A concealed drawer opens with a black steel key on velvet. The cue card inside reads, 'The first key grants entrance. The second grants permission to leave.' Above the arch, a second keyhole becomes visible.",
+   "choices": [
+    {
+     "label": "Use The Black Key",
+     "text": "Insert the black key above while leaving the brass key below.",
+     "result": "The performance route carries you through permission to leave, and the next chamber reveals another rule hidden under the show.",
+     "next": "deceit-19"
+    },
+    {
+     "label": "Wait Too Long",
+     "text": "Stay put and hope a safer answer appears.",
+     "result": "Waiting gives the house time to seal exits, adjust pressure, and make the decision for you.",
+     "next": "dead-deceit-18-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Force It",
+     "text": "Ignore the clue and make the room answer to strength.",
+     "result": "Strength reaches the mechanism before understanding does, and the room responds with metal, pressure, and a very final correction.",
+     "next": "dead-deceit-18-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "dead-deceit-19-a": {
+   "title": "Rush Ahead",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+   "publicDeath": "rushing through a room that wanted patience"
+  },
+  "dead-deceit-19-b": {
+   "title": "Touch The Obvious Prize",
+   "text": "The gauntlet accepts the mistake immediately.",
+   "end": "died",
+   "ending": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+   "publicDeath": "grabbing the most suspicious object in reach"
+  },
+  "deceit-19": {
+   "title": "Exit On Cue",
+   "text": "The decorative arch opens into a narrow backstage corridor leading outside. Rain and cold stone breathe through the opening. The speaker gives one final line: 'Exit on cue.'",
+   "choices": [
+    {
+     "label": "Leave On Cue",
+     "text": "Take one last look through the mirrored mask, then go.",
+     "result": "The performance route carries you through exit on cue, and the next chamber reveals another rule hidden under the show.",
+     "next": "end-deceit"
+    },
+    {
+     "label": "Rush Ahead",
+     "text": "Move before the room has finished explaining itself.",
+     "result": "The gauntlet rewards speed with a trap that was waiting for someone to stop thinking.",
+     "next": "dead-deceit-19-a",
+     "outcome": "deadly"
+    },
+    {
+     "label": "Touch The Obvious Prize",
+     "text": "Take the object that looks most useful.",
+     "result": "The obvious prize was bait. The mechanism closes around the mistake with theatrical precision.",
+     "next": "dead-deceit-19-b",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "end-deceit": {
+   "title": "Backstage Exit",
+   "text": "The false arch becomes a real corridor only after the final cue is obeyed.",
+   "end": "survived",
+   "ending": "SUCCESS: You escaped the Midnight Gauntlet by following choreography, deception, and the hidden language of performance. You survived by acting like part of the house until the house let you go."
+  }
+ }
+}

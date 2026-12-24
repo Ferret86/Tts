@@ -1,0 +1,36 @@
+# Old links from the first version
+<IfModule mod_alias.c>
+  RedirectMatch 302 ^(.*/)statistics\.html$ $1#statistics
+  RedirectMatch 302 ^(.*/)toplist\.html$ $1#toplist
+  RedirectMatch 302 ^(.*/)profile\.html$ $1#profile
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType text/javascript .js .mjs
+  AddType font/woff2 .woff2
+  AddType image/webp .webp
+  AddType image/svg+xml .svg
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Browsers ask on every visit whether a file changed, so updates show up at once.
+  <FilesMatch "\.(html|js|css|json)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(woff2|webp|svg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/json image/svg+xml
+</IfModule>
+
+# Not meant for visitors
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(tools|tests)/ - [F]
+  RewriteRule ^(package\.json|README\.md)$ - [F]
+</IfModule>

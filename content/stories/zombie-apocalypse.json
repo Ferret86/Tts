@@ -1,0 +1,2600 @@
+{
+ "id": "zombie-apocalypse",
+ "theme": "zombie",
+ "title": "Zombie Apocalypse",
+ "tag": "Outbreak",
+ "createdAt": "2026-04-19T10:00:00Z",
+ "summary": "The outbreak begins before anyone has a name for it. Each run starts somewhere different, and every route has its own long, ugly road to safety.",
+ "start": [
+  "apartment-01",
+  "grocery-01",
+  "bus-01",
+  "office-01"
+ ],
+ "scenes": {
+  "apartment-dead-01": {
+   "title": "Chain Gap",
+   "text": "The chain holds just long enough to keep the door half open. That is enough room for fingers, teeth, and panic.",
+   "end": "died",
+   "ending": "You learn what is happening at exactly the wrong distance.",
+   "publicDeath": "opening an apartment door before understanding the hallway"
+  },
+  "apartment-01": {
+   "title": "Noise Behind The Door",
+   "text": "You wake to a crash in the hallway and a car alarm far below. Your apartment is dark except for the microwave clock, and someone outside your door is breathing too hard.",
+   "choices": [
+    {
+     "label": "Look Through The Peephole",
+     "text": "Keep the chain on and watch the hallway before touching the lock.",
+     "result": "A man in slippers staggers past without seeing you, and you notice smoke gathering near the ceiling.",
+     "next": "apartment-02"
+    },
+    {
+     "label": "Call Out Softly",
+     "text": "Ask if the person outside needs help without opening the door.",
+     "result": "The breathing stops for a moment, then drifts away toward another apartment.",
+     "next": "apartment-02"
+    },
+    {
+     "label": "Open The Door Fast",
+     "text": "Pull the door open before the person outside gets worse.",
+     "result": "The chain catches, the gap fills with hands, and the door becomes a trap.",
+     "next": "apartment-dead-01",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-02": {
+   "title": "Smoke Cough",
+   "text": "The cough bends you double. By the time you can breathe again, the shape from the lobby is already in the hall.",
+   "end": "died",
+   "ending": "The smoke did not kill you. It only introduced you.",
+   "publicDeath": "running upright through a smoky hallway"
+  },
+  "apartment-02": {
+   "title": "Smoke At The Ceiling",
+   "text": "The hallway is briefly clear. Smoke crawls along the ceiling from the elevator lobby, and your neighbor Mina whispers from behind her cracked door that her chain lock is bent.",
+   "choices": [
+    {
+     "label": "Stay Low And Reach Mina",
+     "text": "Move under the smoke and keep one hand on the wall.",
+     "result": "The smoke burns your eyes, but you reach her door without stepping on broken glass.",
+     "next": "apartment-03"
+    },
+    {
+     "label": "Slide Her Your Tool Kit",
+     "text": "Push your small tool kit across the floor so she can work from her side.",
+     "result": "The tools scrape softly, and Mina gets the screwdriver without either of you opening wide.",
+     "next": "apartment-03"
+    },
+    {
+     "label": "Stand And Hurry",
+     "text": "Run upright through the smoke before anyone comes back.",
+     "result": "You inhale heat, cough hard, and the sound brings movement from the elevator lobby.",
+     "next": "apartment-dead-02",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-03": {
+   "title": "Too Loud For The Hall",
+   "text": "The chain breaks, but so does the quiet. The pounding door bursts open before Mina can squeeze through.",
+   "end": "died",
+   "ending": "A rescue attempt becomes a dinner bell.",
+   "publicDeath": "kicking a door chain during the first minutes of panic"
+  },
+  "apartment-03": {
+   "title": "Mina's Bent Chain",
+   "text": "Mina's door opens only a handspan. She is calm in a way that looks practiced, but the bent chain will not slide free and something bumps a door farther down the hall.",
+   "choices": [
+    {
+     "label": "Unscrew The Chain Plate",
+     "text": "Work the screwdriver into the plate instead of forcing the chain.",
+     "result": "Two screws drop into your palm, and Mina slips into the hall with a backpack and shaking hands.",
+     "next": "apartment-04"
+    },
+    {
+     "label": "Ask About The Building",
+     "text": "Have Mina describe the stairs, exits, and who lives nearby while you work.",
+     "result": "She tells you the roof stairs are usually locked, but the laundry floor has a service balcony.",
+     "next": "apartment-04"
+    },
+    {
+     "label": "Kick The Chain",
+     "text": "Break the bent chain loose with one hard kick.",
+     "result": "The kick echoes down the hallway, and the bumping door becomes a pounding door.",
+     "next": "apartment-dead-03",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-04": {
+   "title": "Soap On Concrete",
+   "text": "You grab the rail, miss, and hit the lower steps hard enough to make every sound below turn upward.",
+   "end": "died",
+   "ending": "The stairwell does not need teeth to be lethal.",
+   "publicDeath": "stepping over a spilled janitor cart"
+  },
+  "apartment-04": {
+   "title": "The First Landing",
+   "text": "The stairwell door closes behind you. One flight below, emergency lights flicker over a janitor cart lying sideways across the landing.",
+   "choices": [
+    {
+     "label": "Listen Before Descending",
+     "text": "Wait at the rail until the sounds below separate into distance and direction.",
+     "result": "You hear one slow body below the cart and several faster ones much farther down.",
+     "next": "apartment-05"
+    },
+    {
+     "label": "Move The Cart Quietly",
+     "text": "Lift one end of the cart and make a narrow path.",
+     "result": "A mop bucket rolls loose, but Mina catches it before it hits the stairs.",
+     "next": "apartment-05"
+    },
+    {
+     "label": "Step Over The Cart",
+     "text": "Climb over the cart without wasting time moving it.",
+     "result": "Your foot lands in spilled soap and slides toward the open stairwell.",
+     "next": "apartment-dead-04",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-05": {
+   "title": "Stairwell Avalanche",
+   "text": "The guard falls into the lower group. The crash tells everything below exactly where the living are.",
+   "end": "died",
+   "ending": "Gravity helps the wrong side.",
+   "publicDeath": "kicking a body down a stairwell"
+  },
+  "apartment-05": {
+   "title": "Body Below The Cart",
+   "text": "The slow body below the cart is a building guard with one shoe missing. He drags himself in circles, blocking the next landing but not yet looking up.",
+   "choices": [
+    {
+     "label": "Wait For Him To Turn",
+     "text": "Hold still until his circling gives you his back.",
+     "result": "He turns toward the wall, and you pass behind him with your breath locked in your throat.",
+     "next": "apartment-06"
+    },
+    {
+     "label": "Use The Mop As A Hook",
+     "text": "Hook the guard's belt with the mop handle and pull him away from the stairs.",
+     "result": "The mop bends, but it moves him far enough to open the landing.",
+     "next": "apartment-06"
+    },
+    {
+     "label": "Shove Him Downstairs",
+     "text": "Kick him hard and clear the stairs in one move.",
+     "result": "He tumbles loudly, and the faster sounds below become much faster.",
+     "next": "apartment-dead-05",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-06": {
+   "title": "Hidden Laundry Bin",
+   "text": "The bin knocks your legs out. Metal rings across tile, and the sheets begin moving for reasons that are not wind.",
+   "end": "died",
+   "ending": "The laundry room folds you into its noise.",
+   "publicDeath": "sprinting blind through a smoky laundry room"
+  },
+  "apartment-06": {
+   "title": "Laundry Door",
+   "text": "The next stair door is marked laundry. Smoke thickens below, so Mina points to the service balcony she mentioned earlier.",
+   "choices": [
+    {
+     "label": "Check The Door Window",
+     "text": "Look through the narrow glass before entering the laundry floor.",
+     "result": "You see swaying sheets, running machines, and no immediate movement near the door.",
+     "next": "apartment-07"
+    },
+    {
+     "label": "Wrap Cloth Around Your Mouth",
+     "text": "Use a damp shirt from the cart before opening the smoky hall.",
+     "result": "The cloth helps enough that the first breath inside does not stop you.",
+     "next": "apartment-07"
+    },
+    {
+     "label": "Rush Straight Through",
+     "text": "Trust Mina's memory and sprint for the far side.",
+     "result": "You hit a rolling laundry bin hidden behind the smoke.",
+     "next": "apartment-dead-06",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-07": {
+   "title": "Dryer Coffin",
+   "text": "You pound on the dryer door until your hands hurt. Outside, the room settles. Inside, you do not.",
+   "end": "died",
+   "ending": "It is a stupid coffin, which does not make it less effective.",
+   "publicDeath": "hiding inside a dryer"
+  },
+  "apartment-07": {
+   "title": "Sheets In Motion",
+   "text": "Rows of hanging sheets divide the laundry floor into narrow lanes. Somewhere past them, a dryer thumps unevenly and the balcony door glows with daylight.",
+   "choices": [
+    {
+     "label": "Pull Sheets Down First",
+     "text": "Remove the hanging sheets before walking between them.",
+     "result": "The room becomes less ghostly, and one hidden shape is revealed early enough to avoid.",
+     "next": "apartment-08"
+    },
+    {
+     "label": "Send A Basket Ahead",
+     "text": "Push an empty basket down the lane and watch what reacts.",
+     "result": "The basket bumps a washer, draws a groan from the wrong corner, and gives you a cleaner route.",
+     "next": "apartment-08"
+    },
+    {
+     "label": "Hide In A Dryer",
+     "text": "Climb into an empty dryer until the room settles.",
+     "result": "The latch sticks after the door shuts, and the air inside turns hot and thin.",
+     "next": "apartment-dead-07",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-08": {
+   "title": "Rust Gives Way",
+   "text": "The rung peels from the wall. The alley rises faster than your hands can find another grip.",
+   "end": "died",
+   "ending": "The first clear air you reach is below you.",
+   "publicDeath": "trusting a rusted balcony ladder"
+  },
+  "apartment-08": {
+   "title": "Service Balcony",
+   "text": "The balcony is a rusted strip of metal above the alley. A ladder drops to the market roof, but two bolts have pulled loose from the wall.",
+   "choices": [
+    {
+     "label": "Test With The Tool Bag",
+     "text": "Lower the tool bag onto the ladder before putting weight on it.",
+     "result": "The ladder groans but holds the bag, then your first careful step.",
+     "next": "apartment-09"
+    },
+    {
+     "label": "Tie A Sheet Line",
+     "text": "Knot laundry sheets around the railing as a backup line.",
+     "result": "The line looks ridiculous, but ridiculous is better than falling.",
+     "next": "apartment-09"
+    },
+    {
+     "label": "Climb Down Quickly",
+     "text": "Get below the smoky building before the ladder gets worse.",
+     "result": "The lower rung tears away under your full weight.",
+     "next": "apartment-dead-08",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-09": {
+   "title": "Bad Landing",
+   "text": "The broken crate traps one ankle. The sound from behind the shelves finds you before Mina can pull you free.",
+   "end": "died",
+   "ending": "The market keeps its newest special in the back.",
+   "publicDeath": "dropping through a roof hatch without looking"
+  },
+  "apartment-09": {
+   "title": "Market Roof",
+   "text": "The market roof smells of tar and hot dust. Below the hatch, a radio plays cheerful traffic updates over the sound of shelves scraping.",
+   "choices": [
+    {
+     "label": "Listen At The Hatch",
+     "text": "Press your ear to the hatch and wait for the scraping to move away.",
+     "result": "The scraping fades toward the sales floor, leaving the stockroom briefly quiet.",
+     "next": "apartment-10"
+    },
+    {
+     "label": "Lower Mina's Phone",
+     "text": "Use Mina's phone camera to check the room below.",
+     "result": "The video shows a clear drop, stacked crates, and a back door with daylight under it.",
+     "next": "apartment-10"
+    },
+    {
+     "label": "Drop Through The Hatch",
+     "text": "Open the hatch and jump before the roof attracts attention.",
+     "result": "Your landing cracks a crate, and the stockroom answers with a wet gasp.",
+     "next": "apartment-dead-09",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-10": {
+   "title": "Falling Stock",
+   "text": "The crash fills the stockroom. Something behind the shelves stops scraping and starts running.",
+   "end": "died",
+   "ending": "Bulk food is less useful when it buries your exit.",
+   "publicDeath": "collapsing shelves in a market stockroom"
+  },
+  "apartment-10": {
+   "title": "Stockroom Back Door",
+   "text": "The stockroom is dim and tight. Crates form a path to the back door, where daylight shows a delivery truck parked against the alley wall.",
+   "choices": [
+    {
+     "label": "Move Crates One At A Time",
+     "text": "Clear the path without letting the stacks collapse.",
+     "result": "The crates shift quietly, and the back door opens wide enough for both of you.",
+     "next": "apartment-11"
+    },
+    {
+     "label": "Take Light Supplies",
+     "text": "Grab water bottles and gloves, leaving heavy cans behind.",
+     "result": "The supplies fit in pockets instead of slowing your legs.",
+     "next": "apartment-11"
+    },
+    {
+     "label": "Pull The Whole Stack",
+     "text": "Drag the nearest crate stack aside in one hard pull.",
+     "result": "The top crates fall into the metal shelving.",
+     "next": "apartment-dead-10",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-11": {
+   "title": "Cargo Unloaded",
+   "text": "The first body falls out at your feet. The other two climb over it before you can close the door.",
+   "end": "died",
+   "ending": "The delivery arrives.",
+   "publicDeath": "opening a rocking delivery truck"
+  },
+  "apartment-11": {
+   "title": "Delivery Truck Cab",
+   "text": "The delivery truck cab is empty. The key is gone, but the glove box hangs open and the cargo box rocks once from the inside.",
+   "choices": [
+    {
+     "label": "Search The Cab Only",
+     "text": "Check the cab without opening the cargo box.",
+     "result": "You find a route clipboard showing a service alley toward the clinic district.",
+     "next": "apartment-12"
+    },
+    {
+     "label": "Check The Mirrors",
+     "text": "Use the side mirrors to watch the cargo door from a distance.",
+     "result": "A hand slides briefly into view between the cargo slats, then disappears.",
+     "next": "apartment-12"
+    },
+    {
+     "label": "Open The Cargo Box",
+     "text": "Open the back to see if the truck has better supplies.",
+     "result": "The cargo door rolls up loudly, and three bodies unfold from the dark.",
+     "next": "apartment-dead-11",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-12": {
+   "title": "Bottle Underfoot",
+   "text": "You hit the ground hard enough to lose the tool bag. The nearest back door opens all the way.",
+   "end": "died",
+   "ending": "The alley was not empty. It was waiting.",
+   "publicDeath": "running through a cluttered service alley"
+  },
+  "apartment-12": {
+   "title": "Service Alley",
+   "text": "The clipboard route leads behind restaurants and shuttered shops. Grease bins line the alley, and a clinic sign flickers half a block away.",
+   "choices": [
+    {
+     "label": "Walk Along The Walls",
+     "text": "Keep close to the brick and check each doorway before passing.",
+     "result": "A back door swings open behind you, but you are already past its reach.",
+     "next": "apartment-13"
+    },
+    {
+     "label": "Use Grease Bins As Cover",
+     "text": "Move from bin to bin instead of walking in the open lane.",
+     "result": "The smell is awful, but the bins hide you from the street.",
+     "next": "apartment-13"
+    },
+    {
+     "label": "Run Down The Center",
+     "text": "Sprint for the clinic sign while the alley looks empty.",
+     "result": "A loose bottle rolls under your shoe.",
+     "next": "apartment-dead-12",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-13": {
+   "title": "Reception Wakes",
+   "text": "Your arm is still through the broken panel when the receptionist reaches the door.",
+   "end": "died",
+   "ending": "The clinic accepts walk-ins badly.",
+   "publicDeath": "breaking into a clinic side door"
+  },
+  "apartment-13": {
+   "title": "Clinic Side Entrance",
+   "text": "The clinic's side entrance is locked. Through the glass, you can see a reception desk, scattered masks, and a chair wedged against the front door.",
+   "choices": [
+    {
+     "label": "Use The Staff Key Box",
+     "text": "Try the small key box beside the door with Mina's hairpin.",
+     "result": "The box opens after two tense minutes and gives you a tagged side-door key.",
+     "next": "apartment-14"
+    },
+    {
+     "label": "Read The Door Notices",
+     "text": "Check the posted hours, staff names, and emergency instructions.",
+     "result": "A notice says the roof stair is behind imaging, away from reception.",
+     "next": "apartment-14"
+    },
+    {
+     "label": "Break The Side Glass",
+     "text": "Smash the narrow glass panel and reach for the lock.",
+     "result": "The glass bursts inward, and something behind reception rises.",
+     "next": "apartment-dead-13",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-14": {
+   "title": "Wrong Kind Of Help",
+   "text": "The front door swings open, and the waiting shapes spill through faster than kindness can organize.",
+   "end": "died",
+   "ending": "Good intentions need hinges and a plan.",
+   "publicDeath": "clearing a clinic barricade from the wrong side"
+  },
+  "apartment-14": {
+   "title": "Clinic Reception",
+   "text": "Inside the clinic, the air smells like disinfectant and burnt plastic. Reception is blocked from the front by chairs, but a staff hallway leads deeper inside.",
+   "choices": [
+    {
+     "label": "Leave The Front Barricade",
+     "text": "Do not touch the chairs holding the front door shut.",
+     "result": "The front door rattles once, then stays someone else's problem.",
+     "next": "apartment-15"
+    },
+    {
+     "label": "Take Masks From The Desk",
+     "text": "Pack clean masks without searching every drawer.",
+     "result": "The masks will not explain the outbreak, but they make the smoke easier.",
+     "next": "apartment-15"
+    },
+    {
+     "label": "Clear The Front Door",
+     "text": "Move the chairs so other people can get inside.",
+     "result": "The people outside are no longer asking for help.",
+     "next": "apartment-dead-14",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-15": {
+   "title": "Magnet Room",
+   "text": "The tool bag slams into the doorway and pulls you off balance. The noise brings a patient crawling from imaging.",
+   "end": "died",
+   "ending": "Physics joins the outbreak.",
+   "publicDeath": "carrying metal past an MRI room"
+  },
+  "apartment-15": {
+   "title": "Imaging Hall",
+   "text": "The imaging hall is dark except for green exit lights. A warning sign says no metal beyond this point, and the roof stair is visible past the MRI room.",
+   "choices": [
+    {
+     "label": "Empty Your Pockets",
+     "text": "Remove tools, keys, and loose metal before passing the MRI door.",
+     "result": "The room hums, but nothing flies out of your pocket.",
+     "next": "apartment-16"
+    },
+    {
+     "label": "Keep To The Far Wall",
+     "text": "Give the MRI room as much distance as the hallway allows.",
+     "result": "The hum stays unsettling instead of dangerous.",
+     "next": "apartment-16"
+    },
+    {
+     "label": "Hurry Past With The Tool Bag",
+     "text": "Run through with the tool bag because the stair door is close.",
+     "result": "The bag jerks sideways toward the MRI room.",
+     "next": "apartment-dead-15",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-16": {
+   "title": "Roof Alarm",
+   "text": "The alarm turns every nearby face upward. The stairwell behind you begins to fill before you reach open air.",
+   "end": "died",
+   "ending": "You found the roof and invited the building.",
+   "publicDeath": "setting off a clinic roof alarm"
+  },
+  "apartment-16": {
+   "title": "Roof Stair",
+   "text": "The stairwell smells cleaner than the floors below. A roof alarm box blinks red beside the final door, and wind whistles around the frame.",
+   "choices": [
+    {
+     "label": "Open The Alarm Box",
+     "text": "Use the screwdriver to disconnect the alarm before opening the roof door.",
+     "result": "The light goes dark, and the roof door opens with only a tired groan.",
+     "next": "apartment-17"
+    },
+    {
+     "label": "Brace The Door Behind You",
+     "text": "Drag a chair under the stairwell handle before climbing the last steps.",
+     "result": "If anything follows, it will have to argue with furniture first.",
+     "next": "apartment-17"
+    },
+    {
+     "label": "Push Through The Alarm",
+     "text": "Hit the roof door now and deal with the alarm after.",
+     "result": "The alarm screams across the roofline.",
+     "next": "apartment-dead-16",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-17": {
+   "title": "Street Looks Up",
+   "text": "Your voice drops into the street canyon and comes back as movement from both ends.",
+   "end": "died",
+   "ending": "Communication works too well.",
+   "publicDeath": "shouting from a clinic roof"
+  },
+  "apartment-17": {
+   "title": "Clinic Roof",
+   "text": "The roof is flat, windy, and crowded with vents. Across the street, a taller office roof has someone waving a yellow jacket.",
+   "choices": [
+    {
+     "label": "Signal With A Mirror",
+     "text": "Reflect sunlight from a vent cover instead of shouting.",
+     "result": "The person across the street points toward a narrow maintenance bridge.",
+     "next": "apartment-18"
+    },
+    {
+     "label": "Check The Vents For Rope",
+     "text": "Search the roof equipment for anything useful before moving.",
+     "result": "You find a coil of maintenance rope tied near the air units.",
+     "next": "apartment-18"
+    },
+    {
+     "label": "Shout Across The Street",
+     "text": "Yell until the person understands you need help.",
+     "result": "The person understands. So does everything in the street.",
+     "next": "apartment-dead-17",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-18": {
+   "title": "No Railing",
+   "text": "The bridge flexes, your foot lands half off the edge, and the rope is still in your hand instead of tied anywhere useful.",
+   "end": "died",
+   "ending": "The gap was narrow until you fell through it.",
+   "publicDeath": "running across a roof bridge with no railing"
+  },
+  "apartment-18": {
+   "title": "Maintenance Bridge",
+   "text": "The maintenance bridge spans a narrow gap between roofs. It has no railing, only a cable along one side and traffic smoke rising below.",
+   "choices": [
+    {
+     "label": "Clip The Rope To The Cable",
+     "text": "Tie the maintenance rope to the side cable before crossing.",
+     "result": "The rope tightens once in the wind and keeps the crossing honest.",
+     "next": "apartment-19"
+    },
+    {
+     "label": "Send Mina First With Supplies",
+     "text": "Let Mina cross with the light bag while you hold the rope.",
+     "result": "She reaches the far roof and anchors the line from the other side.",
+     "next": "apartment-19"
+    },
+    {
+     "label": "Run Across The Bridge",
+     "text": "Cross before the wind or fear gets worse.",
+     "result": "The bridge flexes under your sprint.",
+     "next": "apartment-dead-18",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-19": {
+   "title": "Open Broadcast",
+   "text": "The radio squeals across the channel and across the roof. The stair door below the stranger begins to shake.",
+   "end": "died",
+   "ending": "A radio is not help until you know how to use it.",
+   "publicDeath": "grabbing a stranger's radio during an outbreak"
+  },
+  "apartment-19": {
+   "title": "Office Roof Stranger",
+   "text": "The person with the yellow jacket is a courier named Tessa. She has a hand radio, a bleeding eyebrow, and a message about roof pickups for anyone who can signal safely.",
+   "choices": [
+    {
+     "label": "Ask What She Heard",
+     "text": "Let Tessa explain the radio message before deciding anything.",
+     "result": "She says the pickup comes only if a roof is quiet, visible, and not surrounded.",
+     "next": "apartment-20"
+    },
+    {
+     "label": "Treat Her Eyebrow",
+     "text": "Use clinic gauze on the cut before she loses more blood.",
+     "result": "Tessa stops blinking blood from one eye and reads the radio screen clearly.",
+     "next": "apartment-20"
+    },
+    {
+     "label": "Grab The Radio",
+     "text": "Take the radio and call for rescue yourself.",
+     "result": "The broadcast button sticks under your thumb, sending open noise.",
+     "next": "apartment-dead-19",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-20": {
+   "title": "Smoke In The Vents",
+   "text": "The building below starts coughing. Then it starts climbing.",
+   "end": "died",
+   "ending": "The signal goes down instead of up.",
+   "publicDeath": "lighting a smoke signal on an office roof"
+  },
+  "apartment-20": {
+   "title": "Quiet Roof Rules",
+   "text": "Tessa shows you the pickup rules scribbled on cardboard: no shouting, no fire near vents, no visible crowd at the roof door.",
+   "choices": [
+    {
+     "label": "Barricade The Roof Door",
+     "text": "Stack heavy planters and cable spools against the stair door.",
+     "result": "The door thumps twice and holds.",
+     "next": "apartment-21"
+    },
+    {
+     "label": "Clear A Landing Space",
+     "text": "Move loose chairs and tools away from the painted circle.",
+     "result": "The roof becomes less likely to throw debris into a helicopter rotor.",
+     "next": "apartment-21"
+    },
+    {
+     "label": "Light A Smoke Fire",
+     "text": "Make a smoky signal so the pilot sees you faster.",
+     "result": "The smoke drifts into the vents and down into the building.",
+     "next": "apartment-dead-20",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-dead-21": {
+   "title": "Missed Basket",
+   "text": "The basket swings away, and your momentum keeps going. The roof edge is closer than the rescue.",
+   "end": "died",
+   "ending": "Almost saved is not saved.",
+   "publicDeath": "jumping for a moving rescue basket"
+  },
+  "apartment-21": {
+   "title": "Final Basket",
+   "text": "The helicopter arrives as a distant chopping sound, then a searchlight. Its basket drops hard and swings across the roof in the wind.",
+   "choices": [
+    {
+     "label": "Wait For The Basket To Touch",
+     "text": "Let the basket hit the roof before clipping in.",
+     "result": "The metal scrapes tar, steadies for one second, and that second is enough.",
+     "next": "apartment-ending-rooftop"
+    },
+    {
+     "label": "Send Mina First",
+     "text": "Hold the basket steady while Mina clips in ahead of you.",
+     "result": "She rises safely, and the pilot lowers the basket again when Tessa waves the jacket.",
+     "next": "apartment-ending-rooftop"
+    },
+    {
+     "label": "Jump For The Basket",
+     "text": "Leap while it swings close so nobody loses time.",
+     "result": "Your fingers hit the rim and slide off.",
+     "next": "apartment-dead-21",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "apartment-ending-rooftop": {
+   "title": "The Rooftop Signal",
+   "text": "The helicopter never lands, but it hovers long enough for the rescue basket to touch the roof. You climb in with smoke on your clothes and the neighbor's spare key still in your pocket.",
+   "end": "survived",
+   "ending": "You survive the first morning by moving slowly enough to understand each room before it turns against you."
+  },
+  "grocery-dead-01": {
+   "title": "Sauce On Tile",
+   "text": "You smell tomatoes and copper as she pulls you down beside the broken jar.",
+   "end": "died",
+   "ending": "The checkout line finally moves around you.",
+   "publicDeath": "helping the wrong person at the grocery entrance"
+  },
+  "grocery-01": {
+   "title": "Checkout Line",
+   "text": "You are in a grocery checkout line when a woman near the doors drops a jar of sauce and does not react. The cashier stops scanning. Outside, traffic begins honking in long, angry bursts.",
+   "choices": [
+    {
+     "label": "Step Away From The Doors",
+     "text": "Move your basket and yourself away from the entrance.",
+     "result": "The automatic doors open again, but you are no longer standing in the first thing's path.",
+     "next": "grocery-02"
+    },
+    {
+     "label": "Watch The Woman Closely",
+     "text": "Keep your distance and look for an injury or a reason to help.",
+     "result": "Her shoulder is torn, and the people rushing toward her do not see it yet.",
+     "next": "grocery-02"
+    },
+    {
+     "label": "Help Her Up",
+     "text": "Leave the line and take her arm before she falls.",
+     "result": "Her hand closes around your wrist with the wrong kind of strength.",
+     "next": "grocery-dead-01",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-02": {
+   "title": "Helpful Sensor",
+   "text": "The sensor sees you, opens wider, and lets the parking lot arrive.",
+   "end": "died",
+   "ending": "Automation is not on your side.",
+   "publicDeath": "standing in an automatic door sensor"
+  },
+  "grocery-02": {
+   "title": "Automatic Doors",
+   "text": "The automatic doors keep opening for movement outside. A bagger named Luis shoves carts toward the entrance, trying to block the sensor.",
+   "choices": [
+    {
+     "label": "Kill The Door Power",
+     "text": "Look for the door switch near the customer service counter.",
+     "result": "The motor dies with the doors half closed, and Luis jams carts into the gap.",
+     "next": "grocery-03"
+    },
+    {
+     "label": "Help Luis With Carts",
+     "text": "Push the heaviest carts into the sliding-door track.",
+     "result": "The carts buckle but hold, turning the entrance into a narrow metal knot.",
+     "next": "grocery-03"
+    },
+    {
+     "label": "Stand In The Sensor",
+     "text": "Block the sensor with your body so the doors stop cycling.",
+     "result": "The doors stay open because the sensor is very good at its job.",
+     "next": "grocery-dead-02",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-03": {
+   "title": "All Doors Open",
+   "text": "The nearest staff door clicks open behind you. Something from the break room comes through first.",
+   "end": "died",
+   "ending": "Access granted, unfortunately.",
+   "publicDeath": "unlocking every grocery door at once"
+  },
+  "grocery-03": {
+   "title": "Customer Service Counter",
+   "text": "Behind the counter are a landline, store keys, and a monitor showing the parking lot. The monitor has no sound, which makes the running outside worse.",
+   "choices": [
+    {
+     "label": "Use The Monitor First",
+     "text": "Check which exits are blocked before touching the phone.",
+     "result": "The front doors are gone, the garden exit is crowded, and the stockroom hallway is clear for now.",
+     "next": "grocery-04"
+    },
+    {
+     "label": "Call Emergency Services",
+     "text": "Use the landline and keep the message short.",
+     "result": "The line is busy, but the recorded warning says to avoid crowds and secure interior doors.",
+     "next": "grocery-04"
+    },
+    {
+     "label": "Unlock Every Door",
+     "text": "Use the keys to open exits for everyone.",
+     "result": "The door buzzer sounds across the store, and several locked places stop being locked.",
+     "next": "grocery-dead-03",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-04": {
+   "title": "Glass Underfoot",
+   "text": "You fall into the shelves. Bottles rain down, and the sound pulls attention from three aisles.",
+   "end": "died",
+   "ending": "The floor was warning enough.",
+   "publicDeath": "running through broken grocery glass"
+  },
+  "grocery-04": {
+   "title": "Aisle Of Glass",
+   "text": "The route to the stockroom passes the drinks aisle. Broken bottles cover the floor, and the fluorescent lights flicker hard enough to hide small movements.",
+   "choices": [
+    {
+     "label": "Sweep A Narrow Path",
+     "text": "Use a cardboard display to push glass aside.",
+     "result": "The path is ugly but quiet, and nobody slips while crossing.",
+     "next": "grocery-05"
+    },
+    {
+     "label": "Step On Cardboard",
+     "text": "Lay flattened boxes over the worst glass.",
+     "result": "The cardboard crunches softly, but it keeps shoes and blood separate.",
+     "next": "grocery-05"
+    },
+    {
+     "label": "Run Through The Glass",
+     "text": "Move fast and accept a few cuts.",
+     "result": "The first cut makes your foot land badly, and the second step is worse.",
+     "next": "grocery-dead-04",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-05": {
+   "title": "Soup Shelf",
+   "text": "The shelf collapses loudly enough to end the child's hiding place and yours.",
+   "end": "died",
+   "ending": "The rescue attempt becomes a pile of cans.",
+   "publicDeath": "climbing over an unstable soup shelf"
+  },
+  "grocery-05": {
+   "title": "Canned Goods Bend",
+   "text": "A shelf of canned soup has tipped into the aisle, leaving a waist-high barrier. On the other side, a child is crying behind a cereal display.",
+   "choices": [
+    {
+     "label": "Look Over The Shelf First",
+     "text": "Rise slowly and check both sides of the barrier.",
+     "result": "The child is alone, scared, and hiding from a man dragging his leg near the freezers.",
+     "next": "grocery-06"
+    },
+    {
+     "label": "Speak From Cover",
+     "text": "Tell the child to stay still while you watch the freezer aisle.",
+     "result": "The crying drops into sniffles, and the dragging man keeps moving away.",
+     "next": "grocery-06"
+    },
+    {
+     "label": "Climb Over Immediately",
+     "text": "Get to the child before anyone else does.",
+     "result": "A can rolls under your palm, and the shelf shifts under your weight.",
+     "next": "grocery-dead-05",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-06": {
+   "title": "Too Sudden",
+   "text": "The scream cuts through the aisle. The grey-sleeved shape reaches you before you can put him down.",
+   "end": "died",
+   "ending": "Good intentions still make noise.",
+   "publicDeath": "startling a hidden child in the grocery aisle"
+  },
+  "grocery-06": {
+   "title": "Cereal Display",
+   "text": "The child says his father went to find batteries and never came back. He points toward seasonal goods, where a display of lanterns blinks in the dark.",
+   "choices": [
+    {
+     "label": "Ask What His Father Wore",
+     "text": "Get a description before deciding who to approach.",
+     "result": "The father had a blue coat, not the grey sleeve moving near the lanterns.",
+     "next": "grocery-07"
+    },
+    {
+     "label": "Give Him A Task",
+     "text": "Ask him to hold your spare mask and stay behind the cereal boxes.",
+     "result": "Having a job steadies him enough to stop the loud sobbing.",
+     "next": "grocery-07"
+    },
+    {
+     "label": "Carry Him Right Away",
+     "text": "Pick him up and hurry toward the stockroom.",
+     "result": "He screams when lifted, and the grey sleeve turns.",
+     "next": "grocery-dead-06",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-07": {
+   "title": "Under The Display",
+   "text": "The display shakes apart over you while the hand pulls harder than any living customer should.",
+   "end": "died",
+   "ending": "Seasonal goods are not essential supplies.",
+   "publicDeath": "searching a coat beside a battery display"
+  },
+  "grocery-07": {
+   "title": "Seasonal Goods",
+   "text": "The seasonal aisle smells like plastic pools and citronella candles. Lanterns blink on a display, and a blue coat lies on the floor near the batteries.",
+   "choices": [
+    {
+     "label": "Check The Coat From A Distance",
+     "text": "Use a broom handle to move the coat before stepping close.",
+     "result": "The coat is empty. The batteries beside it are not worth bleeding for.",
+     "next": "grocery-08"
+    },
+    {
+     "label": "Take Only One Lantern",
+     "text": "Choose a lantern with a strap and leave the noisy packaging.",
+     "result": "The light gives you a clean view without adding much weight.",
+     "next": "grocery-08"
+    },
+    {
+     "label": "Search The Coat Pockets",
+     "text": "Kneel by the coat and check for keys or ID.",
+     "result": "A hand under the display grabs your sleeve.",
+     "next": "grocery-dead-07",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-08": {
+   "title": "Freezer Handprint",
+   "text": "Cold air rolls out around a body that has no reason to breathe and every reason to bite.",
+   "end": "died",
+   "ending": "The freezer was not a rescue problem.",
+   "publicDeath": "opening a smeared freezer case"
+  },
+  "grocery-08": {
+   "title": "Freezer Aisle",
+   "text": "The freezer aisle hums with backup power. Frost clouds the glass doors, and something has smeared a handprint from inside one freezer case.",
+   "choices": [
+    {
+     "label": "Stay On The Dry Side",
+     "text": "Keep away from the leaking freezer water.",
+     "result": "The dry tiles give you traction when the lights flicker again.",
+     "next": "grocery-09"
+    },
+    {
+     "label": "Use Reflections In The Doors",
+     "text": "Watch the freezer glass for movement behind you.",
+     "result": "The reflection shows a shopper turning the corner before the child sees him.",
+     "next": "grocery-09"
+    },
+    {
+     "label": "Open The Smeared Freezer",
+     "text": "Check if someone is trapped inside and freezing.",
+     "result": "The cold door opens, and the person inside is not asking to leave.",
+     "next": "grocery-dead-08",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-09": {
+   "title": "Locker Noise",
+   "text": "The bang is small, but the stockroom is a drum. Shapes move behind the pallet stacks.",
+   "end": "died",
+   "ending": "The lockers keep whatever they had.",
+   "publicDeath": "rummaging through employee lockers"
+  },
+  "grocery-09": {
+   "title": "Stockroom Hallway",
+   "text": "The stockroom hallway is lined with employee lockers. A time clock beeps every minute, and the sound feels louder now that the store has gone quiet.",
+   "choices": [
+    {
+     "label": "Silence The Time Clock",
+     "text": "Find the plug and stop the beeping before moving deeper.",
+     "result": "The hallway loses its metronome, and the quiet becomes useful again.",
+     "next": "grocery-10"
+    },
+    {
+     "label": "Check Locker Mirrors",
+     "text": "Use the shiny locker doors to look around corners.",
+     "result": "The reflection shows a clear route to the loading bay office.",
+     "next": "grocery-10"
+    },
+    {
+     "label": "Open Random Lockers",
+     "text": "Search quickly for anything useful.",
+     "result": "A metal locker door bangs into another, and the hallway answers.",
+     "next": "grocery-dead-09",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-10": {
+   "title": "Breaking News",
+   "text": "The television voice pulls something from the manager's office before the warning finishes.",
+   "end": "died",
+   "ending": "The news reaches you. So does the audience.",
+   "publicDeath": "turning up a break room television"
+  },
+  "grocery-10": {
+   "title": "Break Room Television",
+   "text": "The break room television shows a news anchor repeating the words violent incidents. No one on screen says infection, and the anchor keeps touching her earpiece.",
+   "choices": [
+    {
+     "label": "Turn On Captions",
+     "text": "Mute the television and read the warning text.",
+     "result": "The captions mention avoiding bites and staying away from hospitals.",
+     "next": "grocery-11"
+    },
+    {
+     "label": "Take The Wall Map",
+     "text": "Remove the employee evacuation map from the break room wall.",
+     "result": "The map shows a delivery gate, roof ladder, and storm drain behind the store.",
+     "next": "grocery-11"
+    },
+    {
+     "label": "Raise The Volume",
+     "text": "Turn it up so everyone can hear the instructions.",
+     "result": "The news becomes clear, and so does your location.",
+     "next": "grocery-dead-10",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-11": {
+   "title": "Behind The Desk",
+   "text": "The manager rises with a name tag still pinned straight. The office is too small to dodge him.",
+   "end": "died",
+   "ending": "Middle management survives in the worst way.",
+   "publicDeath": "walking into the manager's office too quickly"
+  },
+  "grocery-11": {
+   "title": "Manager's Office",
+   "text": "The manager's office door is partly open. A ring of delivery keys hangs inside, but a chair has been shoved against the desk from the wrong side.",
+   "choices": [
+    {
+     "label": "Watch Under The Door",
+     "text": "Look for feet or movement before entering.",
+     "result": "Nothing moves inside, but a dark smear leads from the desk to the rear wall.",
+     "next": "grocery-12"
+    },
+    {
+     "label": "Hook The Keys With A Broom",
+     "text": "Use a broom handle to pull the key ring out.",
+     "result": "The keys slide across the floor without you stepping into the office.",
+     "next": "grocery-12"
+    },
+    {
+     "label": "Step In And Grab Keys",
+     "text": "Get the keys by hand before the office becomes a problem.",
+     "result": "The chair shifts as something behind the desk stands.",
+     "next": "grocery-dead-11",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-12": {
+   "title": "Forklift Drop",
+   "text": "The forks slam down before you understand which lever you touched.",
+   "end": "died",
+   "ending": "Warehouse equipment has no sympathy.",
+   "publicDeath": "ducking under raised forklift forks"
+  },
+  "grocery-12": {
+   "title": "Pallet Stacks",
+   "text": "Pallets of paper towels and pet food form tall lanes toward the loading bay. A forklift sits with its forks raised at chest height.",
+   "choices": [
+    {
+     "label": "Lower The Forks",
+     "text": "Use the forklift lever to lower the forks before anyone passes.",
+     "result": "The forks drop with a hydraulic sigh, no longer waiting at throat level.",
+     "next": "grocery-13"
+    },
+    {
+     "label": "Follow The Pet Food Lane",
+     "text": "Choose the wider lane even though it takes longer.",
+     "result": "The wider lane lets you keep the child and Luis between the stacks safely.",
+     "next": "grocery-13"
+    },
+    {
+     "label": "Duck Under The Forks",
+     "text": "Save time by moving under the raised forks.",
+     "result": "Your shoulder clips the lever, and the machine answers.",
+     "next": "grocery-dead-12",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-13": {
+   "title": "Bay Door Motor",
+   "text": "The rolling door opens like a stage curtain, and the rear lot performers turn toward it.",
+   "end": "died",
+   "ending": "The loading bay was safer while closed.",
+   "publicDeath": "opening a loading bay without checking outside"
+  },
+  "grocery-13": {
+   "title": "Loading Bay Office",
+   "text": "The loading bay office has a clipboard of routes and a camera view of the rear lot. A box truck sits outside, blocked by two rolling dumpsters.",
+   "choices": [
+    {
+     "label": "Study The Rear Camera",
+     "text": "Watch the rear lot before opening the bay door.",
+     "result": "The rear lot has three slow figures near the fence and a clear path if the dumpsters move quietly.",
+     "next": "grocery-14"
+    },
+    {
+     "label": "Plan The Truck Route",
+     "text": "Use the clipboard to choose streets with fewer lights and fewer intersections.",
+     "result": "The route avoids the hospital district and reaches the old rail road.",
+     "next": "grocery-14"
+    },
+    {
+     "label": "Open The Bay Door",
+     "text": "Raise the bay door now before the store gets worse.",
+     "result": "The motor growls loudly over the rear lot.",
+     "next": "grocery-dead-13",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-14": {
+   "title": "Dead Truck",
+   "text": "The truck stalls with its door pinned. The figures by the fence become a crowd while you try the key again.",
+   "end": "died",
+   "ending": "The shortcut moves the dumpsters and stops everything else.",
+   "publicDeath": "ramming dumpsters with a cold box truck"
+  },
+  "grocery-14": {
+   "title": "Rolling Dumpsters",
+   "text": "The two dumpsters are full and heavy. One has a broken wheel; the other blocks the truck's driver door.",
+   "choices": [
+    {
+     "label": "Move The Good Dumpster First",
+     "text": "Shift the working dumpster slowly and leave the broken one for later.",
+     "result": "The good dumpster rolls aside with only a low scrape.",
+     "next": "grocery-15"
+    },
+    {
+     "label": "Use Cardboard Under The Wheel",
+     "text": "Jam cardboard under the broken wheel so it slides instead of screams.",
+     "result": "The broken wheel drags quietly enough to keep the fence figures confused.",
+     "next": "grocery-15"
+    },
+    {
+     "label": "Ram Them With The Truck",
+     "text": "Start the truck and shove the dumpsters clear.",
+     "result": "The impact echoes through the rear lot and kills the engine.",
+     "next": "grocery-dead-14",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-15": {
+   "title": "Wrong Channel",
+   "text": "A voice gives calm directions to stay put. Luis sees the same voice's truck rolling into the lot with no headlights.",
+   "end": "died",
+   "ending": "Not every organized voice is safe.",
+   "publicDeath": "broadcasting a location over an open delivery radio"
+  },
+  "grocery-15": {
+   "title": "Box Truck Cab",
+   "text": "The box truck cab smells like coffee and cardboard. The fuel gauge is low, and a delivery radio crackles with drivers talking over one another.",
+   "choices": [
+    {
+     "label": "Listen Before Speaking",
+     "text": "Let the radio chatter reveal which roads are already blocked.",
+     "result": "Two drivers warn everyone away from the mall and the hospital ramps.",
+     "next": "grocery-16"
+    },
+    {
+     "label": "Check The Fuel Card",
+     "text": "Search the visor and center console for the store fuel card.",
+     "result": "The fuel card is there, tucked behind a receipt for windshield fluid.",
+     "next": "grocery-16"
+    },
+    {
+     "label": "Broadcast For Help",
+     "text": "Tell every driver you can hear where the store is.",
+     "result": "The radio channel goes quiet, then asks how many people are with you.",
+     "next": "grocery-dead-15",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-16": {
+   "title": "Sticky Gate Lock",
+   "text": "The key turns halfway and jams. The figure reaches the fence before you can stand.",
+   "end": "died",
+   "ending": "The gate opens eventually. You do not go through it.",
+   "publicDeath": "stepping outside to unlock a rear lot gate"
+  },
+  "grocery-16": {
+   "title": "Rear Lot Fence",
+   "text": "The truck rolls toward the rear fence. The gate chain is locked, and the three slow figures are closer now, bumping into the dumpsters you moved.",
+   "choices": [
+    {
+     "label": "Cut The Chain From Inside",
+     "text": "Use the bolt cutters through the fence instead of stepping out.",
+     "result": "The chain snaps, and the gate swings inward without putting anyone on the lot.",
+     "next": "grocery-17"
+    },
+    {
+     "label": "Have Luis Spot The Gate",
+     "text": "Let Luis watch the figures while you work the lock.",
+     "result": "His warning gives you time to pull your hand back before one reaches the bars.",
+     "next": "grocery-17"
+    },
+    {
+     "label": "Get Out And Unlock It",
+     "text": "Step out quickly and use the key ring at the gate.",
+     "result": "The lock sticks while the nearest figure stops being slow.",
+     "next": "grocery-dead-16",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-17": {
+   "title": "Canopy Beacon",
+   "text": "The lights hum awake. Shapes in the street lift their heads one after another.",
+   "end": "died",
+   "ending": "Convenience has excellent visibility.",
+   "publicDeath": "turning on fuel station canopy lights"
+  },
+  "grocery-17": {
+   "title": "Fuel Stop",
+   "text": "The route passes a small fuel station with hand pumps and no cars moving. The truck will not reach the rail road without fuel.",
+   "choices": [
+    {
+     "label": "Send One Lookout",
+     "text": "Have Luis watch the road while you pump only what you need.",
+     "result": "He taps the cab twice when a shape leaves the station office, and you stop in time.",
+     "next": "grocery-18"
+    },
+    {
+     "label": "Keep The Engine Off",
+     "text": "Pump with the truck silent and ready to roll downhill.",
+     "result": "The quiet makes every scrape audible, including the one inside the office.",
+     "next": "grocery-18"
+    },
+    {
+     "label": "Turn On The Canopy Lights",
+     "text": "Light the pumps so you can work faster.",
+     "result": "The station becomes the brightest thing for blocks.",
+     "next": "grocery-dead-17",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-18": {
+   "title": "Cart Barricade",
+   "text": "The truck stops under the bridge with metal tangled under the wheels. The shadows under the bridge start moving.",
+   "end": "died",
+   "ending": "The wall did say keep moving.",
+   "publicDeath": "driving into a cart barricade"
+  },
+  "grocery-18": {
+   "title": "Rail Road",
+   "text": "The old rail road is cracked and quiet. A barricade of shopping carts blocks the underpass ahead, and someone painted KEEP MOVING on the wall.",
+   "choices": [
+    {
+     "label": "Clear One Cart At A Time",
+     "text": "Move only enough carts for the truck to squeeze through.",
+     "result": "The opening stays narrow, which keeps the shadows under the bridge from spreading.",
+     "next": "grocery-19"
+    },
+    {
+     "label": "Read The Paint Marks",
+     "text": "Check the wall for arrows or warnings before driving under.",
+     "result": "A smaller arrow points to a service road beside the tracks.",
+     "next": "grocery-19"
+    },
+    {
+     "label": "Drive Through The Carts",
+     "text": "Use the truck's weight to punch through the barricade.",
+     "result": "The carts catch under the bumper and scream across concrete.",
+     "next": "grocery-dead-18",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-19": {
+   "title": "Underpass Horn",
+   "text": "The horn echoes under the bridge and comes back with feet, hands, and open mouths.",
+   "end": "died",
+   "ending": "The truck is loud enough to be surrounded.",
+   "publicDeath": "honking through a dark underpass"
+  },
+  "grocery-19": {
+   "title": "Underpass Shadows",
+   "text": "The service road squeezes past the underpass. Shapes drift in the darkness beneath it, but the road curves toward a warehouse with people on the roof.",
+   "choices": [
+    {
+     "label": "Keep The Truck In First Gear",
+     "text": "Creep past without revving or braking hard.",
+     "result": "The truck grumbles softly, and the shadows under the bridge lag behind.",
+     "next": "grocery-20"
+    },
+    {
+     "label": "Use The Horn Once At The Warehouse",
+     "text": "Wait until the truck reaches the warehouse gate before tapping the horn.",
+     "result": "The roof people look down and wave you toward the side entrance.",
+     "next": "grocery-20"
+    },
+    {
+     "label": "Honk Through The Underpass",
+     "text": "Blast the horn so anything hiding gets out of the way.",
+     "result": "Everything hiding knows exactly where to go.",
+     "next": "grocery-dead-19",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-20": {
+   "title": "Barrier Drop",
+   "text": "The barrier hits the cab roof and pins the doors shut. The guards shout apologies you cannot use.",
+   "end": "died",
+   "ending": "Safe places hate surprises.",
+   "publicDeath": "driving straight into an armed shelter gate"
+  },
+  "grocery-20": {
+   "title": "Warehouse Gate",
+   "text": "The warehouse gate is half open. People on the roof point to a painted stop line and hold up a sign: BITES?",
+   "choices": [
+    {
+     "label": "Stop At The Painted Line",
+     "text": "Brake before the gate and show empty hands through the windshield.",
+     "result": "The roof guards keep their distance, but they do not shoot.",
+     "next": "grocery-21"
+    },
+    {
+     "label": "Show The Child First",
+     "text": "Let the child wave from the passenger seat so they know who is inside.",
+     "result": "A woman on the roof lowers her rifle and calls for the gate crew.",
+     "next": "grocery-21"
+    },
+    {
+     "label": "Drive Straight Through",
+     "text": "Get inside before the street behind you changes.",
+     "result": "The gate crew panics and drops the steel barrier.",
+     "next": "grocery-dead-20",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-dead-21": {
+   "title": "Hidden Cut",
+   "text": "The cut is harmless. Hiding it is not. Rifles rise before the medic gets a word in.",
+   "end": "died",
+   "ending": "Fear does not wait for lab results.",
+   "publicDeath": "hiding an injury during a shelter bite check"
+  },
+  "grocery-21": {
+   "title": "Bite Check",
+   "text": "Inside the gate, everyone exits one at a time for a bite check. The child clings to your sleeve, and Luis mutters that his ankle hurts from the glass aisle.",
+   "choices": [
+    {
+     "label": "Go First",
+     "text": "Submit to the check before asking anyone else to do it.",
+     "result": "The medic finds no bite, only bruises, and the others relax by one careful inch.",
+     "next": "grocery-ending-loading-bay"
+    },
+    {
+     "label": "Warn About Luis' Ankle",
+     "text": "Tell the medic about the ankle before it becomes a rumor.",
+     "result": "The cut is glass, not teeth, and Luis looks relieved enough to sit down.",
+     "next": "grocery-ending-loading-bay"
+    },
+    {
+     "label": "Hide The Ankle Cut",
+     "text": "Tell Luis to keep quiet until everyone is calm.",
+     "result": "The blood reaches his sock while the medic is still two people away.",
+     "next": "grocery-dead-21",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "grocery-ending-loading-bay": {
+   "title": "The Loading Bay Convoy",
+   "text": "The box truck rolls out through the loading bay with its lights off and six people packed between crates of water. Nobody knows what the illness is yet, but everyone understands distance.",
+   "end": "survived",
+   "ending": "You survive the first outbreak hours by treating every noise, door, and stranger as a question instead of an answer."
+  },
+  "bus-dead-01": {
+   "title": "Rear Door Mercy",
+   "text": "The bus fills from the back before anyone can stand. The aisle becomes a single moving panic.",
+   "end": "died",
+   "ending": "Mercy without distance does not last long.",
+   "publicDeath": "opening a bus door in gridlocked traffic"
+  },
+  "bus-01": {
+   "title": "Stopped In Traffic",
+   "text": "Your evening bus stops in gridlocked traffic. The driver leans on the horn, phones glow in every seat, and someone outside pounds on the rear door with both fists.",
+   "choices": [
+    {
+     "label": "Stay Away From The Rear Door",
+     "text": "Move into the aisle without going near the pounding.",
+     "result": "The rear window cracks, but you are not close enough to be grabbed through it.",
+     "next": "bus-02"
+    },
+    {
+     "label": "Ask The Driver What He Sees",
+     "text": "Keep your voice low and ask about the road ahead.",
+     "result": "He says people are running between cars and one man is biting through a jacket.",
+     "next": "bus-02"
+    },
+    {
+     "label": "Open The Rear Door",
+     "text": "Hit the emergency lever so the person outside can get in.",
+     "result": "The person outside falls inward and brings three more hands with him.",
+     "next": "bus-dead-01",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-02": {
+   "title": "Aisle Jam",
+   "text": "The aisle clogs with bags, elbows, and fear. When the rear window breaks, the bus cannot empty fast enough.",
+   "end": "died",
+   "ending": "Panic takes up more room than people.",
+   "publicDeath": "starting a stampede inside a bus"
+  },
+  "bus-02": {
+   "title": "Driver's Mirror",
+   "text": "The driver's mirror shows the back of the bus and the traffic ahead. A delivery van blocks the lane, and the bus engine coughs each time the driver taps the gas.",
+   "choices": [
+    {
+     "label": "Watch The Mirror",
+     "text": "Use the mirror to track the cracked rear window.",
+     "result": "The pounding stops, which feels worse until you see the figure wander toward another car.",
+     "next": "bus-03"
+    },
+    {
+     "label": "Move Passengers Forward",
+     "text": "Ask everyone to leave the back seats slowly.",
+     "result": "People grumble, then move when the rear glass cracks again.",
+     "next": "bus-03"
+    },
+    {
+     "label": "Shout For Everyone To Run",
+     "text": "Tell the whole bus to get off now.",
+     "result": "Everyone stands at once, and nobody can move.",
+     "next": "bus-dead-02",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-03": {
+   "title": "Roof Hatch Clatter",
+   "text": "The noise rolls across the traffic jam. Heads turn between the cars, and not all of them belong to the living.",
+   "end": "died",
+   "ending": "The roof opens. So does the street.",
+   "publicDeath": "punching open a bus roof hatch"
+  },
+  "bus-03": {
+   "title": "Emergency Roof Hatch",
+   "text": "A college student points at the roof hatch. It is above the middle aisle, reachable if someone stands on a seat and twists the red handle.",
+   "choices": [
+    {
+     "label": "Open It Slowly",
+     "text": "Twist the handle while another passenger braces the panel.",
+     "result": "The hatch opens with a pop instead of a bang.",
+     "next": "bus-04"
+    },
+    {
+     "label": "Send A Backpack Up First",
+     "text": "Push a backpack through to test the roof before anyone climbs.",
+     "result": "The backpack slides but does not fall, proving the roof is safer than the aisle.",
+     "next": "bus-04"
+    },
+    {
+     "label": "Punch The Hatch Open",
+     "text": "Hit the hatch hard so it opens before the rear window fails.",
+     "result": "The panel flies open and clatters down the bus roof.",
+     "next": "bus-dead-03",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-04": {
+   "title": "Roof Gust",
+   "text": "The bus roof vanishes under your shoes, replaced by a windshield and then asphalt.",
+   "end": "died",
+   "ending": "The better view is brief.",
+   "publicDeath": "standing on a slick bus roof"
+  },
+  "bus-04": {
+   "title": "Bus Roof",
+   "text": "The bus roof is slick with mist and oil dust. From up here you can see a tanker jackknifed two lanes ahead and people moving between stopped cars.",
+   "choices": [
+    {
+     "label": "Crawl Toward The Front",
+     "text": "Stay low and move on hands and knees.",
+     "result": "The roof flexes, but crawling keeps you from sliding into the traffic gap.",
+     "next": "bus-05"
+    },
+    {
+     "label": "Mark A Path For Others",
+     "text": "Use a marker from a backpack to draw where people should put hands and feet.",
+     "result": "The marks look childish and immediately help the next person climb.",
+     "next": "bus-05"
+    },
+    {
+     "label": "Stand For A Better View",
+     "text": "Rise carefully so you can see the whole road.",
+     "result": "A gust from between trucks catches your coat.",
+     "next": "bus-dead-04",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-05": {
+   "title": "Fuel Ribbon",
+   "text": "Fire runs beneath the stopped cars faster than thought and brighter than daylight.",
+   "end": "died",
+   "ending": "The traffic jam becomes one long match.",
+   "publicDeath": "lighting leaking tanker fuel"
+  },
+  "bus-05": {
+   "title": "Tanker Lane",
+   "text": "The tanker ahead leaks a shining ribbon across the road. A police cruiser beside it repeats an evacuation message from a speaker with a dying battery.",
+   "choices": [
+    {
+     "label": "Move Upwind",
+     "text": "Lead people along the side where the fumes blow away.",
+     "result": "The smell thins enough that nobody coughs at the wrong moment.",
+     "next": "bus-06"
+    },
+    {
+     "label": "Silence The Cruiser Speaker",
+     "text": "Reach through the cruiser window and switch off the announcement.",
+     "result": "The road loses one loud invitation.",
+     "next": "bus-06"
+    },
+    {
+     "label": "Light A Firebreak",
+     "text": "Burn the fuel trail before it spreads farther.",
+     "result": "The ribbon of fuel becomes a fuse.",
+     "next": "bus-dead-05",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-06": {
+   "title": "Median Slip",
+   "text": "You land badly between lanes. The traffic side reaches you before the quiet side can help.",
+   "end": "died",
+   "ending": "The barrier divides everyone except the danger.",
+   "publicDeath": "climbing a highway median alone"
+  },
+  "bus-06": {
+   "title": "Median Barrier",
+   "text": "The far side of the highway looks quieter. A concrete median separates the lanes, and the smallest passenger cannot climb it alone.",
+   "choices": [
+    {
+     "label": "Build A Step From Luggage",
+     "text": "Stack hard suitcases against the median.",
+     "result": "The stack wobbles, but it lets people cross one at a time.",
+     "next": "bus-07"
+    },
+    {
+     "label": "Boost The Smallest First",
+     "text": "Lift the smallest passenger over and have others receive her.",
+     "result": "Once she is safe, the adults stop arguing about who goes next.",
+     "next": "bus-07"
+    },
+    {
+     "label": "Climb Over Alone",
+     "text": "Get over first so you can look for help.",
+     "result": "Your shoe slips on the concrete lip while hands reach from the traffic side.",
+     "next": "bus-dead-06",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-07": {
+   "title": "Bent Wheel",
+   "text": "The bike throws you over the handlebars. The shoulder gravel keeps you from getting up quickly.",
+   "end": "died",
+   "ending": "Help is hard to fetch with a broken wheel.",
+   "publicDeath": "trying to ride a damaged bicycle"
+  },
+  "bus-07": {
+   "title": "Opposite Shoulder",
+   "text": "The opposite shoulder leads toward an exit ramp. A road sign points to a park-and-ride lot, and a cyclist's blinking red light lies in the gravel.",
+   "choices": [
+    {
+     "label": "Check The Cyclist First",
+     "text": "Look for the cyclist from several steps away.",
+     "result": "The cyclist is gone, but the bike lock key is still clipped to the frame.",
+     "next": "bus-08"
+    },
+    {
+     "label": "Use The Red Light",
+     "text": "Clip the blinking light to a bag so the group can follow without shouting.",
+     "result": "The little light keeps people together in the smoke.",
+     "next": "bus-08"
+    },
+    {
+     "label": "Pick Up The Bike Fast",
+     "text": "Grab the bicycle and ride ahead for help.",
+     "result": "The front wheel is bent and stops dead under you.",
+     "next": "bus-dead-07",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-08": {
+   "title": "Sliding Door",
+   "text": "The minivan empties sideways, and the ramp gives you nowhere wide enough to dodge.",
+   "end": "died",
+   "ending": "The rocking was not a request.",
+   "publicDeath": "opening a rocking minivan"
+  },
+  "bus-08": {
+   "title": "Exit Ramp",
+   "text": "The exit ramp curves down toward a park-and-ride lot. Cars are abandoned along the shoulder, and one minivan rocks gently on its springs.",
+   "choices": [
+    {
+     "label": "Pass The Minivan Wide",
+     "text": "Give the rocking van as much room as the ramp allows.",
+     "result": "Something thumps inside as you pass, but the door stays closed.",
+     "next": "bus-09"
+    },
+    {
+     "label": "Look Through Rear Windows",
+     "text": "Use car windows to check for movement before walking beside them.",
+     "result": "Reflections warn you away from a sedan with fogged glass.",
+     "next": "bus-09"
+    },
+    {
+     "label": "Open The Minivan",
+     "text": "Check if someone is trapped in the rocking vehicle.",
+     "result": "The sliding door rolls open too easily.",
+     "next": "bus-dead-08",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-09": {
+   "title": "Security Booth",
+   "text": "The booth door bursts open against your knees, and the guard falls out biting.",
+   "end": "died",
+   "ending": "The light was not a welcome sign.",
+   "publicDeath": "knocking on a smeared security booth"
+  },
+  "bus-09": {
+   "title": "Park-And-Ride Lot",
+   "text": "The lot holds buses, commuter cars, and a small security booth. The booth light is on, but the window is smeared from the inside.",
+   "choices": [
+    {
+     "label": "Circle Behind The Booth",
+     "text": "Approach from the blind side and look through the rear window.",
+     "result": "The booth is empty except for keys, a first aid kit, and a lot of blood.",
+     "next": "bus-10"
+    },
+    {
+     "label": "Search For Shuttle Keys",
+     "text": "Check the labeled hooks without stepping into the booth.",
+     "result": "A shuttle key hangs low enough to reach with the bike lock cable.",
+     "next": "bus-10"
+    },
+    {
+     "label": "Knock On The Booth Glass",
+     "text": "Tap the glass and ask if anyone inside is alive.",
+     "result": "Something inside proves it can still hear.",
+     "next": "bus-dead-09",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-10": {
+   "title": "Backfire",
+   "text": "The bang bounces off every parked car. Doors open across the lot, not all of them by people.",
+   "end": "died",
+   "ending": "The shuttle wakes the neighborhood.",
+   "publicDeath": "starting a shuttle bus without checking it"
+  },
+  "bus-10": {
+   "title": "Shuttle Bus",
+   "text": "A small shuttle bus sits near the booth. It has half a tank of fuel, a cracked windshield, and a printed route to the fairgrounds taped above the driver seat.",
+   "choices": [
+    {
+     "label": "Check Under The Seats",
+     "text": "Sweep a flashlight under every row before letting anyone board.",
+     "result": "The shuttle is dirty, scared-looking, and empty.",
+     "next": "bus-11"
+    },
+    {
+     "label": "Read The Fairground Route",
+     "text": "Study the taped route before starting the engine.",
+     "result": "The route avoids downtown and uses service roads you can actually reach.",
+     "next": "bus-11"
+    },
+    {
+     "label": "Start It Immediately",
+     "text": "Turn the key and get everyone moving before the lot changes.",
+     "result": "The engine starts with a backfire.",
+     "next": "bus-dead-10",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-11": {
+   "title": "High Beam Parade",
+   "text": "Faces lift at loading docks and behind fences. The shuttle becomes the lead vehicle in a parade nobody wants.",
+   "end": "died",
+   "ending": "Visibility is not the same as safety.",
+   "publicDeath": "using high beams on a service road"
+  },
+  "bus-11": {
+   "title": "Service Road",
+   "text": "The service road runs behind warehouses and loading docks. The shuttle's headlights are too bright, but driving blind is worse.",
+   "choices": [
+    {
+     "label": "Use Parking Lights Only",
+     "text": "Drive with the dimmest lights that still show the curb.",
+     "result": "The road stays visible without turning the shuttle into a beacon.",
+     "next": "bus-12"
+    },
+    {
+     "label": "Have A Passenger Navigate",
+     "text": "Put someone in the front seat with the route sheet.",
+     "result": "The next turn comes early, and the warning saves you from a blocked street.",
+     "next": "bus-12"
+    },
+    {
+     "label": "Use High Beams",
+     "text": "Flood the service road with light so nothing surprises you.",
+     "result": "Nothing surprises you because everything sees you first.",
+     "next": "bus-dead-11",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-12": {
+   "title": "Open Dog Gate",
+   "text": "The dogs escape. The sound of the gate tells everything else where to follow.",
+   "end": "died",
+   "ending": "Kindness needs quieter hinges.",
+   "publicDeath": "opening a noisy dog gate"
+  },
+  "bus-12": {
+   "title": "Warehouse Dogs",
+   "text": "Two dogs bark behind a chain-link fence. Their noise draws movement from the far loading dock, but the dogs themselves look healthy and terrified.",
+   "choices": [
+    {
+     "label": "Slow Without Stopping",
+     "text": "Let the shuttle roll past while keeping engine noise low.",
+     "result": "The dogs keep barking behind you, drawing attention away from the road.",
+     "next": "bus-13"
+    },
+    {
+     "label": "Toss Food Over The Fence",
+     "text": "Throw snack bars through the fence without opening the gate.",
+     "result": "The dogs quiet for long enough to hear the loading dock door scrape.",
+     "next": "bus-13"
+    },
+    {
+     "label": "Open The Dog Gate",
+     "text": "Let the dogs run before the infected reach them.",
+     "result": "The gate clangs, the dogs bolt, and the loading dock turns toward you.",
+     "next": "bus-dead-12",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-13": {
+   "title": "Radiator Steam",
+   "text": "The shuttle dies on the bridge, boxed in by canal rails and the sound you made.",
+   "end": "died",
+   "ending": "The shortcut blocks the only road.",
+   "publicDeath": "ramming a van on a service bridge"
+  },
+  "bus-13": {
+   "title": "Blocked Service Bridge",
+   "text": "A small bridge over a drainage canal is blocked by a delivery van. Water glints below, and the route sheet marks a footpath along the canal.",
+   "choices": [
+    {
+     "label": "Take The Footpath",
+     "text": "Leave the shuttle hidden and move beside the canal.",
+     "result": "The footpath is narrow, but it gets the group around the blocked bridge.",
+     "next": "bus-14"
+    },
+    {
+     "label": "Check The Van Cab",
+     "text": "Look through the van windows for keys before touching the doors.",
+     "result": "The keys are gone, and the cab has enough blood to end the discussion.",
+     "next": "bus-14"
+    },
+    {
+     "label": "Push The Van With The Shuttle",
+     "text": "Use the shuttle bumper to move the van off the bridge.",
+     "result": "Metal screams across concrete, then the shuttle radiator hisses.",
+     "next": "bus-dead-13",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-14": {
+   "title": "Reed Bank",
+   "text": "Your leg vanishes into the canal mud. The splash is small; the struggle is not.",
+   "end": "died",
+   "ending": "The waterline was hiding more than water.",
+   "publicDeath": "stepping off a canal footpath"
+  },
+  "bus-14": {
+   "title": "Canal Footpath",
+   "text": "The canal footpath is damp and narrow. Reeds hide the waterline, and every few meters a maintenance light flickers under the bridge.",
+   "choices": [
+    {
+     "label": "Walk Single File",
+     "text": "Keep everyone spaced so one slip does not pull down the group.",
+     "result": "A teenager slips once, but nobody else falls with him.",
+     "next": "bus-15"
+    },
+    {
+     "label": "Use The Bike Cable As A Guide",
+     "text": "Run the bike lock cable hand to hand through the group.",
+     "result": "The cable keeps the line connected without needing voices.",
+     "next": "bus-15"
+    },
+    {
+     "label": "Cut Through The Reeds",
+     "text": "Leave the path and move hidden beside the water.",
+     "result": "The mud under the reeds drops away sharply.",
+     "next": "bus-dead-14",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-15": {
+   "title": "Generator Shed",
+   "text": "The generator makes the lights come on. Then it makes shadows move toward them.",
+   "end": "died",
+   "ending": "Power is useful. Noise is not.",
+   "publicDeath": "starting a canal shed generator"
+  },
+  "bus-15": {
+   "title": "Maintenance Shed",
+   "text": "A maintenance shed sits beside the canal gate. Inside are reflective vests, a bolt cutter, and a radio charging on a shelf.",
+   "choices": [
+    {
+     "label": "Take The Bolt Cutter",
+     "text": "Cut the canal gate chain without searching every shelf.",
+     "result": "The chain opens, and the shed stays quiet.",
+     "next": "bus-16"
+    },
+    {
+     "label": "Listen To The Radio First",
+     "text": "Turn the volume down before checking the radio channel.",
+     "result": "A local message repeats: fairground intake open, no sirens, no headlights.",
+     "next": "bus-16"
+    },
+    {
+     "label": "Start The Shed Generator",
+     "text": "Turn on the generator so you can search properly.",
+     "result": "The generator coughs, catches, and announces the shed to the canal.",
+     "next": "bus-dead-15",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-16": {
+   "title": "Porch Light",
+   "text": "The dark doorway releases a man with a kitchen knife and a bite on his neck.",
+   "end": "died",
+   "ending": "Not every light is an invitation.",
+   "publicDeath": "knocking on a lit house during the first night"
+  },
+  "bus-16": {
+   "title": "Canal Gate",
+   "text": "The canal gate opens to a quiet residential street. Porch lights glow here and there, but no one comes outside when the group steps through.",
+   "choices": [
+    {
+     "label": "Stay In The Gutter Shadows",
+     "text": "Move along parked cars instead of the middle of the street.",
+     "result": "Curtains shift in one house, but nothing follows from the road.",
+     "next": "bus-17"
+    },
+    {
+     "label": "Follow The Radio Directions",
+     "text": "Use the fairground message to choose the next turns.",
+     "result": "The route avoids the main avenue and keeps the group off open pavement.",
+     "next": "bus-17"
+    },
+    {
+     "label": "Knock On A Lit House",
+     "text": "Ask the nearest house for shelter and information.",
+     "result": "The porch light turns off before the door opens.",
+     "next": "bus-dead-16",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-17": {
+   "title": "Mistaken Shape",
+   "text": "A scared parent swings a tire iron before anyone asks your name.",
+   "end": "died",
+   "ending": "Running at frightened people is its own language.",
+   "publicDeath": "sprinting toward a school evacuation bus"
+  },
+  "bus-17": {
+   "title": "School Parking Lot",
+   "text": "The route passes a school parking lot. A yellow bus idles near the gym, and adults are loading children in silence.",
+   "choices": [
+    {
+     "label": "Approach With Hands Up",
+     "text": "Stop at the edge of the lot and let them see you clearly.",
+     "result": "A teacher waves once, then points toward the fairground road.",
+     "next": "bus-18"
+    },
+    {
+     "label": "Trade The Radio Message",
+     "text": "Share the fairground intake warning with the adults.",
+     "result": "They give you bottled water and confirm the road is open.",
+     "next": "bus-18"
+    },
+    {
+     "label": "Run Toward The Bus",
+     "text": "Hurry to the bus before it leaves without you.",
+     "result": "The adults see running shapes and react before they know you are human.",
+     "next": "bus-dead-17",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-18": {
+   "title": "Field Echo",
+   "text": "The field answers with shapes rising from the grass between you and the gate.",
+   "end": "died",
+   "ending": "The fairground hears you too late.",
+   "publicDeath": "shouting on the fairground road"
+  },
+  "bus-18": {
+   "title": "Fairground Road",
+   "text": "The fairground road runs between dark fields. Ahead, floodlights are covered with tarps so they glow like moons under cloth.",
+   "choices": [
+    {
+     "label": "Keep The Group Together",
+     "text": "Slow the strongest walkers until nobody is alone at the back.",
+     "result": "The line stretches, tightens, and reaches the gate as one group.",
+     "next": "bus-19"
+    },
+    {
+     "label": "Signal With The Red Bike Light",
+     "text": "Blink the red light twice, matching the radio instructions.",
+     "result": "The covered floodlights blink once in reply.",
+     "next": "bus-19"
+    },
+    {
+     "label": "Wave And Shout",
+     "text": "Make sure the gate guards know living people are approaching.",
+     "result": "Your shout rolls across the fields and stirs more than guards.",
+     "next": "bus-dead-18",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-dead-19": {
+   "title": "Half Gate",
+   "text": "The gate comes down between people. The crush behind you does the rest.",
+   "end": "died",
+   "ending": "Safety cannot be shoved open.",
+   "publicDeath": "pushing through a fairground intake line"
+  },
+  "bus-19": {
+   "title": "Intake Line",
+   "text": "At the gate, volunteers check wrists, ankles, and necks with flashlights. The line is slow, and people behind you are starting to push.",
+   "choices": [
+    {
+     "label": "Keep Space In The Line",
+     "text": "Hold your group back from the people ahead.",
+     "result": "When someone panics near the gate, you have room to step away instead of joining the crush.",
+     "next": "bus-ending-fairground"
+    },
+    {
+     "label": "Warn The Volunteers",
+     "text": "Tell the nearest volunteer that the back of the line is pushing.",
+     "result": "They open a second lane before the pressure turns dangerous.",
+     "next": "bus-ending-fairground"
+    },
+    {
+     "label": "Push Forward",
+     "text": "Force your way to the front before the gate closes.",
+     "result": "The line buckles, and the volunteers drop the gate halfway.",
+     "next": "bus-dead-19",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "bus-ending-fairground": {
+   "title": "Fairground Fence",
+   "text": "The fairground gates close behind the bus just before sunrise. Nobody inside knows what to call the sickness yet, but the people on watch know not to open the fence for anyone who runs straight at it.",
+   "end": "survived",
+   "ending": "You survive the first night by reading the road one small danger at a time."
+  },
+  "office-dead-01": {
+   "title": "Reception Spill",
+   "text": "The receptionist falls, and the thing following her reaches the doorway before you can close it.",
+   "end": "died",
+   "ending": "The meeting is over within minutes.",
+   "publicDeath": "opening a meeting room during the first office panic"
+  },
+  "office-01": {
+   "title": "Conference Call",
+   "text": "You are in a late meeting when shouting breaks out beyond the glass wall. Nobody in the room knows why security is running past reception.",
+   "choices": [
+    {
+     "label": "Lock The Meeting Room",
+     "text": "Turn the thumb lock and keep everyone away from the glass.",
+     "result": "The door handle rattles once, then the noise moves down the hall.",
+     "next": "office-02"
+    },
+    {
+     "label": "Lower The Blinds",
+     "text": "Close the blinds so the room stops advertising movement.",
+     "result": "The room feels smaller, but the hallway stops looking back at you.",
+     "next": "office-02"
+    },
+    {
+     "label": "Open The Door To Help",
+     "text": "Step into reception and ask what happened.",
+     "result": "The receptionist backs into you with blood on her sleeve and panic in her eyes.",
+     "next": "office-dead-01",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-02": {
+   "title": "Lobby Voice",
+   "text": "The phone call gives your position to the floor before it gives you answers.",
+   "end": "died",
+   "ending": "Information is expensive when spoken loudly.",
+   "publicDeath": "answering a ringing office phone"
+  },
+  "office-02": {
+   "title": "Reception Desk",
+   "text": "Reception is empty now except for a ringing phone and a security badge on the floor. The elevators keep chiming at the far wall.",
+   "choices": [
+    {
+     "label": "Take The Badge",
+     "text": "Hook the badge with an umbrella instead of stepping into the open.",
+     "result": "The badge slides close enough to grab without crossing the lobby.",
+     "next": "office-03"
+    },
+    {
+     "label": "Let The Phone Ring",
+     "text": "Ignore the phone until you know who might hear it.",
+     "result": "The ringing stops by itself, leaving the elevator chime as the only regular sound.",
+     "next": "office-03"
+    },
+    {
+     "label": "Answer The Phone",
+     "text": "Pick up and ask security what is happening.",
+     "result": "Your voice carries across the lobby while the caller screams nonsense.",
+     "next": "office-dead-02",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-03": {
+   "title": "Elevator Ceiling",
+   "text": "The ceiling panel drops before the elevator moves. The shoe in the other shaft was a warning.",
+   "end": "died",
+   "ending": "The elevator goes nowhere useful.",
+   "publicDeath": "taking an elevator during unexplained office violence"
+  },
+  "office-03": {
+   "title": "Elevator Chime",
+   "text": "One elevator opens on an empty car. The other is stuck between floors, showing a gap full of cables and a shoe.",
+   "choices": [
+    {
+     "label": "Use The Stairs Sign",
+     "text": "Follow the emergency stairs sign beside the elevators.",
+     "result": "The stair door accepts the security badge with a tired beep.",
+     "next": "office-04"
+    },
+    {
+     "label": "Block The Open Elevator",
+     "text": "Push a chair into the open elevator doors so it cannot close or arrive somewhere worse.",
+     "result": "The elevator complains, but it stays where you can see it.",
+     "next": "office-04"
+    },
+    {
+     "label": "Enter The Empty Elevator",
+     "text": "Take the clear elevator down before the floor gets worse.",
+     "result": "The doors close, the lights blink, and something thumps on the ceiling panel.",
+     "next": "office-dead-03",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-04": {
+   "title": "Sobbing Door",
+   "text": "The door opens inward, and the person behind it is no longer crying for human reasons.",
+   "end": "died",
+   "ending": "Some sounds are bait even when nobody set a trap.",
+   "publicDeath": "opening a stairwell door because someone sobbed"
+  },
+  "office-04": {
+   "title": "North Stairwell",
+   "text": "The north stairwell smells of dust and copier toner. Two floors below, someone is sobbing behind a fire door.",
+   "choices": [
+    {
+     "label": "Listen At Each Landing",
+     "text": "Stop long enough to separate voices from echoes.",
+     "result": "The sobbing stays behind the door, and the stairs below remain clear.",
+     "next": "office-05"
+    },
+    {
+     "label": "Mark Safe Floors",
+     "text": "Use a marker to write clear or blocked on each landing door.",
+     "result": "The marks help the group behind you stop asking the same frightened questions.",
+     "next": "office-05"
+    },
+    {
+     "label": "Open The Sobbing Door",
+     "text": "Check on the person crying two floors down.",
+     "result": "The sobbing stops the moment the latch clicks.",
+     "next": "office-dead-04",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-05": {
+   "title": "Toner Slip",
+   "text": "You hit the floor in a cloud of black dust. The coughing starts before the door behind you opens.",
+   "end": "died",
+   "ending": "The copy room makes one last impression.",
+   "publicDeath": "kicking through a messy copy room"
+  },
+  "office-05": {
+   "title": "Copy Room",
+   "text": "A blocked landing forces you through the copy room. Paper covers the floor, and the copier is still printing blank pages.",
+   "choices": [
+    {
+     "label": "Unplug The Copier",
+     "text": "Pull the power cord before crossing the room.",
+     "result": "The copier dies mid-page, and the room loses its mechanical heartbeat.",
+     "next": "office-06"
+    },
+    {
+     "label": "Walk On Paper Stacks",
+     "text": "Step on thick paper stacks where toner has made the tile slick.",
+     "result": "The paper shifts but keeps your shoes from sliding.",
+     "next": "office-06"
+    },
+    {
+     "label": "Kick Paper Aside",
+     "text": "Clear the floor quickly with your feet.",
+     "result": "A rolling toner cartridge shoots under your heel.",
+     "next": "office-dead-05",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-06": {
+   "title": "Cable Snare",
+   "text": "You fall between desks, and the cubicle walls hide you from help better than from danger.",
+   "end": "died",
+   "ending": "Accounting keeps the final tally.",
+   "publicDeath": "climbing over office desks"
+  },
+  "office-06": {
+   "title": "Accounting Cubicles",
+   "text": "Cubicles form narrow lanes through accounting. Desk phones flash with missed calls, and a rolling chair spins slowly by itself.",
+   "choices": [
+    {
+     "label": "Move The Chairs First",
+     "text": "Push rolling chairs under desks before walking the lane.",
+     "result": "The lane becomes awkward instead of treacherous.",
+     "next": "office-07"
+    },
+    {
+     "label": "Use Phone Reflections",
+     "text": "Watch the black phone screens for movement around corners.",
+     "result": "A reflection shows a crawling shape before it reaches the lane.",
+     "next": "office-07"
+    },
+    {
+     "label": "Climb Over Desks",
+     "text": "Get above the maze and move straight across.",
+     "result": "A monitor cable catches your ankle mid-climb.",
+     "next": "office-dead-06",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-07": {
+   "title": "Dead Locks",
+   "text": "Doors click open across the office floor. One opens directly behind you.",
+   "end": "died",
+   "ending": "The network goes down fighting.",
+   "publicDeath": "pulling random server cables"
+  },
+  "office-07": {
+   "title": "Server Closet",
+   "text": "The server closet is hot and loud. A network map on the wall shows a bridge to the neighboring print shop.",
+   "choices": [
+    {
+     "label": "Photograph The Network Map",
+     "text": "Take the map information before touching the equipment.",
+     "result": "The bridge route becomes clear: server closet, storage hall, print shop roof.",
+     "next": "office-08"
+    },
+    {
+     "label": "Vent The Closet Door",
+     "text": "Prop the door open with a trash can to reduce the heat.",
+     "result": "The fans keep whining, but the room no longer feels like an oven.",
+     "next": "office-08"
+    },
+    {
+     "label": "Pull Random Cables",
+     "text": "Yank cables until the alarms and fans stop.",
+     "result": "The fans stop, and so does every electronic lock nearby.",
+     "next": "office-dead-07",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-08": {
+   "title": "Motion Light",
+   "text": "The hallway beyond the window sees the waving before it sees your face.",
+   "end": "died",
+   "ending": "The sensor did exactly what you asked.",
+   "publicDeath": "waving under a motion light"
+  },
+  "office-08": {
+   "title": "Storage Hall",
+   "text": "The storage hall is stacked with printer paper and bottled water. A motion light keeps turning off before you reach the next door.",
+   "choices": [
+    {
+     "label": "Carry One Water Case",
+     "text": "Take only enough water to matter without slowing everyone.",
+     "result": "The case is heavy, but still possible to carry quietly.",
+     "next": "office-09"
+    },
+    {
+     "label": "Use The Motion Light Rhythm",
+     "text": "Move when the light is on and stop when it dies.",
+     "result": "The rhythm keeps you from tripping over low boxes.",
+     "next": "office-09"
+    },
+    {
+     "label": "Wave At The Sensor",
+     "text": "Keep the light on by waving your arms while walking.",
+     "result": "The light stays on, and your movement is visible through the door window.",
+     "next": "office-dead-08",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-09": {
+   "title": "Safety Glass",
+   "text": "The glass holds, the noise spreads, and the door remains locked while the hall fills.",
+   "end": "died",
+   "ending": "Not all glass is helpful glass.",
+   "publicDeath": "smashing reinforced print shop glass"
+  },
+  "office-09": {
+   "title": "Print Shop Door",
+   "text": "The print shop door is locked with a keypad. Through the window you can see large paper rolls and a forklift parked in a narrow aisle.",
+   "choices": [
+    {
+     "label": "Use The Badge First",
+     "text": "Try the reception badge before forcing the keypad.",
+     "result": "The lock accepts the badge and opens with a polite beep.",
+     "next": "office-10"
+    },
+    {
+     "label": "Check The Window Angle",
+     "text": "Look through the window until the aisles make sense.",
+     "result": "The forklift aisle is blocked, but the paper-roll aisle reaches the back.",
+     "next": "office-10"
+    },
+    {
+     "label": "Break The Door Glass",
+     "text": "Smash the window and reach for the inside handle.",
+     "result": "The safety glass spiders loudly without breaking cleanly.",
+     "next": "office-dead-09",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-10": {
+   "title": "Paper Roll",
+   "text": "The roll pins you against the rack with silent, industrial patience.",
+   "end": "died",
+   "ending": "Paper wins by weight.",
+   "publicDeath": "pushing a loose industrial paper roll"
+  },
+  "office-10": {
+   "title": "Paper Roll Aisle",
+   "text": "Paper rolls taller than your chest line the aisle. One has slipped from its cradle and rests against a chain.",
+   "choices": [
+    {
+     "label": "Tighten The Chain",
+     "text": "Secure the loose roll before squeezing past.",
+     "result": "The roll settles back into its cradle instead of becoming a wall.",
+     "next": "office-11"
+    },
+    {
+     "label": "Pass One At A Time",
+     "text": "Let each person clear the narrow aisle before the next moves.",
+     "result": "The aisle stays calm and gives nobody a reason to shove.",
+     "next": "office-11"
+    },
+    {
+     "label": "Push The Roll Aside",
+     "text": "Move the loose roll by force and clear the aisle.",
+     "result": "The roll breaks free and starts moving.",
+     "next": "office-dead-10",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-11": {
+   "title": "Bad Mixture",
+   "text": "Your eyes burn shut, and the room tilts while the floor drain keeps gurgling.",
+   "end": "died",
+   "ending": "Chemistry does not improvise kindly.",
+   "publicDeath": "mixing print shop chemicals"
+  },
+  "office-11": {
+   "title": "Ink Mixing Room",
+   "text": "The ink room smells sharp and chemical. Colored drums sit under warning labels, and a floor drain gurgles near the exit.",
+   "choices": [
+    {
+     "label": "Avoid The Wet Floor",
+     "text": "Step around the ink puddles and keep shoes dry.",
+     "result": "The soles of your shoes stay useful.",
+     "next": "office-12"
+    },
+    {
+     "label": "Open The Vent Fan",
+     "text": "Flip the small fan switch beside the exit.",
+     "result": "The fumes thin without waking the larger machinery.",
+     "next": "office-12"
+    },
+    {
+     "label": "Mix Drums As A Weapon",
+     "text": "Pour two chemicals together to make something dangerous.",
+     "result": "The fumes become dangerous to you first.",
+     "next": "office-dead-11",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-12": {
+   "title": "Cracked Rung",
+   "text": "The fall is short enough to survive and loud enough not to matter.",
+   "end": "died",
+   "ending": "The ladder keeps the roof for someone else.",
+   "publicDeath": "climbing a damaged ladder with too much weight"
+  },
+  "office-12": {
+   "title": "Back Roof Ladder",
+   "text": "A ladder climbs from the print shop stockroom to a small roof hatch. The ladder is bolted to brick, but one rung is cracked through the middle.",
+   "choices": [
+    {
+     "label": "Skip The Cracked Rung",
+     "text": "Mark the cracked rung and step around it carefully.",
+     "result": "The ladder creaks, but every foot lands on metal that holds.",
+     "next": "office-13"
+    },
+    {
+     "label": "Send Bags Up First",
+     "text": "Tie bags to a cord and pull them up separately.",
+     "result": "Nobody climbs with extra weight pulling them backward.",
+     "next": "office-13"
+    },
+    {
+     "label": "Climb With Both Bags",
+     "text": "Carry the supplies and save time.",
+     "result": "The cracked rung snaps under the combined weight.",
+     "next": "office-dead-12",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-13": {
+   "title": "Fire Escape Bang",
+   "text": "The ladder hits the alley, and every nearby sound turns into footsteps.",
+   "end": "died",
+   "ending": "Fast exits are still exits with volume.",
+   "publicDeath": "dropping a fire escape ladder into an alley"
+  },
+  "office-13": {
+   "title": "Print Shop Roof",
+   "text": "The roof has puddles, air vents, and a view of smoke rising from the office tower. A narrow alley below leads toward a radio repair shop.",
+   "choices": [
+    {
+     "label": "Check The Alley From Above",
+     "text": "Watch the alley for a full minute before climbing down.",
+     "result": "Only one shape crosses the alley, and it keeps going.",
+     "next": "office-14"
+    },
+    {
+     "label": "Use Vent Covers As Steps",
+     "text": "Plan a safe path across the slick roof using the vent bases.",
+     "result": "The path keeps you out of the deepest puddles.",
+     "next": "office-14"
+    },
+    {
+     "label": "Slide Down The Fire Escape",
+     "text": "Take the fire escape fast before the roof draws attention.",
+     "result": "The lowest ladder section drops with a metallic bang.",
+     "next": "office-dead-13",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-14": {
+   "title": "Feedback",
+   "text": "The feedback lasts two seconds. The footsteps outside last longer.",
+   "end": "died",
+   "ending": "The channel opens with the wrong noise.",
+   "publicDeath": "broadcasting from a radio shop without checking settings"
+  },
+  "office-14": {
+   "title": "Radio Repair Shop",
+   "text": "The repair shop door is unlocked. Inside, half-built radios cover the counter, and a handwritten sign says emergency channel 9 if towers stay up.",
+   "choices": [
+    {
+     "label": "Read The Sign Twice",
+     "text": "Check the channel note and antenna instructions before transmitting.",
+     "result": "The note explains the rooftop antenna must be turned north first.",
+     "next": "office-15"
+    },
+    {
+     "label": "Take A Handheld Radio",
+     "text": "Choose one charged radio and leave the rest on the counter.",
+     "result": "The radio hisses softly but does not scream static.",
+     "next": "office-15"
+    },
+    {
+     "label": "Transmit Immediately",
+     "text": "Key the microphone and ask anyone for help.",
+     "result": "Feedback shrieks through the shop speakers.",
+     "next": "office-dead-14",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-15": {
+   "title": "Antenna Scream",
+   "text": "The metal sound cuts across the roofs. The municipal voice is drowned by pounding below.",
+   "end": "died",
+   "ending": "The antenna points north. The danger climbs up.",
+   "publicDeath": "forcing a rooftop antenna"
+  },
+  "office-15": {
+   "title": "Rooftop Antenna",
+   "text": "The antenna is mounted on a small roof above the repair shop. It points south, and the paper instructions say municipal repeaters are north.",
+   "choices": [
+    {
+     "label": "Turn The Antenna Slowly",
+     "text": "Rotate the antenna without letting the mount squeal.",
+     "result": "The signal clears into broken words and then a calm municipal voice.",
+     "next": "office-16"
+    },
+    {
+     "label": "Brace The Mount",
+     "text": "Hold the antenna base while someone else turns it.",
+     "result": "The mount stays quiet and does not tear loose.",
+     "next": "office-16"
+    },
+    {
+     "label": "Force It North",
+     "text": "Yank the antenna into place before the signal fades.",
+     "result": "The mount shrieks against the roof bolts.",
+     "next": "office-dead-15",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-16": {
+   "title": "Open Channel",
+   "text": "Your argument keeps the radio live and the speaker crackling while the stair door below gives way.",
+   "end": "died",
+   "ending": "Rescue does not arrive faster because you are loud.",
+   "publicDeath": "arguing over an emergency radio channel"
+  },
+  "office-16": {
+   "title": "Municipal Voice",
+   "text": "The voice on the radio says to avoid hospitals, avoid bright lights, and move toward the old train museum intake if you can do it quietly.",
+   "choices": [
+    {
+     "label": "Write The Directions Down",
+     "text": "Copy every turn before leaving the roof.",
+     "result": "The route becomes a list instead of a memory test under fear.",
+     "next": "office-17"
+    },
+    {
+     "label": "Ask One Question",
+     "text": "Ask whether bites are the danger everyone is avoiding.",
+     "result": "The voice pauses, then says yes and tells you not to touch blood.",
+     "next": "office-17"
+    },
+    {
+     "label": "Argue For Pickup",
+     "text": "Demand someone come get you from the roof.",
+     "result": "The channel goes quiet while you keep transmitting.",
+     "next": "office-dead-16",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-17": {
+   "title": "Museum Gate",
+   "text": "The rattling chain wakes the wrong exhibit.",
+   "end": "died",
+   "ending": "History comes alive in the least charming way.",
+   "publicDeath": "rattling a train museum gate"
+  },
+  "office-17": {
+   "title": "Train Museum Alley",
+   "text": "The route down reaches an alley behind the train museum. A side gate is chained, and old passenger cars sit behind the fence.",
+   "choices": [
+    {
+     "label": "Cut Only One Chain Link",
+     "text": "Use the bolt cutter on the quietest link and hold the chain as it opens.",
+     "result": "The gate loosens without clattering onto the pavement.",
+     "next": "office-18"
+    },
+    {
+     "label": "Check The Passenger Cars",
+     "text": "Look through the fence before entering the museum yard.",
+     "result": "The nearest car is empty, and the far one is definitely not.",
+     "next": "office-18"
+    },
+    {
+     "label": "Shake The Gate Open",
+     "text": "Rattle the chain until the weak link breaks.",
+     "result": "The chain breaks, and the far passenger car answers.",
+     "next": "office-dead-17",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-18": {
+   "title": "Wrong Approach",
+   "text": "A flashlight blinds you, someone swings a crowbar, and the safe line becomes very far away.",
+   "end": "died",
+   "ending": "Safe people are still frightened people.",
+   "publicDeath": "running at a guarded intake point"
+  },
+  "office-18": {
+   "title": "Old Platform",
+   "text": "The museum platform leads toward intake lights under canvas. Volunteers point flashlights at wrists and ankles before letting anyone through.",
+   "choices": [
+    {
+     "label": "Stop Before The Lights",
+     "text": "Wait where the volunteers can inspect you without surprise.",
+     "result": "A volunteer nods and waves you forward one person at a time.",
+     "next": "office-19"
+    },
+    {
+     "label": "Show The Radio",
+     "text": "Hold up the handheld radio and repeat the municipal route phrase.",
+     "result": "The phrase gets you into the correct line instead of the suspicious one.",
+     "next": "office-19"
+    },
+    {
+     "label": "Run For The Canvas",
+     "text": "Sprint under the canvas before the gate closes.",
+     "result": "The volunteers see a running shape in the dark and react.",
+     "next": "office-dead-18",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-dead-19": {
+   "title": "Closed Fist",
+   "text": "The scrape is small. The secret is not. The line backs away before anyone listens.",
+   "end": "died",
+   "ending": "Fear punishes mysteries.",
+   "publicDeath": "hiding a cut at intake"
+  },
+  "office-19": {
+   "title": "Final Check",
+   "text": "A medic checks your hands, neck, and shoes. Behind you, the radio shop roofs are dark, and the first pale light of morning touches the museum tracks.",
+   "choices": [
+    {
+     "label": "Tell The Truth About Every Cut",
+     "text": "Point out every scrape before the medic finds them.",
+     "result": "The medic cleans two cuts, finds no bite, and stamps your wrist with green ink.",
+     "next": "office-ending-radio"
+    },
+    {
+     "label": "Hand Over The Route Notes",
+     "text": "Give the copied directions to the intake workers.",
+     "result": "They pin the notes to the board for the next group that makes it this far.",
+     "next": "office-ending-radio"
+    },
+    {
+     "label": "Hide A Scraped Knuckle",
+     "text": "Keep one hand closed because the scrape is obviously nothing.",
+     "result": "The medic sees the blood after the volunteer sees you hiding it.",
+     "next": "office-dead-19",
+     "outcome": "deadly"
+    }
+   ]
+  },
+  "office-ending-radio": {
+   "title": "Radio Room Dawn",
+   "text": "The old radio room above the print shop reaches a municipal channel just before dawn. The voice on the other end still sounds scared, but it gives you a route out and tells you not to use the main streets.",
+   "end": "survived",
+   "ending": "You survive by escaping the office tower one floor at a time before anyone understands what the outbreak is."
+  }
+ }
+}

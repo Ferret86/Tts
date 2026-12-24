@@ -1,0 +1,14 @@
+[
+{"id": "general-01", "title": "Default Survivor", "group": "General", "unlock": ""},
+{"id": "general-02", "title": "Raincoat Optimist", "group": "General", "unlock": "first_steps"},
+{"id": "general-03", "title": "Button Gremlin", "group": "General", "unlock": "button_pusher"},
+{"id": "general-04", "title": "Still Breathing", "group": "General", "unlock": "lived_once"},
+{"id": "special-01", "title": "Badge Goblin", "group": "Special", "unlock": "completionist"},
+{"id": "special-02", "title": "Statistical Menace", "group": "Special", "unlock": "statistically_suspicious"},
+{"id": "special-03", "title": "Disaster Regular", "group": "Special", "unlock": "fifty_tours"},
+{"id": "scenario-prison", "title": "Prison Breaker", "group": "Scenarios", "unlock": "prison_breaker"},
+{"id": "scenario-gauntlet", "title": "Midnight Guest", "group": "Scenarios", "unlock": "midnight_guest"},
+{"id": "scenario-zombie", "title": "Outbreak Witness", "group": "Scenarios", "unlock": "outbreak_witness"},
+{"id": "scenario-island", "title": "Island Rescue", "group": "Scenarios", "unlock": "island_rescue"},
+{"id": "scenario-mars", "title": "Red Planet Return", "group": "Scenarios", "unlock": "red_planet_return"}
+]

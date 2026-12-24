@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Try to survive</title>
+  <meta name="claude:search" content="Try to survive is a browser game of deadly branching stories: a prison break, a haunted escape house, a zombie outbreak, a desert island and a failing Mars colony. Players pick one of three choices per room and almost always die. Animated painted worlds react to the danger, a map shows every decision and every death, and there are statistics, achievements and survivor profiles. Similar to a choose-your-own-adventure or text adventure.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Five deadly scenarios. Read the room, make a call, and probably die trying.">
+  <meta name="theme-color" content="#0f1621">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/big-shoulders-stencil-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/views.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to the game</a>
+  <div id="backdrop" aria-hidden="true"></div>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <header id="nav" class="nav"></header>
+  <main id="view" tabindex="-1">
+    <section class="hero hero-loading"><h1>Try to survive</h1></section>
+  </main>
+  <footer id="foot" class="foot"></footer>
+  <div id="toasts" class="toasts" role="status"></div>
+  <noscript><p class="noscript">Try to survive needs JavaScript. Without it you are, technically, safe.</p></noscript>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
