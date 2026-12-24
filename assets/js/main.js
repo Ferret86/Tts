@@ -22,6 +22,11 @@ let turn = 0;
 let shown = null;
 let active = 'home';
 
+/** Changes the address without starting a page change. */
+let quiet = false;
+export function address(id, push) {
+  try { history[push ? 'pushState' : 'replaceState'](null, '', `#${id}`); } catch { if (hash() !== id) { quiet = true; location.hash = id; } }
+}
 const hash = () => location.hash.slice(1);
 /** The page a view is on may ask to stay (a run in progress). */
 export const guard = { ask: null };
@@ -45,10 +50,10 @@ async function go() {
   const route = ROUTES.find(([pattern]) => pattern.test(hash())) || ROUTES[0];
   if (guard.ask && hash() !== shown) {
     const target = hash();
-    history.replaceState(null, '', `#${shown}`);
+    address(shown);
     if (!(await guard.ask())) return;
     guard.ask = null;
-    history.pushState(null, '', `#${target}`);
+    address(target, true);
     return go();
   }
   const mine = (turn += 1);
@@ -77,7 +82,7 @@ async function go() {
   page.dispatchEvent(new Event('shown'));
 }
 
-addEventListener('hashchange', go);
+addEventListener('hashchange', () => { if (quiet) quiet = false; else go(); });
 document.addEventListener('click', async (event) => {
   if (event.target.closest('#nav-sound')) { sound.setMuted(!sound.muted); chrome(); }
   if (event.target.closest('#nav-sign-in, .js-sign-in')) await signIn();

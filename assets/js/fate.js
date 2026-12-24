@@ -84,7 +84,9 @@ export function runMap(story, run, ends, width, labels) {
   let tag = '';
   if (last) {
     const right = last[0] > w - 130;
-    tag = `<circle cx="${last[0]}" cy="${last[1]}" r="13" fill="none" stroke="${BONE}" stroke-width="2"/><text x="${last[0] + (right ? -20 : 20)}" y="${last[1] + 5}" text-anchor="${right ? 'end' : 'start'}">${labels.end}</text>`;
+    const under = right && tall && story.graph[run.at(-1)][0] === 1;
+    const [x, y] = under ? [Math.min(w - 66, last[0]), last[1] + 34] : [last[0] + (right ? -20 : 20), last[1] + 5];
+    tag = `<circle cx="${last[0]}" cy="${last[1]}" r="13" fill="none" stroke="${BONE}" stroke-width="2"/><text x="${x}" y="${y}" text-anchor="${under ? 'middle' : right ? 'end' : 'start'}">${labels.end}</text>`;
   }
   return `<svg class="fate-map" viewBox="0 0 ${w.toFixed(0)} ${h.toFixed(0)}" width="${w.toFixed(0)}" height="${h.toFixed(0)}" role="img" aria-label="${labels.aria}">
     <path d="${out.faint}" fill="none" stroke="${BONE}" stroke-opacity=".28" stroke-width="1.5"/><path d="${out.thorns}" stroke="${DIED}" stroke-opacity=".6" stroke-width="1.5"/>
@@ -147,10 +149,10 @@ export function fateWheel(canvas, stories, onCount) {
       const words = m.label.split(' ');
       const lines = [words.slice(0, -1).join(' '), words.at(-1)];
       const half = Math.max(...lines.map((line) => b.measureText(line).width)) / 2;
-      const x = Math.min(size - half - 2, Math.max(half + 2, size / 2 + Math.cos(angle) * size * 0.445));
+      const x = Math.min(size - half - 2, Math.max(half + 2, size / 2 + Math.cos(angle) * size * 0.45));
       const high = Math.max(16, size * 0.026);
       b.textAlign = 'center';
-      lines.forEach((line, k) => b.fillText(line, x, size / 2 + Math.sin(angle) * size * 0.44 + (k - 0.5) * high));
+      lines.forEach((line, k) => b.fillText(line, x, size / 2 + Math.sin(angle) * size * 0.455 + (k - 0.5) * high));
     });
     g.setTransform(dpr, 0, 0, dpr, 0, 0);
     draw(0);

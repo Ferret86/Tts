@@ -19,6 +19,7 @@
   transition: --ground .9s, --accent .9s;
 }
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; }
 html { background: var(--ground); scroll-padding-top: 80px; -webkit-text-size-adjust: 100%; }
 body { margin: 0; color: var(--bone); font: 400 16px/1.5 var(--sans); overflow-x: clip; min-height: 100dvh; display: flex; flex-direction: column; }
 h1, h2, h3, p, dl, dd, ol, ul, figure { margin: 0; }
@@ -29,6 +30,7 @@ h1 { font-size: clamp(3.25rem, 9vw, 8rem); }
 h2 { font-size: clamp(2.1rem, 4.4vw, 3.5rem); line-height: 1; margin-bottom: .45em; }
 a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px; text-decoration-color: var(--accent); }
 button, input, select { font: inherit; color: inherit; }
+a, button { touch-action: manipulation; }
 button { cursor: pointer; background: none; border: 0; padding: 0; text-align: inherit; }
 button:disabled { cursor: not-allowed; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 3px; }

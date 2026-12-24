@@ -4,7 +4,7 @@ import { aliveCurve, oddsText, sceneOrder, stepsToSafety } from '../odds.js';
 import { WORLDS } from '../worlds.js';
 import { heartline, runMap } from '../fate.js';
 import { medal } from '../art.js';
-import { guard, reload } from '../main.js';
+import { address, guard, reload } from '../main.js';
 import * as stage from '../stage.js';
 import * as sound from '../sound.js';
 
@@ -115,7 +115,7 @@ export async function play(page, id, here) {
     const [{ data, error }] = await Promise.all([saved, wait(calm() ? 400 : 1500)]);
     if (!here()) return;
     over = { run, story, end, ends: data?.ends || {}, unlocked: data?.unlocked || [], lost: error?.message };
-    try { history.replaceState(null, '', '#run-over'); } catch { /* sandboxed page */ }
+    address('run-over');
     reload();
   };
 

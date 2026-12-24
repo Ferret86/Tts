@@ -1237,7 +1237,7 @@
    "title": "Moonlit Corridor",
    "text": "Cold night air spills across the black marble behind you.",
    "end": "survived",
-   "ending": "SUCCESS: You escaped the Midnight Gauntlet through observation, memory, and patience. The house taught its rules, and you were disciplined enough to learn them."
+   "ending": "You escaped the Midnight Gauntlet through observation, memory, and patience. The house taught its rules, and you were disciplined enough to learn them."
   },
   "dead-mech-01-a": {
    "title": "Force It",
@@ -2203,7 +2203,7 @@
    "title": "Solved From Behind",
    "text": "The exit wheel stops naturally, and the service door opens into the real night.",
    "end": "survived",
-   "ending": "SUCCESS: You escaped the Midnight Gauntlet through maintenance logic, sequencing, and technical discipline. You did not solve the show; you solved the machine behind it."
+   "ending": "You escaped the Midnight Gauntlet through maintenance logic, sequencing, and technical discipline. You did not solve the show; you solved the machine behind it."
   },
   "dead-deceit-01-a": {
    "title": "Force It",
@@ -2969,7 +2969,7 @@
    "title": "Backstage Exit",
    "text": "The false arch becomes a real corridor only after the final cue is obeyed.",
    "end": "survived",
-   "ending": "SUCCESS: You escaped the Midnight Gauntlet by following choreography, deception, and the hidden language of performance. You survived by acting like part of the house until the house let you go."
+   "ending": "You escaped the Midnight Gauntlet by following choreography, deception, and the hidden language of performance. You survived by acting like part of the house until the house let you go."
   }
  }
 }
